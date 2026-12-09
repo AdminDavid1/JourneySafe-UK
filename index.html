@@ -373,6 +373,7 @@ const routeStatus=document.getElementById('routeStatus');
 const previewRouteButton=document.getElementById('previewRouteButton');
 const clearRouteButton=document.getElementById('clearRouteButton');
 let routeLayer=null;
+let routeCoordinates=[];
 let restrictionMarkerLayer=null;
 let routeFollowActive=false;
 const routeFollowStatus=document.getElementById('routeFollowStatus');
@@ -385,17 +386,9 @@ function routeDistanceMetres(a,b){
   return 6371000*2*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));
 }
 function updateRouteFollow(position){
-  if(!routeFollowActive||!routeLayer)return;
-  const geo=routeLayer.toGeoJSON();
-  let coords=geo?.geometry?.coordinates;
-  if(!Array.isArray(coords)){
-    const features=Array.isArray(geo?.features)?geo.features:[];
-    const line=features.find(feature=>Array.isArray(feature?.geometry?.coordinates));
-    coords=line?.geometry?.coordinates;
-  }
-  if(Array.isArray(coords?.[0]?.[0])) coords=coords.flat();
-  if(!Array.isArray(coords)) coords=[];
-  if(coords.length<2){routeFollowStatus.textContent='Route geometry is unavailable. Plan the route again.';return;}
+  if(!routeFollowActive)return;
+  const coords=Array.isArray(routeCoordinates)?routeCoordinates:[];
+  if(coords.length<2){routeFollowStatus.textContent='Route geometry is unavailable. Please preview the route again.';return;}
   const current=[position.coords.longitude,position.coords.latitude];
   let nearestIndex=0,nearestDistance=Infinity,total=0;
   const cumulative=[0];
@@ -452,6 +445,7 @@ previewRouteButton.addEventListener('click',async()=>{
     const data=await response.json();
     if(data.code!=='Ok'||!data.routes?.length) throw new Error('No route was returned for those locations.');
     const route=data.routes[0];
+    routeCoordinates=Array.isArray(route.geometry?.coordinates)?route.geometry.coordinates:[];
     if(routeLayer) gpsMap.removeLayer(routeLayer);
     routeLayer=L.geoJSON(route.geometry,{style:{color:'#42c6a5',weight:6,opacity:0.9}}).addTo(gpsMap);
     if(restrictionMarkerLayer){gpsMap.removeLayer(restrictionMarkerLayer);restrictionMarkerLayer=null;}
