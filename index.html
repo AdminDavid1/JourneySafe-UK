@@ -268,6 +268,7 @@ const gpsStatus=document.getElementById('gpsStatus');
 const locateButton=document.getElementById('locateButton');
 const stopLocationButton=document.getElementById('stopLocationButton');
 let gpsWatchId=null;
+let latestGpsPosition=null;
 let gpsMap=null;
 let gpsMarker=null;
 let gpsAccuracy=null;
@@ -283,6 +284,7 @@ function initGpsMap(){
   return true;
 }
 function showGpsPosition(position){
+  latestGpsPosition=position;
   const lat=position.coords.latitude;
   const lon=position.coords.longitude;
   const accuracy=position.coords.accuracy;
@@ -316,7 +318,7 @@ locateButton.addEventListener('click',()=>{
       showGpsPosition(position);
       if(navigator.geolocation.watchPosition){
         if(gpsWatchId!==null) navigator.geolocation.clearWatch(gpsWatchId);
-        gpsWatchId=navigator.geolocation.watchPosition(showGpsPosition,gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:20000});
+        gpsWatchId=navigator.geolocation.watchPosition(pos=>{showGpsPosition(pos);if(routeFollowActive)updateRouteFollow(pos);},gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:20000});
       }
     },gpsError,{enableHighAccuracy:true,maximumAge:0,timeout:20000});
   },180);
@@ -368,10 +370,15 @@ startFollowButton.addEventListener('click',()=>{
   setTimeout(()=>gpsMap.invalidateSize(),80);
   if(!navigator.geolocation){routeFollowStatus.textContent='GPS is not available in this browser. Open this page in Chrome.';return;}
   if(!window.isSecureContext){routeFollowStatus.textContent='GPS requires the secure HTTPS website.';return;}
-  if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
   routeFollowActive=true;
   startFollowButton.disabled=true;
-  routeFollowStatus.textContent='Requesting GPS from Chrome… waiting for the phone to respond.';
+  if(latestGpsPosition){
+    updateRouteFollow(latestGpsPosition);
+    routeFollowStatus.textContent='Using your latest GPS fix. Route-follow preview is active; waiting for live updates. This is not coach-safe navigation.';
+    if(gpsWatchId!==null)return;
+  }else{
+    routeFollowStatus.textContent='Starting live GPS updates… waiting for the phone to respond.';
+  }
   let gpsRequestFinished=false;
   const gpsWatchdog=setTimeout(()=>{
     if(gpsRequestFinished)return;
@@ -380,29 +387,27 @@ startFollowButton.addEventListener('click',()=>{
     startFollowButton.disabled=false;
     routeFollowStatus.textContent='Chrome has not responded to the GPS request after 35 seconds. The app is not receiving a location result. Close this page, reopen JourneySafe in Chrome, and try “Show my location” in the Map & GPS tab. If that also hangs, Chrome or Android is blocking/stalling the location service.';
   },35000);
-  navigator.geolocation.getCurrentPosition(position=>{
-    if(gpsRequestFinished)return;
-    gpsRequestFinished=true;
-    clearTimeout(gpsWatchdog);
-    showGpsPosition(position);
-    updateRouteFollow(position);
-    routeFollowStatus.textContent='GPS connected. Route following is active. Keep this page open; this is a location preview, not coach-safe navigation.';
+  if(gpsWatchId===null){
     gpsWatchId=navigator.geolocation.watchPosition(pos=>{
-      showGpsPosition(pos);updateRouteFollow(pos);
+      if(gpsRequestFinished)return;
+      gpsRequestFinished=true;
+      clearTimeout(gpsWatchdog);
+      showGpsPosition(pos);
+      updateRouteFollow(pos);
+      routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
     },error=>{
-      routeFollowStatus.textContent='GPS tracking stopped: '+({1:'location permission denied. In Chrome site settings, allow Location.',2:'phone location unavailable. Turn on Location and try outdoors.',3:'GPS timed out. Try again outdoors.'}[error.code]||'unknown location error')+'.';
+      if(gpsRequestFinished)return;
+      gpsRequestFinished=true;
+      clearTimeout(gpsWatchdog);
+      routeFollowStatus.textContent='GPS tracking stopped: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown location error');
       routeFollowActive=false;
       startFollowButton.disabled=false;
       gpsWatchId=null;
     },{enableHighAccuracy:true,maximumAge:3000,timeout:25000});
-  },error=>{
-    if(gpsRequestFinished)return;
+  }else{
     gpsRequestFinished=true;
     clearTimeout(gpsWatchdog);
-    routeFollowStatus.textContent='Could not get GPS: '+({1:'permission denied. In Chrome, tap the icon beside the website address, open Permissions, and allow Location.',2:'phone location unavailable. Turn on Location in phone settings and try outdoors.',3:'request timed out. Try again outdoors.'}[error.code]||'unknown error')+'.';
-    routeFollowActive=false;
-    startFollowButton.disabled=false;
-  },{enableHighAccuracy:true,maximumAge:0,timeout:25000});
+  }
 });
 stopFollowButton.addEventListener('click',()=>{
   routeFollowActive=false;
@@ -745,7 +750,7 @@ function startAutomaticLocation(){
       routeFollowStatus.textContent='Your current phone position is shown on the Route Planner map. To preview a route, enter both places and tap Preview route on map.';
       if(navigator.geolocation.watchPosition){
         if(gpsWatchId!==null) navigator.geolocation.clearWatch(gpsWatchId);
-        gpsWatchId=navigator.geolocation.watchPosition(showGpsPosition,gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:25000});
+        gpsWatchId=navigator.geolocation.watchPosition(pos=>{showGpsPosition(pos);if(routeFollowActive)updateRouteFollow(pos);},gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:25000});
       }
     },error=>{
       gpsError(error);
