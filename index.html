@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="JourneySafe UK — driver-focused journey and road hazard reporting prototype.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>JourneySafe UK</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1725;--panel:#14283d;--line:#29435d;--text:#f3f7fb;--muted:#b5c5d5;--accent:#42c6a5;--warn:#ffcc70}
+    *{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#10243a,#09121e 65%);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+    header{padding:24px max(20px,calc((100% - 900px)/2));border-bottom:1px solid var(--line);background:#10243a}
+    .brand{font-size:1.55rem;font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}header p{margin:4px 0 0;color:var(--muted)}
+    main{max-width:900px;margin:auto;padding:24px 18px 48px}.notice{border:1px solid #80652f;background:#332a18;color:#ffe3aa;padding:14px;border-radius:12px;margin-bottom:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+    h1{font-size:1.65rem;margin:0 0 8px}h2{font-size:1.15rem;margin:0 0 12px}p{color:var(--muted)}
+    label{display:block;font-weight:650;margin:12px 0 6px}input,select,textarea{width:100%;padding:12px;border-radius:9px;border:1px solid var(--line);background:#091725;color:var(--text);font:inherit}
+    textarea{min-height:110px;resize:vertical}button{border:0;border-radius:10px;background:var(--accent);color:#06251e;font-weight:800;padding:12px 16px;font:inherit;cursor:pointer;margin-top:14px}
+    button.secondary{background:#29435d;color:var(--text)}.small{font-size:.88rem}.status{padding:12px;background:#0b1d2c;border-radius:9px;margin-top:12px;overflow-wrap:anywhere}
+    footer{max-width:900px;margin:auto;padding:0 18px 28px;color:var(--muted);font-size:.85rem}
+  </style>
+</head>
+<body>
+<header><div class="brand">JourneySafe <span>UK</span></div><p>Safer journeys start with better information.</p></header>
+<main>
+  <div class="notice"><strong>Prototype / driver beta:</strong> This is an early demonstration. Do not use it as a substitute for approved navigation, road signs, bridge-height checks or professional judgement.</div>
+  <section class="card">
+    <h1>Driver safety report</h1>
+    <p>Record a possible hazard for review. Nothing is published automatically.</p>
+    <form id="reportForm">
+      <label for="type">Report type</label>
+      <select id="type" required><option value="">Choose a report type</option><option>Low bridge / height restriction</option><option>Road hazard</option><option>Weight or width restriction</option><option>Road closure</option><option>Other</option></select>
+      <label for="location">Location / road name</label><input id="location" required placeholder="e.g. road name, town or postcode">
+      <label for="details">What did you observe?</label><textarea id="details" required placeholder="Describe the issue clearly. Include direction of travel if known."></textarea>
+      <label for="vehicle">Vehicle type (optional)</label><input id="vehicle" placeholder="e.g. coach, minibus, HGV">
+      <label for="contact">Your contact details (optional)</label><input id="contact" placeholder="Email or phone">
+      <button type="submit">Prepare report for my approval</button>
+    </form>
+    <div id="result" class="status" hidden aria-live="polite"></div>
+  </section>
+  <div class="grid">
+    <section class="card"><h2>Before you travel</h2><p>Check your planned route, vehicle dimensions, current restrictions and official road information. Never rely on an unverified community report.</p></section>
+    <section class="card"><h2>Report review</h2><p>Reports are intended to be reviewed by the project owner before any sharing. A submitted observation is not a verified hazard.</p></section>
+  </div>
+</main>
+<footer>JourneySafe UK · Early prototype · Report data is prepared in your email app and is not uploaded to a public database.</footer>
+<script>
+const form=document.getElementById('reportForm');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const get=id=>document.getElementById(id).value.trim();
+  const subject='JourneySafe UK report for review: '+get('type');
+  const body=['Please review this driver-submitted observation. It is NOT verified and must not be published without approval.','','Type: '+get('type'),'Location: '+get('location'),'Details: '+get('details'),'Vehicle: '+(get('vehicle')||'Not supplied'),'Contact: '+(get('contact')||'Not supplied'),'','Please verify independently before any sharing.'].join('\n');
+  const link='mailto:davidcurle@talktalk.net?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  const result=document.getElementById('result');
+  result.hidden=false;
+  result.innerHTML='<strong>Approval step required.</strong><br>Your email app will open with the report addressed to davidcurle@talktalk.net. Check and send it yourself. Nothing has been emailed or published yet.';
+  const a=document.createElement('a');a.href=link;a.textContent=' Open email draft';a.style.color='#70e2c4';a.style.fontWeight='800';result.appendChild(a);
+});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body></html>
