@@ -494,17 +494,18 @@ previewRouteButton.addEventListener('click',async()=>{
         const none=document.createElement('p');none.textContent='No tagged restriction records were found within approximately 75 metres of the route points in the current snapshot. This is not a clearance: the dataset is incomplete and the car route has not been checked for coach suitability.';stepsBox.appendChild(none);
       }else{
         const summary=document.createElement('p');summary.textContent=relevant.length+' possible nearby restriction record(s) found. Review each original map record and local signs; proximity alone does not prove it applies to the route.';stepsBox.appendChild(summary);
-        let heightWarningCount=0;
+        let profileConflictCount=0;
         relevant.slice(0,25).forEach(match=>{
           const record=match.record,tags={...(record.tags||{}),...(record.restrictions||{})};
-          if(tags.maxheight!==undefined && Number.isFinite(record.lat) && Number.isFinite(record.lon)){
-            const heightLimit=parseOsmMeasure(tags.maxheight,'maxheight');
-            const heightConflict=heightLimit!==null && vehicleProfile.height!==null && vehicleProfile.height>heightLimit;
-            if(heightConflict) heightWarningCount++;
-            const marker=L.circleMarker([record.lat,record.lon],{radius:8,color:heightConflict?'#ef4444':'#f59e0b',weight:2,fillColor:heightConflict?'#ef4444':'#f59e0b',fillOpacity:0.9}).addTo(restrictionMarkerLayer);
+          const dimensionTags=['maxheight','maxwidth','maxlength','maxweight'].filter(key=>tags[key]!==undefined);
+          if(match.conflicts.length) profileConflictCount++;
+          if((dimensionTags.length||match.conflicts.length)&&Number.isFinite(record.lat)&&Number.isFinite(record.lon)){
+            const markerConflict=match.conflicts.length>0;
+            const marker=L.circleMarker([record.lat,record.lon],{radius:8,color:markerConflict?'#ef4444':'#f59e0b',weight:2,fillColor:markerConflict?'#ef4444':'#f59e0b',fillOpacity:0.9}).addTo(restrictionMarkerLayer);
             const popup=document.createElement('div');
-            const popupTitle=document.createElement('strong');popupTitle.textContent=heightConflict?'POSSIBLE HEIGHT CONFLICT':'Recorded height restriction';popup.appendChild(popupTitle);
-            const popupDetail=document.createElement('p');popupDetail.textContent=(record.name||record.road||record.id)+' · recorded limit: '+String(tags.maxheight)+' · coach profile: '+vehicleProfile.height+' m';popup.appendChild(popupDetail);
+            const popupTitle=document.createElement('strong');popupTitle.textContent=markerConflict?'POSSIBLE VEHICLE RESTRICTION CONFLICT':'Recorded vehicle restriction';popup.appendChild(popupTitle);
+            const popupDetail=document.createElement('p');popupDetail.textContent=(record.name||record.road||record.id)+' · '+dimensionTags.map(key=>key+': '+String(tags[key])).join(' · ')+' · coach profile: '+vehicleProfile.height+' m high, '+vehicleProfile.width+' m wide, '+vehicleProfile.length+' m long'+(vehicleProfile.weight!==null?', '+vehicleProfile.weight+' t gross':'');popup.appendChild(popupDetail);
+            if(match.conflicts.length){const conflictText=document.createElement('p');conflictText.textContent='Possible conflict: '+match.conflicts.join('; ');popup.appendChild(conflictText);}
             const popupNote=document.createElement('small');popupNote.textContent='Unverified community map data. Check actual road signs and authoritative information. This marker does not prove the restriction applies to the road or direction.';popup.appendChild(popupNote);
             marker.bindPopup(popup);
           }
@@ -518,7 +519,7 @@ previewRouteButton.addEventListener('click',async()=>{
           if(record.osmUrl){const link=document.createElement('a');link.href=record.osmUrl;link.target='_blank';link.rel='noopener';link.textContent='Check original map record';link.style.display='inline-block';link.style.marginTop='5px';link.style.color='#70e2c4';row.appendChild(link);}
           stepsBox.appendChild(row);
         });
-        const heightSummary=document.createElement('p');heightSummary.textContent=heightWarningCount+' possible recorded height restriction(s) below the '+vehicleProfile.height+' m coach profile are marked red on the map; other nearby height records are amber. These are investigation warnings, not verified bridge clearances.';stepsBox.appendChild(heightSummary);
+        const profileSummary=document.createElement('p');profileSummary.textContent=profileConflictCount+' nearby record(s) show a possible conflict with the saved coach profile and are marked red; other mapped restriction records are amber. Checks compare recorded height, width, length and (only if entered) gross-weight limits, plus access tags. These are investigation warnings, not verified road clearances.';stepsBox.appendChild(profileSummary);
         if(relevant.length>25){const more=document.createElement('p');more.textContent='Showing the 25 nearest potential matches.';stepsBox.appendChild(more);}
       }
       const snapshot=document.createElement('p');snapshot.className='small';snapshot.textContent='Restriction snapshot: '+(restrictionData.updatedAt?new Date(restrictionData.updatedAt).toLocaleString():'date not supplied')+'. '+(restrictionData.warning||'');stepsBox.appendChild(snapshot);
