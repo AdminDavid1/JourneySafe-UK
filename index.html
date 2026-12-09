@@ -100,7 +100,7 @@
       <button type="button" class="secondary" id="stopLocationButton">Stop location updates</button>
     </div>
     <div id="gpsStatus" class="gps-status" role="status" aria-live="polite">Location has not been requested.</div>
-    <div id="journeyMap" aria-label="Map showing your current GPS location"></div>
+    
     <p class="small">Map data © OpenStreetMap contributors. GPS availability and accuracy depend on your phone, browser permissions and signal. Use only when safely parked; this is not navigation yet.</p>
   </section>
 
@@ -115,6 +115,8 @@
     <div class="gps-actions"><button type="button" id="previewRouteButton">Preview route on map</button><button type="button" class="secondary" id="clearRouteButton">Clear route</button></div>
     <div class="gps-actions"><button type="button" id="startFollowButton">Follow this route with GPS</button><button type="button" class="secondary" id="stopFollowButton">Stop route following</button></div>
     <div id="routeFollowStatus" class="gps-status" role="status" aria-live="polite">Route following is off. Plan a route first, then start GPS following while safely parked.</div>
+    <div id="journeyMap" aria-label="Map showing the planned route and your live GPS position"></div>
+    <p class="small">The route and live GPS position appear together here. Map data © OpenStreetMap contributors. GPS is a location preview only, not coach-safe navigation.</p>
     <div id="routeStatus" class="gps-status" role="status" aria-live="polite">No route preview requested.</div>
     <div id="routeSteps" class="status" aria-live="polite">Turn instructions will appear here when a route preview is requested.</div>
     <p class="small">Route preview uses OpenStreetMap search and the OSRM standard driving profile. It does not use the vehicle dimensions as routing constraints. Use only while safely parked.</p>
@@ -228,7 +230,7 @@ document.querySelectorAll('.tab-button').forEach(button=>{
       tab.setAttribute('aria-selected',selected?'true':'false');
     });
     document.querySelectorAll('.tab-panel').forEach(panel=>panel.classList.toggle('active',panel.id==='panel-'+target));
-    if(target==='map'&&gpsMap){setTimeout(()=>gpsMap.invalidateSize(),50);}
+    if((target==='map'||target==='route')&&gpsMap){setTimeout(()=>gpsMap.invalidateSize(),120);}
   });
 });
 
@@ -296,16 +298,22 @@ function gpsError(error){
   gpsMessage(messages[error.code]||'Unable to get your location. Please try again.');
 }
 locateButton.addEventListener('click',()=>{
-  if(!navigator.geolocation){gpsMessage('This browser does not support GPS location.');return;}
-  if(!window.isSecureContext){gpsMessage('GPS requires a secure HTTPS connection.');return;}
-  gpsMessage('Requesting your phone location… Please allow the location permission prompt.');
-  navigator.geolocation.getCurrentPosition(position=>{
-    showGpsPosition(position);
-    if(navigator.geolocation.watchPosition){
-      if(gpsWatchId!==null) navigator.geolocation.clearWatch(gpsWatchId);
-      gpsWatchId=navigator.geolocation.watchPosition(showGpsPosition,gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:20000});
-    }
-  },gpsError,{enableHighAccuracy:true,maximumAge:0,timeout:20000});
+  openJourneyTab('route');
+  gpsMessage('Opening the Route Planner map…');
+  setTimeout(()=>{
+    if(!initGpsMap()) return;
+    gpsMap.invalidateSize();
+    if(!navigator.geolocation){gpsMessage('This browser does not support GPS location.');return;}
+    if(!window.isSecureContext){gpsMessage('GPS requires a secure HTTPS connection.');return;}
+    gpsMessage('Requesting your phone location… Please allow the location permission prompt.');
+    navigator.geolocation.getCurrentPosition(position=>{
+      showGpsPosition(position);
+      if(navigator.geolocation.watchPosition){
+        if(gpsWatchId!==null) navigator.geolocation.clearWatch(gpsWatchId);
+        gpsWatchId=navigator.geolocation.watchPosition(showGpsPosition,gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:20000});
+      }
+    },gpsError,{enableHighAccuracy:true,maximumAge:0,timeout:20000});
+  },180);
 });
 stopLocationButton.addEventListener('click',()=>{
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
@@ -349,6 +357,8 @@ function updateRouteFollow(position){
 }
 startFollowButton.addEventListener('click',()=>{
   if(!routeLayer){routeFollowStatus.textContent='Plan a route first. This feature follows the displayed route only.';return;}
+  if(!initGpsMap()) return;
+  setTimeout(()=>gpsMap.invalidateSize(),80);
   if(!navigator.geolocation){routeFollowStatus.textContent='GPS is not available in this browser. Open this page in Chrome.';return;}
   if(!window.isSecureContext){routeFollowStatus.textContent='GPS requires the secure HTTPS website.';return;}
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
