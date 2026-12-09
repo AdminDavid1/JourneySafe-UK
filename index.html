@@ -362,6 +362,50 @@ previewRouteButton.addEventListener('click',async()=>{
       });
       const warning=document.createElement('p');warning.className='small';warning.textContent='These are generic car-route instructions, not coach-safe directions. Do not rely on them to drive.';stepsBox.appendChild(warning);
     }
+    const warningHeading=document.createElement('h2');warningHeading.textContent='Possible restriction checks near this route';stepsBox.appendChild(warningHeading);
+    const restrictionNote=document.createElement('p');restrictionNote.className='small';restrictionNote.textContent='Checking the latest community-sourced Wales snapshot within approximately 75 metres of route points. Nearby records may not apply to this road, and missing records do not mean the road is unrestricted.';stepsBox.appendChild(restrictionNote);
+    try{
+      const restrictionResponse=await fetch('./wales-restrictions.json?refresh='+Date.now(),{cache:'no-store'});
+      if(!restrictionResponse.ok) throw new Error('Restriction snapshot unavailable (HTTP '+restrictionResponse.status+').');
+      const restrictionData=await restrictionResponse.json();
+      const restrictionRecords=Array.isArray(restrictionData.records)?restrictionData.records:[];
+      const coordinates=route.geometry?.coordinates||[];
+      const radians=value=>value*Math.PI/180;
+      const distanceMetres=(a,b)=>{
+        const lat1=radians(a[1]),lat2=radians(b[1]),dLat=lat2-lat1,dLon=radians(b[0]-a[0]);
+        const h=Math.sin(dLat/2)**2+Math.cos(lat1)*Math.cos(lat2)*Math.sin(dLon/2)**2;
+        return 6371000*2*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));
+      };
+      const relevant=restrictionRecords.filter(record=>{
+        const tags=record.restrictions||record.tags||{};
+        return ['maxheight','maxwidth','maxlength','maxweight','hgv','access','vehicle','motor_vehicle'].some(key=>tags[key]!==undefined);
+      }).map(record=>{
+        if(!Number.isFinite(record.lat)||!Number.isFinite(record.lon)||!coordinates.length) return null;
+        let nearest=Infinity;
+        for(const point of coordinates){const d=distanceMetres([record.lon,record.lat],point);if(d<nearest)nearest=d;if(nearest<=15)break;}
+        return nearest<=75?{record,distance:nearest}:null;
+      }).filter(Boolean).sort((a,b)=>a.distance-b.distance);
+      if(!relevant.length){
+        const none=document.createElement('p');none.textContent='No tagged restriction records were found within approximately 75 metres of the route points in the current snapshot. This is not a clearance: the dataset is incomplete and the car route has not been checked for coach suitability.';stepsBox.appendChild(none);
+      }else{
+        const summary=document.createElement('p');summary.textContent=relevant.length+' possible nearby restriction record(s) found. Review each original map record and local signs; proximity alone does not prove it applies to the route.';stepsBox.appendChild(summary);
+        relevant.slice(0,25).forEach(match=>{
+          const record=match.record,tags=record.restrictions||record.tags||{};
+          const row=document.createElement('div');row.className='traffic-item';
+          const title=document.createElement('strong');title.textContent=(record.name||record.road||record.id)+' — about '+Math.round(match.distance)+' m from route';row.appendChild(title);
+          const detail=document.createElement('div');
+          const details=['maxheight','maxwidth','maxlength','maxweight','hgv','access','vehicle','motor_vehicle'].filter(key=>tags[key]!==undefined).map(key=>key+': '+tags[key]);
+          detail.textContent=details.join(' · ')||'Restriction-related map tags recorded';row.appendChild(detail);
+          const note=document.createElement('small');note.textContent='Potential warning only — unverified OpenStreetMap data. No automatic pass/fail decision is made.';row.appendChild(note);
+          if(record.osmUrl){const link=document.createElement('a');link.href=record.osmUrl;link.target='_blank';link.rel='noopener';link.textContent='Check original map record';link.style.display='inline-block';link.style.marginTop='5px';link.style.color='#70e2c4';row.appendChild(link);}
+          stepsBox.appendChild(row);
+        });
+        if(relevant.length>25){const more=document.createElement('p');more.textContent='Showing the 25 nearest potential matches.';stepsBox.appendChild(more);}
+      }
+      const snapshot=document.createElement('p');snapshot.className='small';snapshot.textContent='Restriction snapshot: '+(restrictionData.updatedAt?new Date(restrictionData.updatedAt).toLocaleString():'date not supplied')+'. '+(restrictionData.warning||'');stepsBox.appendChild(snapshot);
+    }catch(restrictionError){
+      const failed=document.createElement('p');failed.textContent='Restriction check could not be completed: '+restrictionError.message+' No restriction clearance is available.';stepsBox.appendChild(failed);
+    }
   }catch(error){routeStatus.textContent='Could not create route preview: '+error.message+' This is not a coach-safe route.';}
   finally{previewRouteButton.disabled=false;}
 });
