@@ -25,6 +25,24 @@
 <header><div class="brand">JourneySafe <span>UK</span></div><p>Safer journeys start with better information.</p></header>
 <main>
   <div class="notice"><strong>Prototype / driver beta:</strong> This is an early demonstration. Do not use it as a substitute for approved navigation, road signs, bridge-height checks or professional judgement.</div>
+  <section class="card" id="vehicleProfiles">
+    <h1>Vehicle profile</h1>
+    <p>Starter reference: Scania Irizar i6 coach, using conservative maximum published body dimensions for initial route-planning tests. This is not a verified measurement of your specific coach.</p>
+    <div class="notice"><strong>Check before use:</strong> Scania lists several i6 lengths and 3.5 m or 3.7 m heights. Confirm the actual coach's measured overall height, length and width from its vehicle documents or operator before relying on any restriction warnings.</div>
+    <form id="vehicleForm">
+      <label for="vehicleName">Vehicle name</label><input id="vehicleName" required value="Scania Irizar i6 — planning placeholder">
+      <label for="vehicleType">Vehicle type</label><select id="vehicleType" required><option>Single-deck coach</option></select>
+      <div class="grid">
+        <div><label for="vehicleHeight">Height (metres)</label><input id="vehicleHeight" type="number" min="0" step="0.001" required value="3.7"></div>
+        <div><label for="vehicleWidth">Width (metres)</label><input id="vehicleWidth" type="number" min="0" step="0.001" required value="2.55"></div>
+        <div><label for="vehicleLength">Length (metres)</label><input id="vehicleLength" type="number" min="0" step="0.01" required value="15"></div>
+        <div><label for="vehicleWeight">Gross weight (tonnes)</label><input id="vehicleWeight" type="number" min="0" step="0.1" placeholder="Leave blank until confirmed"></div>
+      </div>
+      <label for="planningSpeed">Planning speed (mph)</label><input id="planningSpeed" type="number" min="1" max="100" value="62" required>
+      <button type="submit">Save Scania Irizar profile</button>
+    </form>
+    <div id="vehicleList" class="status" aria-live="polite">No vehicle profiles saved yet.</div>
+  </section>
   <section class="card">
     <h1>Driver safety report</h1>
     <p>Record a possible hazard for review. Nothing is published automatically.</p>
