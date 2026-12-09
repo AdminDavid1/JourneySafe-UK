@@ -119,6 +119,7 @@
     <label for="routeDestination">Destination</label><input id="routeDestination" autocomplete="street-address" placeholder="e.g. Cardiff, Wales" required>
     <div class="gps-actions"><button type="button" id="previewRouteButton">Preview route on map</button><button type="button" class="secondary" id="clearRouteButton">Clear route</button></div>
     <div class="gps-actions"><button type="button" id="startFollowButton">Follow this route with GPS</button><button type="button" class="secondary" id="stopFollowButton">Stop route following</button></div>
+    <div class="gps-actions"><button type="button" class="secondary" id="toggleMapFollowButton" aria-pressed="false">Keep map centred: Off</button></div>
     <div id="routeFollowStatus" class="gps-status" role="status" aria-live="polite">Route following is off. Plan a route first, then start GPS following while safely parked.</div>
     <div id="journeyMap" aria-label="Map showing the planned route and your live GPS position"></div>
     <p class="small">The route and live GPS position appear together here. Map data © OpenStreetMap contributors. GPS is a location preview only, not coach-safe navigation.</p>
@@ -274,6 +275,8 @@ let latestGpsPosition=null;
 let gpsMap=null;
 let gpsMarker=null;
 let gpsAccuracy=null;
+let keepMapCentred=false;
+const toggleMapFollowButton=document.getElementById('toggleMapFollowButton');
 function gpsMessage(message){gpsStatus.textContent=message;}
 function initGpsMap(){
   if(gpsMap) return true;
@@ -299,8 +302,9 @@ function showGpsPosition(position){
   if(firstGpsFix) gpsMap.setView(point,15);
   if(!gpsAccuracy) gpsAccuracy=L.circle(point,{radius:accuracy,color:'#42c6a5',fillOpacity:0.12}).addTo(gpsMap);
   else gpsAccuracy.setLatLng(point).setRadius(accuracy);
-  // GPS updates only move the position marker. Do not recenter the map or reopen
-  // its popup here: either action interrupts users inspecting restriction dots.
+  // The marker moves on every GPS update. Map centring is optional so drivers
+  // can inspect map details without the map being pulled away from them.
+  if(keepMapCentred) gpsMap.panTo(point,{animate:true,duration:0.35});
   gpsMessage('GPS fix received. Accuracy: about '+Math.round(accuracy)+' metres. Coordinates: '+lat.toFixed(6)+', '+lon.toFixed(6)+'. Updated '+new Date(position.timestamp).toLocaleTimeString()+'.');
 }
 function gpsError(error){
@@ -356,6 +360,16 @@ function startSharedGpsWatch(){
   },{enableHighAccuracy:true,maximumAge:0,timeout:30000});
   return true;
 }
+toggleMapFollowButton.addEventListener('click',()=>{
+  keepMapCentred=!keepMapCentred;
+  toggleMapFollowButton.textContent='Keep map centred: '+(keepMapCentred?'On':'Off');
+  toggleMapFollowButton.setAttribute('aria-pressed',String(keepMapCentred));
+  if(keepMapCentred&&latestGpsPosition&&gpsMap){
+    const point=[latestGpsPosition.coords.latitude,latestGpsPosition.coords.longitude];
+    gpsMap.panTo(point,{animate:true,duration:0.35});
+  }
+});
+
 locateButton.addEventListener('click',()=>{
   openJourneyTab('route');
   setTimeout(()=>{
@@ -423,9 +437,11 @@ function updateRouteFollow(position){
   const remaining=Math.max(0,total-(cumulative[nearestIndex]||0));
   const remainingMiles=(remaining/1609.344).toFixed(1);
   const distanceText=nearestDistance<1000?Math.round(nearestDistance)+' m':(nearestDistance/1000).toFixed(1)+' km';
-  routeFollowStatus.textContent=nearestDistance>200
-    ?'OFF ROUTE? GPS is about '+distanceText+' from the nearest route point. This is approximate; follow road signs and reassess safely. Approx. '+remainingMiles+' miles remain on the preview.'
-    :'GPS route-follow preview active. Approx. '+remainingMiles+' miles remain; GPS is about '+distanceText+' from the mapped route. No spoken turn instructions; not coach-safe guidance.';
+  const accuracy=Number(position.coords.accuracy)||0;
+  const warningThreshold=Math.max(200,accuracy*2);
+  routeFollowStatus.textContent=nearestDistance>warningThreshold
+    ?'POSSIBLE OFF-ROUTE WARNING: GPS is about '+distanceText+' from the mapped route (GPS accuracy about '+Math.round(accuracy)+' m). Pull over somewhere safe before checking your position and route. This is an estimate, not a confirmed road-position warning. Approx. '+remainingMiles+' miles remain on the preview.'
+    :'Route-follow preview active. GPS is about '+distanceText+' from the mapped route (accuracy about '+Math.round(accuracy)+' m). Approx. '+remainingMiles+' miles remain. No spoken turn instructions; not coach-safe guidance.';
 }
 startFollowButton.addEventListener('click',()=>{
   if(!routeLayer){routeFollowStatus.textContent='Please preview a route first, then tap Follow this route with GPS.';return;}
