@@ -1,0 +1,9 @@
+{
+  "name": "JourneySafe UK",
+  "short_name": "JourneySafe",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1725",
+  "theme_color": "#10243a",
+  "description": "Driver-focused journey safety prototype."
+}
