@@ -1,11 +1,20 @@
 {
-  "updatedAt": "2026-12-09T20:17:56.576Z",
+  "updatedAt": "2026-12-09T21:10:03.674Z",
   "items": [
     {
-      "title": "A465 : Westbound : Neath to Llandarcy : Incident : Road closed : Due to Accident : Delays",
-      "description": "Description: A465 : Westbound : Neath to Llandarcy : Incident : Road closed : Due to Accident : Delays, Start time: 09/12/2026 19:32 , Expected end time: 09/12/2026 23:32, Severity: Severe, Source: Welsh Government, Last updated: 09/12/2026 19:32",
+      "title": "M4 : Now clear : Westbound : J24 Coldra to J26 Malpas",
+      "description": "Description: M4 : Now clear : Westbound : J24 Coldra to J26 Malpas, Start time: 09/12/2026 21:00 , Expected end time: 09/12/2026 19:59, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 21:00",
+      "link": "https://traffic.wales/road-traffic-alerts/596528",
+      "date": "Wed, 09 Dec 2026 21:00:06 +0000",
+      "lat": 51.596832,
+      "lon": -2.964887,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "A465 : Westbound : Neath to Llandarcy : Incident : Due to Accident : Lane closed : Delays",
+      "description": "Description: A465 : Westbound : Neath to Llandarcy : Incident : Due to Accident : Lane closed : Delays, Start time: 09/12/2026 20:52 , Expected end time: 09/12/2026 23:52, Severity: Severe, Source: Welsh Government, Last updated: 09/12/2026 20:52",
       "link": "https://traffic.wales/road-traffic-alerts/596521",
-      "date": "Wed, 09 Dec 2026 19:32:36 +0000",
+      "date": "Wed, 09 Dec 2026 20:52:36 +0000",
       "lat": 51.656296,
       "lon": -3.835226,
       "feed": "Incidents and events"
