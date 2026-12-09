@@ -1,4 +1,4 @@
-const CACHE='journeysafe-uk-v30';
+const CACHE='journeysafe-uk-v31';
 self.addEventListener('install',event=>{
   self.skipWaiting();
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(['./','./index.html','./manifest.webmanifest'])));
