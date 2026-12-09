@@ -1,40 +1,13 @@
 {
-  "updatedAt": "2026-12-09T19:42:58.010Z",
+  "updatedAt": "2026-12-09T19:48:28.953Z",
   "items": [
     {
-      "title": "A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern",
-      "description": "Description: A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern, Start time: 09/12/2026 19:30 , Expected end time: 09/12/2026 18:27, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 19:30",
-      "link": "https://traffic.wales/road-traffic-alerts/596522",
-      "date": "Wed, 09 Dec 2026 19:30:17 +0000",
-      "lat": 51.489201,
-      "lon": -3.28856,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Now clear : Northbound : Coryton to Nantgarw",
-      "description": "Description: A470 : Now clear : Northbound : Coryton to Nantgarw, Start time: 09/12/2026 19:30 , Expected end time: 09/12/2026 18:26, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 19:30",
-      "link": "https://traffic.wales/road-traffic-alerts/596523",
-      "date": "Wed, 09 Dec 2026 19:30:11 +0000",
-      "lat": 51.542923,
-      "lon": -3.262203,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Now clear : Southbound : Taff's Well to Coryton Interchange",
-      "description": "Description: A470 : Now clear : Southbound : Taff's Well to Coryton Interchange, Start time: 09/12/2026 19:30 , Expected end time: 09/12/2026 18:29, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 19:30",
-      "link": "https://traffic.wales/road-traffic-alerts/596524",
-      "date": "Wed, 09 Dec 2026 19:30:22 +0000",
-      "lat": 51.5313,
-      "lon": -3.253375,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Now clear : Eastbound : J32 Coryton",
-      "description": "Description: M4 : Now clear : Eastbound : J32 Coryton, Start time: 09/12/2026 19:30 , Expected end time: 09/12/2026 18:27, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 19:30",
-      "link": "https://traffic.wales/road-traffic-alerts/596525",
-      "date": "Wed, 09 Dec 2026 19:30:05 +0000",
-      "lat": 51.526028,
-      "lon": -3.245489,
+      "title": "M4 : Now clear : Eastbound : J33 Capel Llanilltern",
+      "description": "Description: M4 : Now clear : Eastbound : J33 Capel Llanilltern, Start time: 09/12/2026 19:35 , Expected end time: 09/12/2026 18:31, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 19:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596526",
+      "date": "Wed, 09 Dec 2026 19:35:05 +0000",
+      "lat": 51.506802,
+      "lon": -3.308591,
       "feed": "Incidents and events"
     },
     {
