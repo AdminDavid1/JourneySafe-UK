@@ -226,9 +226,10 @@ previewRouteButton.addEventListener('click',async()=>{
     if(routeLayer) gpsMap.removeLayer(routeLayer);
     routeLayer=L.geoJSON(route.geometry,{style:{color:'#42c6a5',weight:6,opacity:0.9}}).addTo(gpsMap);
     gpsMap.fitBounds(routeLayer.getBounds().pad(0.12));
-    const km=(route.distance/1000).toFixed(1);
+    const miles=(route.distance/1609.344).toFixed(1);
     const mins=Math.round(route.duration/60);
-    routeStatus.textContent='Preview: '+from.label+' → '+to.label+'. Standard driving route: about '+km+' km; estimated '+mins+' minutes. NOT checked for 3.7 m coach height, width, length, weight, access or turning suitability.';
+    const averageMph=route.duration>0?Math.round((route.distance/route.duration)*2.236936):0;
+    routeStatus.textContent='Preview: '+from.label+' → '+to.label+'. Standard driving route: about '+miles+' miles; estimated '+mins+' minutes; average estimated speed '+averageMph+' mph. NOT checked for 3.7 m coach height, width, length, weight, access or turning suitability.';
   }catch(error){routeStatus.textContent='Could not create route preview: '+error.message+' This is not a coach-safe route.';}
   finally{previewRouteButton.disabled=false;}
 });
