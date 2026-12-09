@@ -735,7 +735,12 @@ function startAutomaticLocation(){
     gpsMessage('Requesting your location for this visit. Please choose Allow in Chrome if asked.');
     navigator.geolocation.getCurrentPosition(position=>{
       showGpsPosition(position);
-      routeFollowStatus.textContent='Your current phone position is shown on the Route Planner map. To preview a route, enter both places and tap Preview route on map.';
+      if(routeFollowActive){
+        updateRouteFollow(position);
+        routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
+      }else{
+        routeFollowStatus.textContent='Your current phone position is shown on the Route Planner map. To preview a route, enter both places and tap Preview route on map.';
+      }
       if(navigator.geolocation.watchPosition){
         if(gpsWatchId!==null) navigator.geolocation.clearWatch(gpsWatchId);
         gpsWatchId=navigator.geolocation.watchPosition(pos=>{showGpsPosition(pos);if(routeFollowActive)updateRouteFollow(pos);},gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:25000});
