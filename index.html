@@ -404,7 +404,7 @@ startFollowButton.addEventListener('click',()=>{
     routeFollowStatus.textContent='GPS request error: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
     routeFollowActive=false;
     startFollowButton.disabled=false;
-  },{enableHighAccuracy:true,maximumAge:0,timeout:25000});
+  },{enableHighAccuracy:false,maximumAge:15000,timeout:15000});
 });
 stopFollowButton.addEventListener('click',()=>{
   routeFollowActive=false;
