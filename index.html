@@ -305,6 +305,20 @@ function gpsError(error){
   const messages={1:'Location permission was denied. Allow location access for this site in your browser settings.',2:'Your phone could not determine a location. Try outdoors with location services enabled.',3:'The location request timed out. Please try again.'};
   gpsMessage(messages[error.code]||'Unable to get your location. Please try again.');
 }
+function handleSharedGpsPosition(position){
+  latestGpsPosition=position;
+  showGpsPosition(position);
+  if(routeFollowActive){
+    // Update the visible connection state before calculating route distance,
+    // so a map-calculation problem cannot leave the button stuck on "Follow started".
+    routeFollowStatus.textContent='GPS connected. Updating route-follow preview…';
+    try{
+      updateRouteFollow(position);
+    }catch(error){
+      routeFollowStatus.textContent='GPS connected, but the route preview could not update: '+(error&&error.message?error.message:'unknown map error')+'. Please preview the route again.';
+    }
+  }
+}
 function startSharedGpsWatch(){
   if(!navigator.geolocation){gpsMessage('This browser does not provide GPS location.');return false;}
   if(!window.isSecureContext){gpsMessage('GPS requires the secure HTTPS website.');return false;}
@@ -312,20 +326,10 @@ function startSharedGpsWatch(){
   gpsMessage('Asking Chrome for one fresh GPS position…');
   // Match the standalone GPS test that successfully returned a position.
   navigator.geolocation.getCurrentPosition(position=>{
-    latestGpsPosition=position;
-    showGpsPosition(position);
-    if(routeFollowActive){
-      updateRouteFollow(position);
-      routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
-    }
+    handleSharedGpsPosition(position);
     // Start continuous updates only after the first fix has arrived.
     gpsWatchId=navigator.geolocation.watchPosition(pos=>{
-      latestGpsPosition=pos;
-      showGpsPosition(pos);
-      if(routeFollowActive){
-        updateRouteFollow(pos);
-        routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
-      }
+      handleSharedGpsPosition(pos);
     },error=>{
       gpsError(error);
       if(routeFollowActive){
