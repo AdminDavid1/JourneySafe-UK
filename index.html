@@ -54,7 +54,7 @@ function readVehicles(){try{return JSON.parse(localStorage.getItem(storageKey)||
 function renderVehicles(){
   const vehicles=readVehicles();
   vehicleList.replaceChildren();
-  if(!vehicles.length){vehicleList.textContent='No vehicle profiles saved yet.';return}
+  if(!vehicles.length){vehicleList.textContent='No vehicle profiles saved yet. Use the pre-filled Scania Irizar reference above and tap Save.';return}
   vehicles.forEach((v,i)=>{
     const item=document.createElement('div');item.style.padding='10px 0';item.style.borderBottom='1px solid #29435d';
     const title=document.createElement('strong');title.textContent=v.name+' — '+v.type;item.appendChild(title);
@@ -69,10 +69,11 @@ vehicleForm.addEventListener('submit',e=>{
   const vehicles=readVehicles();
   vehicles.push({name:value('vehicleName'),type:value('vehicleType'),height:Number(value('vehicleHeight')),width:Number(value('vehicleWidth')),length:Number(value('vehicleLength')),weight:value('vehicleWeight')?Number(value('vehicleWeight')):null,speed:Number(value('planningSpeed'))});
   localStorage.setItem(storageKey,JSON.stringify(vehicles));
-  vehicleForm.reset();document.getElementById('planningSpeed').value='62';renderVehicles();
+  renderVehicles();
 });
 renderVehicles();
-\nconst form=document.getElementById('reportForm');
+
+const form=document.getElementById('reportForm');
 form.addEventListener('submit',e=>{
   e.preventDefault();
   const get=id=>document.getElementById(id).value.trim();
