@@ -51,7 +51,6 @@ jobs:
             if (payload) break;
           }
           if (!payload) throw new Error('All Overpass endpoints failed. Last error: ' + (lastError && lastError.message));
-          const payload = await response.json();
             const records = (payload.elements || []).map(el => {
               const tags = el.tags || {};
               const lat = el.type === 'node' ? el.lat : el.center && el.center.lat;
