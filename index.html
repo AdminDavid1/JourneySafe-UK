@@ -26,12 +26,27 @@
     .traffic-item{padding:10px 0;border-bottom:1px solid var(--line)}.traffic-item:last-child{border-bottom:0}
     .traffic-item strong{display:block;color:var(--text)}.traffic-item small{color:var(--muted)}
     footer{max-width:900px;margin:auto;padding:0 18px 28px;color:var(--muted);font-size:.85rem}
+    .app-tabs{display:flex;gap:8px;overflow-x:auto;padding:8px 2px 14px;margin:0 0 14px;position:sticky;top:0;z-index:20;background:#10243a;border-bottom:1px solid var(--line);scrollbar-width:thin}
+    .tab-button{flex:0 0 auto;margin:0;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:#20384f;color:var(--text);font-size:.92rem;font-weight:700;white-space:nowrap}
+    .tab-button.active{background:var(--accent);color:#06251e;border-color:var(--accent)}
+    .tab-panel{display:none}.tab-panel.active{display:block}
+    .tab-panel .card:last-child{margin-bottom:0}
   </style>
 </head>
 <body>
 <header><div class="brand">JourneySafe <span>UK</span></div><p>Safer journeys start with better information.</p></header>
 <main>
   <div class="notice"><strong>Prototype / driver beta:</strong> This is an early demonstration. Do not use it as a substitute for approved navigation, road signs, bridge-height checks or professional judgement.</div>
+  <nav class="app-tabs" role="tablist" aria-label="JourneySafe sections">
+    <button type="button" class="tab-button active" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="true" data-tab="map">Map & GPS</button>
+    <button type="button" class="tab-button" role="tab" id="tab-route" aria-controls="panel-route" aria-selected="false" data-tab="route">Route</button>
+    <button type="button" class="tab-button" role="tab" id="tab-traffic" aria-controls="panel-traffic" aria-selected="false" data-tab="traffic">Traffic</button>
+    <button type="button" class="tab-button" role="tab" id="tab-restrictions" aria-controls="panel-restrictions" aria-selected="false" data-tab="restrictions">Restrictions</button>
+    <button type="button" class="tab-button" role="tab" id="tab-vehicle" aria-controls="panel-vehicle" aria-selected="false" data-tab="vehicle">Vehicle</button>
+    <button type="button" class="tab-button" role="tab" id="tab-report" aria-controls="panel-report" aria-selected="false" data-tab="report">Report hazard</button>
+    <button type="button" class="tab-button" role="tab" id="tab-help" aria-controls="panel-help" aria-selected="false" data-tab="help">Safety</button>
+  </nav>
+  <section class="tab-panel active" id="panel-map" role="tabpanel" aria-labelledby="tab-map">
   <section class="card" id="gpsSection">
     <h1>Live GPS location</h1>
     <p>Show your phone's current position on a map. Your location is requested only when you press the button; JourneySafe UK does not send it to a server.</p>
@@ -44,7 +59,8 @@
     <p class="small">Map data © OpenStreetMap contributors. GPS availability and accuracy depend on your phone, browser permissions and signal. Use only when safely parked; this is not navigation yet.</p>
   </section>
 
-
+  </section>
+  <section class="tab-panel" id="panel-route" role="tabpanel" aria-labelledby="tab-route">
   <section class="card" id="routePlanner">
     <h1>Journey route preview</h1>
     <p>Enter a start and destination to preview a standard road route on the map. The Scania Irizar i6 profile is set to 3.7 m high, but this preview does not check bridge heights, width, weight, coach access or turning restrictions.</p>
@@ -56,6 +72,8 @@
     <p class="small">Route preview uses OpenStreetMap search and the OSRM standard driving profile. It does not use the vehicle dimensions as routing constraints. Use only while safely parked.</p>
   </section>
 
+  </section>
+  <section class="tab-panel" id="panel-traffic" role="tabpanel" aria-labelledby="tab-traffic">
   <section class="card" id="trafficSection">
     <h1>Wales live traffic & roadworks</h1>
     <p>Official Traffic Wales reports for incidents, major events and roadworks on Welsh motorways and trunk roads. Traffic Wales says its RSS feeds are updated every five minutes. This is an incident/roadworks notice service, not a measured live traffic-speed layer.</p>
@@ -73,6 +91,8 @@
     <div id="trafficList" class="status" aria-live="polite">No traffic notices loaded.</div>
     <p class="small">Only feed entries that contain explicit geographic coordinates will be placed on the map. Notices without coordinates will remain in the list with no guessed pin. If the source blocks browser access, use the official Traffic Wales links above. Source: Traffic Wales; feeds cover Welsh motorways and trunk roads and may not cover local streets.</p>
   </section>
+  </section>
+  <section class="tab-panel" id="panel-restrictions" role="tabpanel" aria-labelledby="tab-restrictions">
   <section class="card" id="walesRestrictions">
     <h1>Wales vehicle restrictions (community data)</h1>
     <p>Browse mapped OpenStreetMap records for height, width, weight, length, axle-load and HGV restrictions across a Wales-wide search area.</p>
@@ -86,6 +106,8 @@
     <p class="small">Source: OpenStreetMap contributors. Records link to their original OSM objects. Data is refreshed by a scheduled GitHub workflow when the import succeeds. Always verify restrictions with official signs, road authorities and an appropriate vehicle-routing service.</p>
   </section>
 
+  </section>
+  <section class="tab-panel" id="panel-vehicle" role="tabpanel" aria-labelledby="tab-vehicle">
   <section class="card" id="vehicleProfiles">
     <h1>Vehicle profile</h1>
     <p>Starter reference: Scania Irizar i6 coach. Planning dimensions currently set to 3.7 m high and 2.55 m wide; length is a provisional 15 m placeholder. These are not verified measurements of your specific coach.</p>
@@ -104,7 +126,9 @@
     </form>
     <div id="vehicleList" class="status" aria-live="polite">No vehicle profiles saved yet.</div>
   </section>
-  <section class="card">
+  </section>
+  <section class="tab-panel" id="panel-report" role="tabpanel" aria-labelledby="tab-report">
+  <section class="card" id="driverReport">
     <h1>Driver safety report</h1>
     <p>Record a possible hazard for review. Nothing is published automatically.</p>
     <form id="reportForm">
@@ -118,14 +142,30 @@
     </form>
     <div id="result" class="status" hidden aria-live="polite"></div>
   </section>
+  </section>
+  <section class="tab-panel" id="panel-help" role="tabpanel" aria-labelledby="tab-help">
   <div class="grid">
     <section class="card"><h2>Before you travel</h2><p>Check your planned route, vehicle dimensions, current restrictions and official road information. Never rely on an unverified community report.</p></section>
     <section class="card"><h2>Report review</h2><p>Reports are intended to be reviewed by the project owner before any sharing. A submitted observation is not a verified hazard.</p></section>
   </div>
+  </section>
 </main>
 <footer>JourneySafe UK · Early prototype · Report data is prepared in your email app and is not uploaded to a public database.</footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
+
+document.querySelectorAll('.tab-button').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const target=button.dataset.tab;
+    document.querySelectorAll('.tab-button').forEach(tab=>{
+      const selected=tab===button;
+      tab.classList.toggle('active',selected);
+      tab.setAttribute('aria-selected',selected?'true':'false');
+    });
+    document.querySelectorAll('.tab-panel').forEach(panel=>panel.classList.toggle('active',panel.id==='panel-'+target));
+    if(target==='map'&&gpsMap){setTimeout(()=>gpsMap.invalidateSize(),50);}
+  });
+});
 
 const vehicleForm=document.getElementById('vehicleForm');
 const vehicleList=document.getElementById('vehicleList');
