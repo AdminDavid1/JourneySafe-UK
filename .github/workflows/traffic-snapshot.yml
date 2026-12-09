@@ -65,6 +65,7 @@ jobs:
                 if (point) { const p = point[0].trim().split(/[ ,]+/).map(Number); lat = p[0]; lon = p[1]; }
                 else if (geo) { lat = Number(geo[1]); lon = Number(geo[2]); }
                 items.push({ title: title || 'Traffic notice', description, link, date, lat, lon, feed: feed.label });
+                }
               } catch (e) { errors.push(feed.label + ': ' + e.message); }
             }
             const output = { updatedAt: new Date().toISOString(), items, warning: errors.length ? 'Feed errors: ' + errors.join('; ') : '' };
