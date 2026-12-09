@@ -743,7 +743,21 @@ function startAutomaticLocation(){
       }
       if(navigator.geolocation.watchPosition){
         if(gpsWatchId!==null) navigator.geolocation.clearWatch(gpsWatchId);
-        gpsWatchId=navigator.geolocation.watchPosition(pos=>{showGpsPosition(pos);if(routeFollowActive)updateRouteFollow(pos);},gpsError,{enableHighAccuracy:true,maximumAge:5000,timeout:25000});
+        gpsWatchId=navigator.geolocation.watchPosition(pos=>{
+          showGpsPosition(pos);
+          if(routeFollowActive){
+            updateRouteFollow(pos);
+            routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
+          }
+        },error=>{
+          gpsError(error);
+          if(routeFollowActive){
+            routeFollowStatus.textContent='GPS tracking error: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
+            routeFollowActive=false;
+            startFollowButton.disabled=false;
+            gpsWatchId=null;
+          }
+        },{enableHighAccuracy:true,maximumAge:5000,timeout:25000});
       }
     },error=>{
       gpsError(error);
