@@ -1,0 +1,13 @@
+{
+  "updatedAt": null,
+  "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
+  "bbox": {
+    "south": 51.3,
+    "west": -5.5,
+    "north": 53.5,
+    "east": -2.5
+  },
+  "recordCount": 0,
+  "records": [],
+  "warning": "Awaiting first scheduled import. OpenStreetMap data is community-maintained and incomplete. Missing records do not mean a road is unrestricted."
+}
