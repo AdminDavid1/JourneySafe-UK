@@ -349,16 +349,29 @@ function updateRouteFollow(position){
 }
 startFollowButton.addEventListener('click',()=>{
   if(!routeLayer){routeFollowStatus.textContent='Plan a route first. This feature follows the displayed route only.';return;}
-  if(!navigator.geolocation){routeFollowStatus.textContent='This browser does not support GPS.';return;}
+  if(!navigator.geolocation){routeFollowStatus.textContent='GPS is not available in this browser. Open this page in Chrome.';return;}
   if(!window.isSecureContext){routeFollowStatus.textContent='GPS requires the secure HTTPS website.';return;}
-  if(gpsWatchId!==null)navigator.geolocation.clearWatch(gpsWatchId);
+  if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
   routeFollowActive=true;
-  routeFollowStatus.textContent='Requesting GPS for route following. Please allow location access.';
-  gpsWatchId=navigator.geolocation.watchPosition(position=>{
-    showGpsPosition(position);updateRouteFollow(position);
+  startFollowButton.disabled=true;
+  routeFollowStatus.textContent='Asking your phone for its location. Check for a location permission message from Chrome.';
+  navigator.geolocation.getCurrentPosition(position=>{
+    showGpsPosition(position);
+    updateRouteFollow(position);
+    routeFollowStatus.textContent='GPS connected. Route following is active. Keep this page open; this is a location preview, not coach-safe navigation.';
+    gpsWatchId=navigator.geolocation.watchPosition(pos=>{
+      showGpsPosition(pos);updateRouteFollow(pos);
+    },error=>{
+      routeFollowStatus.textContent='GPS tracking stopped: '+({1:'location permission denied. In Chrome site settings, allow Location.',2:'phone location unavailable. Turn on Location and try outdoors.',3:'GPS timed out. Try again outdoors.'}[error.code]||'unknown location error')+'.';
+      routeFollowActive=false;
+      startFollowButton.disabled=false;
+      gpsWatchId=null;
+    },{enableHighAccuracy:true,maximumAge:3000,timeout:25000});
   },error=>{
-    routeFollowStatus.textContent='GPS error: '+({1:'permission denied',2:'position unavailable',3:'request timed out'}[error.code]||'unknown error')+'.';
-  },{enableHighAccuracy:true,maximumAge:3000,timeout:20000});
+    routeFollowStatus.textContent='Could not get GPS: '+({1:'permission denied. In Chrome, tap the icon beside the website address, open Permissions, and allow Location.',2:'phone location unavailable. Turn on Location in phone settings and try outdoors.',3:'request timed out. Try again outdoors.'}[error.code]||'unknown error')+'.';
+    routeFollowActive=false;
+    startFollowButton.disabled=false;
+  },{enableHighAccuracy:true,maximumAge:0,timeout:25000});
 });
 stopFollowButton.addEventListener('click',()=>{
   routeFollowActive=false;
