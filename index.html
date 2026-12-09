@@ -376,14 +376,42 @@ previewRouteButton.addEventListener('click',async()=>{
         const h=Math.sin(dLat/2)**2+Math.cos(lat1)*Math.cos(lat2)*Math.sin(dLon/2)**2;
         return 6371000*2*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));
       };
+      const vehicleProfile=(()=>{
+        const number=id=>{const value=Number(document.getElementById(id)?.value);return Number.isFinite(value)&&value>0?value:null;};
+        const saved=(()=>{try{return JSON.parse(localStorage.getItem('journeysafe-uk-vehicles-v1')||'[]');}catch{return [];}})();
+        const latest=saved.length?saved[saved.length-1]:null;
+        return {height:number('vehicleHeight')??latest?.height??3.7,width:number('vehicleWidth')??latest?.width??2.55,length:number('vehicleLength')??latest?.length??15,weight:number('vehicleWeight')??latest?.weight??null};
+      })();
+      const parseOsmMeasure=(raw,key)=>{
+        if(raw===undefined||raw===null)return null;
+        const value=String(raw).trim().toLowerCase();
+        if(!value||['none','default','unsigned'].includes(value))return null;
+        const feetInches=value.match(/^(\d+(?:\.\d+)?)\s*['′](?:\s*(\d+(?:\.\d+)?)\s*["″]?)?$/);
+        if(feetInches)return Number(feetInches[1])*0.3048+Number(feetInches[2]||0)*0.0254;
+        const numeric=value.match(/^\s*(\d+(?:\.\d+)?)(?:\s*(m|metres?|meters?|ft|feet|foot|in|inches?|t|tonnes?))?\s*$/);
+        if(!numeric)return null;
+        const amount=Number(numeric[1]),unit=numeric[2]||'';
+        if(key==='maxweight')return unit==='t'||unit.startsWith('ton')||!unit?amount:null;
+        if(unit==='ft'||unit==='feet'||unit==='foot')return amount*0.3048;
+        if(unit==='in'||unit.startsWith('inch'))return amount*0.0254;
+        return amount;
+      };
       const relevant=restrictionRecords.filter(record=>{
-        const tags=record.restrictions||record.tags||{};
+        const tags={...(record.tags||{}),...(record.restrictions||{})};
         return ['maxheight','maxwidth','maxlength','maxweight','hgv','access','vehicle','motor_vehicle'].some(key=>tags[key]!==undefined);
       }).map(record=>{
-        if(!Number.isFinite(record.lat)||!Number.isFinite(record.lon)||!coordinates.length) return null;
+        if(!Number.isFinite(record.lat)||!Number.isFinite(record.lon)||!coordinates.length)return null;
         let nearest=Infinity;
         for(const point of coordinates){const d=distanceMetres([record.lon,record.lat],point);if(d<nearest)nearest=d;if(nearest<=15)break;}
-        return nearest<=75?{record,distance:nearest}:null;
+        if(nearest>75)return null;
+        const tags={...(record.tags||{}),...(record.restrictions||{})};
+        const conflicts=[];
+        [['maxheight','height'],['maxwidth','width'],['maxlength','length'],['maxweight','weight']].forEach(([tag,profileKey])=>{
+          const limit=parseOsmMeasure(tags[tag],tag),actual=vehicleProfile[profileKey];
+          if(limit!==null&&actual!==null&&actual>limit)conflicts.push(tag+' limit '+limit.toFixed(2)+(tag==='maxweight'?' t':' m')+' is below profile '+actual+' '+(tag==='maxweight'?'t':'m'));
+        });
+        ['hgv','vehicle','motor_vehicle','access'].forEach(key=>{if(['no','private'].includes(String(tags[key]||'').toLowerCase()))conflicts.push(key+'='+tags[key]+' may prohibit this vehicle');});
+        return {record,distance:nearest,conflicts};
       }).filter(Boolean).sort((a,b)=>a.distance-b.distance);
       if(!relevant.length){
         const none=document.createElement('p');none.textContent='No tagged restriction records were found within approximately 75 metres of the route points in the current snapshot. This is not a clearance: the dataset is incomplete and the car route has not been checked for coach suitability.';stepsBox.appendChild(none);
@@ -396,7 +424,8 @@ previewRouteButton.addEventListener('click',async()=>{
           const detail=document.createElement('div');
           const details=['maxheight','maxwidth','maxlength','maxweight','hgv','access','vehicle','motor_vehicle'].filter(key=>tags[key]!==undefined).map(key=>key+': '+tags[key]);
           detail.textContent=details.join(' · ')||'Restriction-related map tags recorded';row.appendChild(detail);
-          const note=document.createElement('small');note.textContent='Potential warning only — unverified OpenStreetMap data. No automatic pass/fail decision is made.';row.appendChild(note);
+          if(match.conflicts.length){const conflict=document.createElement('div');conflict.textContent='Possible profile conflict: '+match.conflicts.join('; ');conflict.style.color='#ffcc70';conflict.style.fontWeight='800';row.appendChild(conflict);}
+          const note=document.createElement('small');note.textContent='Potential warning only — unverified OpenStreetMap data. Proximity and tag meaning must be checked; no automatic pass/fail decision is made.';row.appendChild(note);
           if(record.osmUrl){const link=document.createElement('a');link.href=record.osmUrl;link.target='_blank';link.rel='noopener';link.textContent='Check original map record';link.style.display='inline-block';link.style.marginTop='5px';link.style.color='#70e2c4';row.appendChild(link);}
           stepsBox.appendChild(row);
         });
