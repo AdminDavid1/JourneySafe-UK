@@ -114,6 +114,8 @@
     <p>Enter a start and destination to preview a standard road route on the map. The Scania Irizar i6 profile is set to 3.7 m high, but this preview does not check bridge heights, width, weight, coach access or turning restrictions.</p>
     <div class="notice"><strong>Important:</strong> This is a general car-route preview, not coach navigation and not a coach-safe route. Do not follow it as driving instructions. Check an approved coach/HGV navigation system, signs and restrictions before travelling.</div>
     <label for="routeStart">Starting point</label><input id="routeStart" autocomplete="street-address" placeholder="e.g. Tredegar, Wales" required>
+    <div class="gps-actions"><button type="button" class="secondary" id="useCurrentLocationButton">Use my current GPS location as start</button></div>
+    <div id="routeStartGpsStatus" class="gps-status" role="status" aria-live="polite">Or enter a starting place above.</div>
     <label for="routeDestination">Destination</label><input id="routeDestination" autocomplete="street-address" placeholder="e.g. Cardiff, Wales" required>
     <div class="gps-actions"><button type="button" id="previewRouteButton">Preview route on map</button><button type="button" class="secondary" id="clearRouteButton">Clear route</button></div>
     <div class="gps-actions"><button type="button" id="startFollowButton">Follow this route with GPS</button><button type="button" class="secondary" id="stopFollowButton">Stop route following</button></div>
@@ -374,6 +376,27 @@ const previewRouteButton=document.getElementById('previewRouteButton');
 const clearRouteButton=document.getElementById('clearRouteButton');
 let routeLayer=null;
 let routeCoordinates=[];
+let useCurrentGpsAsRouteStart=false;
+const useCurrentLocationButton=document.getElementById('useCurrentLocationButton');
+const routeStartGpsStatus=document.getElementById('routeStartGpsStatus');
+useCurrentLocationButton.addEventListener('click',()=>{
+  if(!navigator.geolocation){routeStartGpsStatus.textContent='GPS is not available in this browser.';return;}
+  if(!window.isSecureContext){routeStartGpsStatus.textContent='GPS requires the secure HTTPS website.';return;}
+  routeStartGpsStatus.textContent='Requesting a fresh GPS position for the route start…';
+  navigator.geolocation.getCurrentPosition(position=>{
+    latestGpsPosition=position;
+    useCurrentGpsAsRouteStart=true;
+    document.getElementById('routeStart').value='Current GPS location';
+    routeStartGpsStatus.textContent='Current GPS position selected as the route start. Accuracy about '+Math.round(position.coords.accuracy)+' metres.';
+    showGpsPosition(position);
+  },error=>{
+    routeStartGpsStatus.textContent='Could not get your current position: '+({1:'permission denied.',2:'position unavailable.',3:'request timed out.'}[error.code]||error.message||'unknown error');
+  },{enableHighAccuracy:true,maximumAge:0,timeout:30000});
+});
+document.getElementById('routeStart').addEventListener('input',()=>{
+  useCurrentGpsAsRouteStart=false;
+  routeStartGpsStatus.textContent='Typed starting place selected.';
+});
 let restrictionMarkerLayer=null;
 let routeFollowActive=false;
 const routeFollowStatus=document.getElementById('routeFollowStatus');
@@ -438,7 +461,8 @@ previewRouteButton.addEventListener('click',async()=>{
   previewRouteButton.disabled=true;
   routeStatus.textContent='Finding the places and requesting a standard driving route…';
   try{
-    const [from,to]=await Promise.all([findRoutePlace(start),findRoutePlace(destination)]);
+    const fromPromise=useCurrentGpsAsRouteStart&&latestGpsPosition?Promise.resolve({lat:latestGpsPosition.coords.latitude,lon:latestGpsPosition.coords.longitude,label:'Your current GPS position'}):findRoutePlace(start);
+    const [from,to]=await Promise.all([fromPromise,findRoutePlace(destination)]);
     const url='https://router.project-osrm.org/route/v1/driving/'+from.lon+','+from.lat+';'+to.lon+','+to.lat+'?overview=full&geometries=geojson&steps=true';
     const response=await fetch(url);
     if(!response.ok) throw new Error('Route service failed (HTTP '+response.status+').');
