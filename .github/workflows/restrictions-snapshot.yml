@@ -1,0 +1,69 @@
+name: Refresh Wales vehicle restrictions
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: wales-restrictions
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch OpenStreetMap restriction records for Wales search area
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const bbox = '(51.3,-5.5,53.5,-2.5)';
+          const query = '[out:json][timeout:180];(nwr["maxheight"]' + bbox + ';nwr["maxwidth"]' + bbox + ';nwr["maxweight"]' + bbox + ';nwr["maxlength"]' + bbox + ';nwr["maxaxleload"]' + bbox + ';nwr["hgv"]' + bbox + ';);out center tags;';
+          (async () => {
+            const response = await fetch('https://overpass-api.de/api/interpreter', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8', 'User-Agent': 'JourneySafeUK/0.1 (Wales restriction snapshot)' },
+              body: 'data=' + encodeURIComponent(query)
+            });
+            if (!response.ok) throw new Error('Overpass returned HTTP ' + response.status);
+            const payload = await response.json();
+            const records = (payload.elements || []).map(el => {
+              const tags = el.tags || {};
+              const lat = el.type === 'node' ? el.lat : el.center && el.center.lat;
+              const lon = el.type === 'node' ? el.lon : el.center && el.center.lon;
+              return {
+                id: String(el.type) + '/' + el.id,
+                osmType: el.type,
+                osmId: el.id,
+                lat: Number.isFinite(lat) ? lat : null,
+                lon: Number.isFinite(lon) ? lon : null,
+                name: tags.name || tags.ref || '',
+                road: tags.highway || tags.junction || '',
+                restrictions: Object.fromEntries(['maxheight','maxwidth','maxweight','maxlength','maxaxleload','hgv'].filter(k => tags[k] !== undefined).map(k => [k, tags[k]])),
+                tags,
+                source: 'OpenStreetMap contributors',
+                verification: 'crowdsourced_unverified',
+                osmUrl: 'https://www.openstreetmap.org/' + el.type + '/' + el.id
+              };
+            }).filter(r => r.lat !== null && r.lon !== null);
+            const output = {
+              updatedAt: new Date().toISOString(),
+              osmBase: payload.osm3s && payload.osm3s.timestamp_osm_base || null,
+              coverage: 'Wales search bounding box; border fringe may include neighbouring areas',
+              bbox: { south: 51.3, west: -5.5, north: 53.5, east: -2.5 },
+              recordCount: records.length,
+              records,
+              warning: 'OpenStreetMap data is community-maintained and incomplete. Records are unverified observations, not an authoritative restriction register. Missing records do not mean a road is unrestricted. No coach-safe routing is provided.'
+            };
+            fs.writeFileSync('wales-restrictions.json', JSON.stringify(output, null, 2) + '\n');
+            console.log('Saved ' + records.length + ' restriction records.');
+          })().catch(err => { console.error(err); process.exit(1); });
+          NODE
+      - name: Commit updated snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wales-restrictions.json
+          git diff --cached --quiet || (git commit -m "Refresh Wales OSM vehicle restrictions" && git push)
