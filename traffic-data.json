@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T19:29:07.830Z",
+  "updatedAt": "2026-12-09T19:31:15.179Z",
   "items": [
+    {
+      "title": "A465 : Westbound : Neath to Llandarcy : Incident : Accident : Lanes closed : Delays",
+      "description": "Description: A465 : Westbound : Neath to Llandarcy : Incident : Accident : Lanes closed : Delays, Start time: 09/12/2026 19:25 , Expected end time: 09/12/2026 23:24, Severity: Severe, Source: Welsh Government, Last updated: 09/12/2026 19:25",
+      "link": "https://traffic.wales/road-traffic-alerts/596521",
+      "date": "Wed, 09 Dec 2026 19:25:08 +0000",
+      "lat": 51.656296,
+      "lon": -3.835226,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :",
       "description": "Description: M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 9:02",
