@@ -23,6 +23,8 @@
     .gps-status{padding:12px;background:#0b1d2c;border-radius:9px;margin-top:12px;color:var(--muted);overflow-wrap:anywhere}
     .gps-actions{display:flex;flex-wrap:wrap;gap:10px}
     .gps-actions button{margin-top:10px}
+    .traffic-item{padding:10px 0;border-bottom:1px solid var(--line)}.traffic-item:last-child{border-bottom:0}
+    .traffic-item strong{display:block;color:var(--text)}.traffic-item small{color:var(--muted)}
     footer{max-width:900px;margin:auto;padding:0 18px 28px;color:var(--muted);font-size:.85rem}
   </style>
 </head>
@@ -51,8 +53,13 @@
       <a href="https://traffic.wales/feeds/incidents-events/rss.xml" target="_blank" rel="noopener" class="traffic-link secondary-link">Incidents & events RSS</a>
       <a href="https://traffic.wales/feeds/roadworks/rss.xml" target="_blank" rel="noopener" class="traffic-link secondary-link">Roadworks RSS</a>
     </div>
-    <div class="gps-status">Live notices are provided by Traffic Wales. The current prototype links to the official live feeds; it does not yet plot notices as map pins or calculate traffic delays.</div>
-    <p class="small">Source: Traffic Wales. Data availability and service are not guaranteed. Traffic Wales attribution applies.</p>
+    <div class="gps-actions">
+      <button type="button" id="loadTrafficButton">Load traffic notices onto map</button>
+      <button type="button" class="secondary" id="clearTrafficButton">Clear traffic markers</button>
+    </div>
+    <div id="trafficStatus" class="gps-status" role="status" aria-live="polite">Traffic notices have not been loaded. Select “Load traffic notices onto map” while online.</div>
+    <div id="trafficList" class="status" aria-live="polite">No traffic notices loaded.</div>
+    <p class="small">Only feed entries that contain explicit geographic coordinates will be placed on the map. Notices without coordinates will remain in the list with no guessed pin. If the source blocks browser access, use the official Traffic Wales links above. Source: Traffic Wales; feeds cover Welsh motorways and trunk roads and may not cover local streets.</p>
   </section>
   <section class="card" id="vehicleProfiles">
     <h1>Vehicle profile</h1>
@@ -173,6 +180,82 @@ locateButton.addEventListener('click',()=>{
 stopLocationButton.addEventListener('click',()=>{
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
   gpsMessage('Location updates stopped. The last displayed position remains on the map.');
+});
+
+
+const trafficStatus=document.getElementById('trafficStatus');
+const trafficList=document.getElementById('trafficList');
+const loadTrafficButton=document.getElementById('loadTrafficButton');
+const clearTrafficButton=document.getElementById('clearTrafficButton');
+let trafficLayer=null;
+const trafficFeeds=[
+  {url:'https://traffic.wales/feeds/incidents-events/rss.xml',label:'Incidents and events'},
+  {url:'https://traffic.wales/feeds/roadworks/rss.xml',label:'Roadworks'}
+];
+function parseTrafficFeed(xml,label){
+  const doc=new DOMParser().parseFromString(xml,'text/xml');
+  if(doc.querySelector('parsererror')) throw new Error('The '+label+' feed could not be parsed.');
+  return Array.from(doc.querySelectorAll('item')).map(item=>{
+    const textOf=selector=>item.querySelector(selector)?.textContent?.trim()||'';
+    const title=textOf('title')||'Untitled notice';
+    const description=textOf('description').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').trim();
+    const link=textOf('link');
+    let lat=null,lon=null;
+    const point=item.getElementsByTagNameNS('*','point')[0]?.textContent?.trim();
+    if(point){const pair=point.split(/[ ,]+/).map(Number);if(pair.length>=2&&pair.every(Number.isFinite)){lat=pair[0];lon=pair[1];}}
+    if(lat===null){
+      const geoLat=item.getElementsByTagNameNS('*','lat')[0]?.textContent;
+      const geoLon=item.getElementsByTagNameNS('*','long')[0]?.textContent||item.getElementsByTagNameNS('*','lon')[0]?.textContent;
+      if(geoLat&&geoLon&&Number.isFinite(Number(geoLat))&&Number.isFinite(Number(geoLon))){lat=Number(geoLat);lon=Number(geoLon);}
+    }
+    const date=textOf('pubDate');
+    return {title,description,link,date,lat,lon,feed:label};
+  });
+}
+function renderTrafficNotices(items){
+  trafficList.replaceChildren();
+  if(!items.length){trafficList.textContent='No notices were returned by the feeds. This is not confirmation that roads are clear.';return;}
+  let mapped=0;
+  items.forEach(item=>{
+    const row=document.createElement('div');row.className='traffic-item';
+    const title=document.createElement('strong');title.textContent=item.title;row.appendChild(title);
+    const detail=document.createElement('div');detail.textContent=item.description||item.feed;row.appendChild(detail);
+    const meta=document.createElement('small');meta.textContent=item.feed+(item.date?' · '+item.date:'')+(item.lat!==null?' · mapped from feed coordinates':' · no coordinates supplied — not mapped');row.appendChild(meta);
+    if(item.link){const link=document.createElement('a');link.href=item.link;link.target='_blank';link.rel='noopener';link.textContent='Open source notice';link.style.display='inline-block';link.style.marginTop='6px';link.style.color='#70e2c4';row.appendChild(link);}
+    trafficList.appendChild(row);
+    if(item.lat!==null&&item.lon!==null&&item.lat>=49&&item.lat<=61&&item.lon>=-9&&item.lon<=3&&trafficLayer){
+      const marker=L.marker([item.lat,item.lon]).bindPopup('<strong>'+escapeHtml(item.title)+'</strong><br>'+escapeHtml(item.feed)+(item.description?'<br>'+escapeHtml(item.description.slice(0,450)):''));
+      marker.addTo(trafficLayer);mapped++;
+    }
+  });
+  trafficStatus.textContent=items.length+' official notices loaded; '+mapped+' placed on the map using coordinates supplied by the feed. Last checked '+new Date().toLocaleTimeString()+'.';
+}
+function escapeHtml(value){return String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+loadTrafficButton.addEventListener('click',async()=>{
+  if(!window.L){trafficStatus.textContent='The map library is unavailable. Check your connection and reload.';return;}
+  if(!initGpsMap()) return;
+  if(!trafficLayer) trafficLayer=L.layerGroup().addTo(gpsMap);
+  loadTrafficButton.disabled=true;trafficStatus.textContent='Loading official Traffic Wales feeds…';
+  try{
+    const results=await Promise.all(trafficFeeds.map(async feed=>{
+      const response=await fetch(feed.url,{cache:'no-store'});
+      if(!response.ok) throw new Error('Traffic Wales returned HTTP '+response.status+'.');
+      return parseTrafficFeed(await response.text(),feed.label);
+    }));
+    const items=results.flat();
+    trafficLayer.clearLayers();
+    renderTrafficNotices(items);
+    const mapped=items.filter(item=>item.lat!==null&&item.lon!==null&&item.lat>=49&&item.lat<=61&&item.lon>=-9&&item.lon<=3);
+    if(mapped.length===1) gpsMap.setView([mapped[0].lat,mapped[0].lon],11);
+    else if(mapped.length>1){const bounds=L.latLngBounds(mapped.map(item=>[item.lat,item.lon]));gpsMap.fitBounds(bounds.pad(0.15));}
+  }catch(error){
+    trafficStatus.textContent='Could not load the feeds directly in this browser ('+error.message+'). This may be a cross-origin restriction. No traffic pins have been invented. Open the official Traffic Wales feed links above to view the live notices.';
+    trafficList.textContent='Feed unavailable in-app. You can still open the official incident and roadworks feeds using the links above.';
+  }finally{loadTrafficButton.disabled=false;}
+});
+clearTrafficButton.addEventListener('click',()=>{
+  if(trafficLayer) trafficLayer.clearLayers();
+  trafficStatus.textContent='Traffic map markers cleared. Reload the feeds to check for current notices.';
 });
 
 const form=document.getElementById('reportForm');
