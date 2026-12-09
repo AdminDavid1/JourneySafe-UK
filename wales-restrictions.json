@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T21:24:56.732Z",
-  "osmBase": "2026-12-09T21:23:00Z",
+  "updatedAt": "2026-12-09T21:29:56.900Z",
+  "osmBase": "2026-12-09T21:28:03Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4250,
+  "recordCount": 4252,
   "records": [
     {
       "id": "node/7215343",
@@ -4037,6 +4037,25 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/node/8740712867"
+    },
+    {
+      "id": "node/8807726498",
+      "osmType": "node",
+      "osmId": 8807726498,
+      "lat": 51.8138354,
+      "lon": -3.1180005,
+      "name": "",
+      "road": "",
+      "restrictions": {
+        "maxheight": "2"
+      },
+      "tags": {
+        "barrier": "height_restrictor",
+        "maxheight": "2"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/node/8807726498"
     },
     {
       "id": "node/8838885397",
@@ -77957,6 +77976,27 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/949749187"
+    },
+    {
+      "id": "way/951562043",
+      "osmType": "way",
+      "osmId": 951562043,
+      "lat": 51.8138137,
+      "lon": -3.1180008,
+      "name": "",
+      "road": "service",
+      "restrictions": {
+        "maxheight": "2"
+      },
+      "tags": {
+        "highway": "service",
+        "maxheight": "2",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/951562043"
     },
     {
       "id": "way/952165609",
