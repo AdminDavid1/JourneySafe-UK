@@ -365,53 +365,41 @@ function updateRouteFollow(position){
     :'GPS route-follow preview active. Approx. '+remainingMiles+' miles remain; GPS is about '+distanceText+' from the mapped route. No spoken turn instructions; not coach-safe guidance.';
 }
 startFollowButton.addEventListener('click',()=>{
-  if(!routeLayer){routeFollowStatus.textContent='Plan a route first. This feature follows the displayed route only.';return;}
-  if(!initGpsMap()) return;
-  setTimeout(()=>gpsMap.invalidateSize(),80);
+  if(!routeLayer){routeFollowStatus.textContent='Please preview a route first, then tap Follow this route with GPS.';return;}
   if(!navigator.geolocation){routeFollowStatus.textContent='GPS is not available in this browser. Open this page in Chrome.';return;}
   if(!window.isSecureContext){routeFollowStatus.textContent='GPS requires the secure HTTPS website.';return;}
   routeFollowActive=true;
   startFollowButton.disabled=true;
+  routeFollowStatus.textContent='Follow button pressed. Connecting to your phone GPS…';
   if(latestGpsPosition){
     updateRouteFollow(latestGpsPosition);
-    routeFollowStatus.textContent='Using your latest GPS fix. Route-follow preview is active; waiting for live updates. This is not coach-safe navigation.';
-    if(gpsWatchId!==null)return;
-  }else{
-    routeFollowStatus.textContent='Starting live GPS updates… waiting for the phone to respond.';
+    routeFollowStatus.textContent='GPS is connected. Route-follow preview is active; waiting for the next live position update. This is not coach-safe navigation.';
   }
-  let gpsRequestFinished=false;
-  const gpsWatchdog=setTimeout(()=>{
-    if(gpsRequestFinished)return;
-    gpsRequestFinished=true;
-    routeFollowActive=false;
-    startFollowButton.disabled=false;
-    routeFollowStatus.textContent='Chrome has not responded to the GPS request after 35 seconds. The app is not receiving a location result. Close this page, reopen JourneySafe in Chrome, and try “Show my location” in the Map & GPS tab. If that also hangs, Chrome or Android is blocking/stalling the location service.';
-  },35000);
   if(gpsWatchId===null){
+    let settled=false;
+    const watchdog=setTimeout(()=>{
+      if(settled)return;
+      routeFollowStatus.textContent='GPS has not sent a new position yet. Your last known position remains on the map. Try again when safely parked.';
+      routeFollowActive=false;
+      startFollowButton.disabled=false;
+    },35000);
     gpsWatchId=navigator.geolocation.watchPosition(pos=>{
-      if(gpsRequestFinished)return;
-      gpsRequestFinished=true;
-      clearTimeout(gpsWatchdog);
+      settled=true;clearTimeout(watchdog);
+      latestGpsPosition=pos;
       showGpsPosition(pos);
       updateRouteFollow(pos);
       routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
     },error=>{
-      if(gpsRequestFinished)return;
-      gpsRequestFinished=true;
-      clearTimeout(gpsWatchdog);
-      routeFollowStatus.textContent='GPS tracking stopped: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown location error');
-      routeFollowActive=false;
-      startFollowButton.disabled=false;
-      gpsWatchId=null;
+      settled=true;clearTimeout(watchdog);
+      routeFollowStatus.textContent='GPS tracking error: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
+      routeFollowActive=false;startFollowButton.disabled=false;gpsWatchId=null;
     },{enableHighAccuracy:true,maximumAge:3000,timeout:25000});
-  }else{
-    gpsRequestFinished=true;
-    clearTimeout(gpsWatchdog);
   }
 });
 stopFollowButton.addEventListener('click',()=>{
   routeFollowActive=false;
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
+  startFollowButton.disabled=false;
   routeFollowStatus.textContent='Route following stopped. Your last GPS position remains visible.';
 });
 async function findRoutePlace(query){
