@@ -534,6 +534,7 @@ clearRouteButton.addEventListener('click',()=>{
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
   routeFollowStatus.textContent='Route cleared; GPS route following stopped.';
   if(routeLayer&&gpsMap){gpsMap.removeLayer(routeLayer);routeLayer=null;}
+  if(restrictionMarkerLayer&&gpsMap){gpsMap.removeLayer(restrictionMarkerLayer);restrictionMarkerLayer=null;}
   routeStatus.textContent='Route preview cleared.';
   document.getElementById('routeSteps').textContent='Turn instructions will appear here when a route preview is requested.';
 });
