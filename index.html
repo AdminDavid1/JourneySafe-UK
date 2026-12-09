@@ -31,6 +31,19 @@
     .tab-button.active{background:var(--accent);color:#06251e;border-color:var(--accent)}
     .tab-panel{display:none}.tab-panel.active{display:block}
     .tab-panel .card:last-child{margin-bottom:0}
+    .dashboard-hero{background:linear-gradient(135deg,#193b50,#14283d 70%);border-color:#356078;padding:24px}
+    .dashboard-hero h1{font-size:1.9rem;line-height:1.15}
+    .dashboard-kicker{color:#70e2c4;font-size:.76rem;font-weight:800;letter-spacing:.12em;margin:0 0 10px}
+    .dashboard-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .dashboard-actions button{margin:0}
+    .dashboard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 16px}
+    .dashboard-tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:7px;min-height:132px;margin:0;padding:16px;background:#14283d;border:1px solid var(--line);border-radius:14px;color:var(--text)}
+    .dashboard-tile:hover{border-color:var(--accent);background:#19364b}
+    .dashboard-tile strong{font-size:1rem}
+    .dashboard-tile small{color:var(--muted);font-weight:400;line-height:1.35}
+    .tile-symbol{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#203f50;color:#70e2c4;font-size:1.35rem}
+    .dashboard-status p{margin:6px 0}
+    @media(max-width:420px){.dashboard-grid{grid-template-columns:1fr}.dashboard-tile{min-height:104px}.dashboard-hero h1{font-size:1.65rem}}
   </style>
 </head>
 <body>
@@ -38,7 +51,8 @@
 <main>
   <div class="notice"><strong>Prototype / driver beta:</strong> This is an early demonstration. Do not use it as a substitute for approved navigation, road signs, bridge-height checks or professional judgement.</div>
   <nav class="app-tabs" role="tablist" aria-label="JourneySafe sections">
-    <button type="button" class="tab-button active" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="true" data-tab="map">Map & GPS</button>
+    <button type="button" class="tab-button active" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" data-tab="home">Home</button>
+    <button type="button" class="tab-button" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="false" data-tab="map">Map & GPS</button>
     <button type="button" class="tab-button" role="tab" id="tab-route" aria-controls="panel-route" aria-selected="false" data-tab="route">Route</button>
     <button type="button" class="tab-button" role="tab" id="tab-traffic" aria-controls="panel-traffic" aria-selected="false" data-tab="traffic">Traffic</button>
     <button type="button" class="tab-button" role="tab" id="tab-restrictions" aria-controls="panel-restrictions" aria-selected="false" data-tab="restrictions">Restrictions</button>
@@ -46,7 +60,38 @@
     <button type="button" class="tab-button" role="tab" id="tab-report" aria-controls="panel-report" aria-selected="false" data-tab="report">Report hazard</button>
     <button type="button" class="tab-button" role="tab" id="tab-help" aria-controls="panel-help" aria-selected="false" data-tab="help">Safety</button>
   </nav>
-  <section class="tab-panel active" id="panel-map" role="tabpanel" aria-labelledby="tab-map">
+  <section class="tab-panel active" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+    <section class="card dashboard-hero">
+      <p class="dashboard-kicker">COACH DRIVER TOOLKIT · WALES</p>
+      <h1>Welcome to JourneySafe UK</h1>
+      <p>Quick access to journey tools, road information and driver safety reports — all in one place.</p>
+      <div class="dashboard-actions">
+        <button type="button" data-open-tab="route">Plan a journey</button>
+        <button type="button" class="secondary" data-open-tab="map">Open live map</button>
+      </div>
+    </section>
+    <div class="dashboard-grid">
+      <button type="button" class="dashboard-tile" data-open-tab="route"><span class="tile-symbol">↗</span><strong>Journey route</strong><small>Preview a route between two places.</small></button>
+      <button type="button" class="dashboard-tile" data-open-tab="traffic"><span class="tile-symbol">⚠</span><strong>Traffic & roadworks</strong><small>Check official Traffic Wales notices.</small></button>
+      <button type="button" class="dashboard-tile" data-open-tab="restrictions"><span class="tile-symbol">↕</span><strong>Vehicle restrictions</strong><small>Browse community-mapped restriction records.</small></button>
+      <button type="button" class="dashboard-tile" data-open-tab="map"><span class="tile-symbol">⌖</span><strong>Live GPS map</strong><small>Show your phone position on the map.</small></button>
+      <button type="button" class="dashboard-tile" data-open-tab="vehicle"><span class="tile-symbol">▰</span><strong>My vehicle</strong><small>View and update your coach profile.</small></button>
+      <button type="button" class="dashboard-tile" data-open-tab="report"><span class="tile-symbol">✎</span><strong>Report a hazard</strong><small>Prepare a report for your approval.</small></button>
+    </div>
+    <section class="card dashboard-status">
+      <h2>Your vehicle planning profile</h2>
+      <p><strong>Scania Irizar i6</strong> · 3.7 m high · 2.55 m wide · 15 m provisional length.</p>
+      <p class="small">These are planning values, not verified measurements. The route preview does not apply vehicle dimensions or provide coach-safe routing.</p>
+    </section>
+    <section class="card dashboard-status">
+      <h2>Wales restriction data</h2>
+      <p id="dashboardRestrictionCount">Checking the latest restriction snapshot…</p>
+      <p class="small">OpenStreetMap community records are incomplete and unverified. Missing records do not mean a road is unrestricted.</p>
+      <button type="button" class="secondary" data-open-tab="restrictions">View restriction records</button>
+    </section>
+    <div class="notice"><strong>Important safety reminder:</strong> JourneySafe UK is an early driver beta, not approved coach navigation. Always check official signs, restrictions and a suitable vehicle-routing service before travelling.</div>
+  </section>
+  <section class="tab-panel" id="panel-map" role="tabpanel" aria-labelledby="tab-map">
   <section class="card" id="gpsSection">
     <h1>Live GPS location</h1>
     <p>Show your phone's current position on a map. Your location is requested only when you press the button; JourneySafe UK does not send it to a server.</p>
@@ -154,6 +199,23 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
 
+function openJourneyTab(target){
+  const tab=document.querySelector('.tab-button[data-tab="'+target+'"]');
+  if(tab) tab.click();
+}
+document.querySelectorAll('[data-open-tab]').forEach(button=>{
+  button.addEventListener('click',()=>openJourneyTab(button.dataset.openTab));
+});
+fetch('./wales-restrictions.json?refresh='+Date.now(),{cache:'no-store'}).then(response=>{
+  if(!response.ok) throw new Error('Snapshot unavailable');
+  return response.json();
+}).then(data=>{
+  const count=Number(data.recordCount)||0;
+  const updated=data.updatedAt?' Updated '+new Date(data.updatedAt).toLocaleDateString('en-GB')+'.':'';
+  document.getElementById('dashboardRestrictionCount').textContent=count.toLocaleString('en-GB')+' community restriction records in the latest snapshot.'+updated;
+}).catch(()=>{
+  document.getElementById('dashboardRestrictionCount').textContent='Restriction snapshot could not be checked. Open the Restrictions tab to try loading it.';
+});
 document.querySelectorAll('.tab-button').forEach(button=>{
   button.addEventListener('click',()=>{
     const target=button.dataset.tab;
