@@ -386,7 +386,15 @@ function routeDistanceMetres(a,b){
 }
 function updateRouteFollow(position){
   if(!routeFollowActive||!routeLayer)return;
-  const coords=routeLayer.toGeoJSON().geometry.coordinates||[];
+  const geo=routeLayer.toGeoJSON();
+  let coords=geo?.geometry?.coordinates;
+  if(!Array.isArray(coords)){
+    const features=Array.isArray(geo?.features)?geo.features:[];
+    const line=features.find(feature=>Array.isArray(feature?.geometry?.coordinates));
+    coords=line?.geometry?.coordinates;
+  }
+  if(Array.isArray(coords?.[0]?.[0])) coords=coords.flat();
+  if(!Array.isArray(coords)) coords=[];
   if(coords.length<2){routeFollowStatus.textContent='Route geometry is unavailable. Plan the route again.';return;}
   const current=[position.coords.longitude,position.coords.latitude];
   let nearestIndex=0,nearestDistance=Infinity,total=0;
