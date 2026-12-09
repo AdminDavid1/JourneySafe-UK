@@ -46,7 +46,33 @@
 </main>
 <footer>JourneySafe UK · Early prototype · Report data is prepared in your email app and is not uploaded to a public database.</footer>
 <script>
-const form=document.getElementById('reportForm');
+
+const vehicleForm=document.getElementById('vehicleForm');
+const vehicleList=document.getElementById('vehicleList');
+const storageKey='journeysafe-uk-vehicles-v1';
+function readVehicles(){try{return JSON.parse(localStorage.getItem(storageKey)||'[]')}catch{return []}}
+function renderVehicles(){
+  const vehicles=readVehicles();
+  vehicleList.replaceChildren();
+  if(!vehicles.length){vehicleList.textContent='No vehicle profiles saved yet.';return}
+  vehicles.forEach((v,i)=>{
+    const item=document.createElement('div');item.style.padding='10px 0';item.style.borderBottom='1px solid #29435d';
+    const title=document.createElement('strong');title.textContent=v.name+' — '+v.type;item.appendChild(title);
+    const details=document.createElement('p');details.textContent='H '+v.height+' m · W '+v.width+' m · L '+v.length+' m · Gross weight '+(v.weight?v.weight+' t':'not entered')+' · Planning speed '+v.speed+' mph';item.appendChild(details);
+    const remove=document.createElement('button');remove.className='secondary';remove.type='button';remove.textContent='Delete profile';remove.addEventListener('click',()=>{const next=readVehicles();next.splice(i,1);localStorage.setItem(storageKey,JSON.stringify(next));renderVehicles()});item.appendChild(remove);
+    vehicleList.appendChild(item);
+  });
+}
+vehicleForm.addEventListener('submit',e=>{
+  e.preventDefault();
+  const value=id=>document.getElementById(id).value.trim();
+  const vehicles=readVehicles();
+  vehicles.push({name:value('vehicleName'),type:value('vehicleType'),height:Number(value('vehicleHeight')),width:Number(value('vehicleWidth')),length:Number(value('vehicleLength')),weight:value('vehicleWeight')?Number(value('vehicleWeight')):null,speed:Number(value('planningSpeed'))});
+  localStorage.setItem(storageKey,JSON.stringify(vehicles));
+  vehicleForm.reset();document.getElementById('planningSpeed').value='62';renderVehicles();
+});
+renderVehicles();
+\nconst form=document.getElementById('reportForm');
 form.addEventListener('submit',e=>{
   e.preventDefault();
   const get=id=>document.getElementById(id).value.trim();
