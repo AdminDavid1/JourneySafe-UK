@@ -88,4 +88,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add wales-restrictions.json
-          git diff --cached --quiet || (git commit -m "Refresh Wales OSM vehicle restrictions" && git push)
+          if git diff --cached --quiet; then
+            echo "Restriction snapshot is unchanged."
+          else
+            git commit -m "Refresh Wales OSM vehicle restrictions"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
