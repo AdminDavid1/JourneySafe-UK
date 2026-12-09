@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JourneySafe UK GPS test</title>
+<style>body{font:16px system-ui,sans-serif;max-width:640px;margin:24px auto;padding:0 16px;background:#101820;color:#f4f7f8}button{font:inherit;padding:14px 18px;border:0;border-radius:8px;background:#42c6a5;color:#071b18;font-weight:700}#status{margin-top:20px;padding:16px;background:#202e38;border-radius:8px;line-height:1.5;overflow-wrap:anywhere}.muted{color:#c5d0d5}</style></head>
+<body><h1>JourneySafe UK – GPS test</h1><p class="muted">A simple test page, separate from the Route Planner map. Keep this page open in Chrome after pressing the button.</p>
+<button id="test" type="button">Test phone GPS</button><div id="status" role="status">Ready. Press “Test phone GPS”.</div>
+<script>
+const status=document.getElementById('status');
+document.getElementById('test').addEventListener('click',()=>{
+ if(!navigator.geolocation){status.textContent='FAIL: This browser does not provide geolocation.';return;}
+ if(!window.isSecureContext){status.textContent='FAIL: This page is not using secure HTTPS.';return;}
+ let seconds=0,finished=false;
+ status.textContent='Test started. Secure HTTPS: yes. Asking Chrome for one location…';
+ const heartbeat=setInterval(()=>{if(finished)return;seconds+=5;status.textContent='Still waiting for Chrome GPS. Timer is working: '+seconds+' seconds elapsed.';},5000);
+ const watchdog=setTimeout(()=>{if(finished)return;finished=true;clearInterval(heartbeat);status.textContent='TIMEOUT: No GPS success or error callback after 30 seconds. Page timer worked. This isolates the problem to the browser/device location request, not the JourneySafe map.';},30000);
+ navigator.geolocation.getCurrentPosition(pos=>{
+  if(finished)return;finished=true;clearInterval(heartbeat);clearTimeout(watchdog);
+  status.textContent='SUCCESS: Chrome returned a GPS position. Accuracy: about '+Math.round(pos.coords.accuracy)+' metres. Coordinates: '+pos.coords.latitude.toFixed(6)+', '+pos.coords.longitude.toFixed(6)+'.';
+ },err=>{
+  if(finished)return;finished=true;clearInterval(heartbeat);clearTimeout(watchdog);
+  const messages={1:'permission denied',2:'position unavailable',3:'request timed out'};
+  status.textContent='GPS ERROR: Chrome returned code '+err.code+' ('+(messages[err.code]||'unknown')+'). '+err.message;
+ },{enableHighAccuracy:false,maximumAge:0,timeout:25000});
+});
+</script></body></html>
