@@ -114,6 +114,7 @@
     <label for="routeDestination">Destination</label><input id="routeDestination" autocomplete="street-address" placeholder="e.g. Cardiff, Wales" required>
     <div class="gps-actions"><button type="button" id="previewRouteButton">Preview route on map</button><button type="button" class="secondary" id="clearRouteButton">Clear route</button></div>
     <div id="routeStatus" class="gps-status" role="status" aria-live="polite">No route preview requested.</div>
+    <div id="routeSteps" class="status" aria-live="polite">Turn instructions will appear here when a route preview is requested.</div>
     <p class="small">Route preview uses OpenStreetMap search and the OSRM standard driving profile. It does not use the vehicle dimensions as routing constraints. Use only while safely parked.</p>
   </section>
 
@@ -332,7 +333,7 @@ previewRouteButton.addEventListener('click',async()=>{
   routeStatus.textContent='Finding the places and requesting a standard driving route…';
   try{
     const [from,to]=await Promise.all([findRoutePlace(start),findRoutePlace(destination)]);
-    const url='https://router.project-osrm.org/route/v1/driving/'+from.lon+','+from.lat+';'+to.lon+','+to.lat+'?overview=full&geometries=geojson&steps=false';
+    const url='https://router.project-osrm.org/route/v1/driving/'+from.lon+','+from.lat+';'+to.lon+','+to.lat+'?overview=full&geometries=geojson&steps=true';
     const response=await fetch(url);
     if(!response.ok) throw new Error('Route service failed (HTTP '+response.status+').');
     const data=await response.json();
@@ -344,13 +345,30 @@ previewRouteButton.addEventListener('click',async()=>{
     const miles=(route.distance/1609.344).toFixed(1);
     const mins=Math.round(route.duration/60);
     const averageMph=route.duration>0?Math.round((route.distance/route.duration)*2.236936):0;
-    routeStatus.textContent='Preview: '+from.label+' → '+to.label+'. Standard driving route: about '+miles+' miles; estimated '+mins+' minutes; average estimated speed '+averageMph+' mph. NOT checked for 3.7 m coach height, width, length, weight, access or turning suitability.';
+    routeStatus.textContent='Map preview: '+from.label+' → '+to.label+'. Standard driving route: about '+miles+' miles; estimated '+mins+' minutes; average estimated speed '+averageMph+' mph. NOT checked for coach dimensions, restrictions or suitability.';
+    const stepsBox=document.getElementById('routeSteps');
+    stepsBox.replaceChildren();
+    const steps=(route.legs||[]).flatMap(leg=>leg.steps||[]);
+    if(!steps.length){stepsBox.textContent='The route service did not provide turn instructions.';}
+    else{
+      const heading=document.createElement('h2');heading.textContent='Route turn list (preview only)';stepsBox.appendChild(heading);
+      steps.forEach((step,index)=>{
+        const maneuver=step.maneuver||{};
+        const type=String(maneuver.type||'Continue').replace(/_/g,' ');
+        const modifier=maneuver.modifier?(' '+maneuver.modifier.replace(/_/g,' ')):'';
+        const road=step.name?' onto '+step.name:'';
+        const distance=step.distance>=1000?(step.distance/1000).toFixed(1)+' km':Math.round(step.distance)+' m';
+        const row=document.createElement('p');row.textContent=(index+1)+'. '+type+modifier+road+' — '+distance;stepsBox.appendChild(row);
+      });
+      const warning=document.createElement('p');warning.className='small';warning.textContent='These are generic car-route instructions, not coach-safe directions. Do not rely on them to drive.';stepsBox.appendChild(warning);
+    }
   }catch(error){routeStatus.textContent='Could not create route preview: '+error.message+' This is not a coach-safe route.';}
   finally{previewRouteButton.disabled=false;}
 });
 clearRouteButton.addEventListener('click',()=>{
   if(routeLayer&&gpsMap){gpsMap.removeLayer(routeLayer);routeLayer=null;}
   routeStatus.textContent='Route preview cleared.';
+  document.getElementById('routeSteps').textContent='Turn instructions will appear here when a route preview is requested.';
 });
 
 const trafficStatus=document.getElementById('trafficStatus');
