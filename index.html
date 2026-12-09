@@ -43,7 +43,10 @@
     .dashboard-tile small{color:var(--muted);font-weight:400;line-height:1.35}
     .tile-symbol{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#203f50;color:#70e2c4;font-size:1.35rem}
     .dashboard-status p{margin:6px 0}
-    @media(max-width:420px){.dashboard-grid{grid-template-columns:1fr}.dashboard-tile{min-height:104px}.dashboard-hero h1{font-size:1.65rem}}
+    .leaflet-popup-content-wrapper{max-width:min(250px,calc(100vw - 72px))}
+    .leaflet-popup-content{max-width:210px;max-height:145px;overflow-y:auto;overflow-x:hidden;overflow-wrap:anywhere;word-break:break-word;margin:10px 12px}
+    .leaflet-popup-content a{overflow-wrap:anywhere}
+    @media(max-width:420px){.dashboard-grid{grid-template-columns:1fr}.dashboard-tile{min-height:104px}.dashboard-hero h1{font-size:1.65rem}.leaflet-popup-content{max-width:190px;max-height:125px}}
   </style>
 </head>
 <body>
@@ -631,7 +634,7 @@ function renderRestrictions(data){
     const summary=restrictionSummary(record)||'Vehicle restriction tag recorded';
     const title=record.name||record.road||record.id;
     const popup='<strong>'+escapeHtml(title)+'</strong><br>'+escapeHtml(summary)+'<br><small>Unverified OpenStreetMap record</small><br><a href="'+escapeHtml(record.osmUrl||'https://www.openstreetmap.org/')+'" target="_blank" rel="noopener">View original OSM record</a>';
-    L.circleMarker([record.lat,record.lon],{radius:7,color:'#ffcc70',weight:2,fillColor:'#ffcc70',fillOpacity:0.8}).bindPopup(popup).addTo(restrictionsLayer);
+    L.circleMarker([record.lat,record.lon],{radius:7,color:'#ffcc70',weight:2,fillColor:'#ffcc70',fillOpacity:0.8}).bindPopup(popup,{maxWidth:230,maxHeight:150,autoPan:true,keepInView:true,autoPanPadding:[18,18],closeButton:true}).addTo(restrictionsLayer);
   });
   restrictionsList.replaceChildren();
   if(!records.length){restrictionsList.textContent='No restriction records were returned. This does not mean roads are unrestricted.';}
