@@ -493,12 +493,12 @@ previewRouteButton.addEventListener('click',async()=>{
         ['hgv','vehicle','motor_vehicle','access'].forEach(key=>{if(['no','private'].includes(String(tags[key]||'').toLowerCase()))conflicts.push(key+'='+tags[key]+' may prohibit this vehicle');});
         return {record,distance:nearest,conflicts};
       }).filter(Boolean).sort((a,b)=>a.distance-b.distance);
+      const legend=document.createElement('div');legend.style.display='flex';legend.style.flexWrap='wrap';legend.style.gap='8px';legend.style.margin='10px 0 14px';
+      [['GREEN — no known conflict found in this snapshot','#16a34a','#153b27'],['AMBER — restriction record to check','#f59e0b','#49351a'],['RED — possible coach profile conflict','#ef4444','#451d25']].forEach(([label,border,bg])=>{const key=document.createElement('span');key.textContent=label;key.style.cssText='display:inline-block;padding:7px 10px;border:1px solid '+border+';border-radius:8px;background:'+bg+';color:#fff;font-weight:800';legend.appendChild(key);});
+      stepsBox.appendChild(legend);
       if(!relevant.length){
         const none=document.createElement('p');none.textContent='No tagged restriction records were found within approximately 75 metres of the route points in the current snapshot. This is not a clearance: the dataset is incomplete and the car route has not been checked for coach suitability.';stepsBox.appendChild(none);
       }else{
-        const legend=document.createElement('div');legend.style.display='flex';legend.style.flexWrap='wrap';legend.style.gap='8px';legend.style.margin='10px 0 14px';
-        const redKey=document.createElement('span');redKey.textContent='RED — possible coach profile conflict';redKey.style.cssText='display:inline-block;padding:7px 10px;border:1px solid #ef4444;border-radius:8px;background:#451d25;color:#fff;font-weight:800';legend.appendChild(redKey);
-        const amberKey=document.createElement('span');amberKey.textContent='AMBER — restriction record to check';amberKey.style.cssText='display:inline-block;padding:7px 10px;border:1px solid #f59e0b;border-radius:8px;background:#49351a;color:#fff;font-weight:800';legend.appendChild(amberKey);stepsBox.appendChild(legend);
         const summary=document.createElement('p');summary.textContent=relevant.length+' possible restriction record(s) found within about 75 m of the route. Red means the recorded limit or access tag may conflict with your coach profile. Amber means a restriction is recorded but no profile conflict was identified. Check the original record and road signs.';stepsBox.appendChild(summary);
         let profileConflictCount=0;
         relevant.slice(0,25).forEach(match=>{
@@ -529,6 +529,26 @@ previewRouteButton.addEventListener('click',async()=>{
         });
         const profileSummary=document.createElement('p');profileSummary.textContent=profileConflictCount+' nearby record(s) show a possible conflict with the saved coach profile and are marked red; other mapped restriction records are amber. Checks compare recorded height, width, length and (only if entered) gross-weight limits, plus access tags. These are investigation warnings, not verified road clearances.';stepsBox.appendChild(profileSummary);
         if(relevant.length>25){const more=document.createElement('p');more.textContent='Showing the 25 nearest potential matches.';stepsBox.appendChild(more);}
+      }
+      // Add green checkpoints only where this snapshot has no tagged restriction record within 75 m.
+      // This is an absence-of-record indicator, never a safety clearance.
+      if(coordinates.length>1&&restrictionMarkerLayer){
+        let distanceSinceMarker=1000,greenCount=0;
+        for(let i=0;i<coordinates.length&&greenCount<30;i++){
+          if(i>0)distanceSinceMarker+=distanceMetres(coordinates[i-1],coordinates[i]);
+          if(i!==0&&distanceSinceMarker<1000&&i!==coordinates.length-1)continue;
+          const point=coordinates[i];
+          const nearbyRecord=relevant.some(match=>Number.isFinite(match.record.lat)&&Number.isFinite(match.record.lon)&&distanceMetres(point,[match.record.lon,match.record.lat])<=75);
+          if(!nearbyRecord){
+            const green=L.circleMarker([point[1],point[0]],{radius:6,color:'#16a34a',weight:2,fillColor:'#22c55e',fillOpacity:0.95}).addTo(restrictionMarkerLayer);
+            const greenPopup=document.createElement('div');
+            const greenTitle=document.createElement('strong');greenTitle.textContent='NO KNOWN CONFLICT FOUND IN THIS SNAPSHOT';greenPopup.appendChild(greenTitle);
+            const greenNote=document.createElement('p');greenNote.textContent='No tagged restriction record was found within approximately 75 m of this checkpoint in the available snapshot. This does NOT mean the road is safe or approved for your coach. Data may be missing or incomplete; check road signs and authoritative information.';greenPopup.appendChild(greenNote);
+            green.bindPopup(greenPopup);greenCount++;
+          }
+          distanceSinceMarker=0;
+        }
+        const greenSummary=document.createElement('p');greenSummary.textContent=greenCount+' green checkpoint marker(s): no tagged restriction record was found within about 75 m at those points in this snapshot. Green is not a safe-route confirmation.';stepsBox.appendChild(greenSummary);
       }
       const snapshot=document.createElement('p');snapshot.className='small';snapshot.textContent='Restriction snapshot: '+(restrictionData.updatedAt?new Date(restrictionData.updatedAt).toLocaleString():'date not supplied')+'. '+(restrictionData.warning||'');stepsBox.appendChild(snapshot);
     }catch(restrictionError){
