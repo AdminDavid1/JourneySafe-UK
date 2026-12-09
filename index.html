@@ -290,9 +290,8 @@ function showGpsPosition(position){
   else gpsMarker.setLatLng(point);
   if(!gpsAccuracy) gpsAccuracy=L.circle(point,{radius:accuracy,color:'#42c6a5',fillOpacity:0.12}).addTo(gpsMap);
   else gpsAccuracy.setLatLng(point).setRadius(accuracy);
-  // Keep the planned route in view once one has been drawn; live GPS updates must not pan the map away from it.
-  if(!routeLayer) gpsMap.setView(point,Math.max(gpsMap.getZoom(),16));
-  gpsMarker.openPopup();
+  // GPS updates only move the position marker. Do not recenter the map or reopen
+  // its popup here: either action interrupts users inspecting restriction dots.
   gpsMessage('GPS fix received. Accuracy: about '+Math.round(accuracy)+' metres. Coordinates: '+lat.toFixed(6)+', '+lon.toFixed(6)+'. Updated '+new Date(position.timestamp).toLocaleTimeString()+'.');
 }
 function gpsError(error){
