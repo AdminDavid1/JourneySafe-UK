@@ -290,7 +290,8 @@ function showGpsPosition(position){
   else gpsMarker.setLatLng(point);
   if(!gpsAccuracy) gpsAccuracy=L.circle(point,{radius:accuracy,color:'#42c6a5',fillOpacity:0.12}).addTo(gpsMap);
   else gpsAccuracy.setLatLng(point).setRadius(accuracy);
-  gpsMap.setView(point,Math.max(gpsMap.getZoom(),16));
+  // Keep the planned route in view once one has been drawn; live GPS updates must not pan the map away from it.
+  if(!routeLayer) gpsMap.setView(point,Math.max(gpsMap.getZoom(),16));
   gpsMarker.openPopup();
   gpsMessage('GPS fix received. Accuracy: about '+Math.round(accuracy)+' metres. Coordinates: '+lat.toFixed(6)+', '+lon.toFixed(6)+'. Updated '+new Date(position.timestamp).toLocaleTimeString()+'.');
 }
@@ -414,6 +415,7 @@ previewRouteButton.addEventListener('click',async()=>{
     const route=data.routes[0];
     if(routeLayer) gpsMap.removeLayer(routeLayer);
     routeLayer=L.geoJSON(route.geometry,{style:{color:'#42c6a5',weight:6,opacity:0.9}}).addTo(gpsMap);
+    gpsMap.invalidateSize();
     gpsMap.fitBounds(routeLayer.getBounds().pad(0.12));
     const miles=(route.distance/1609.344).toFixed(1);
     const mins=Math.round(route.duration/60);
