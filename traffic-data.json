@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-09T19:00:52.761Z",
+  "updatedAt": "2026-12-09T19:08:08.571Z",
   "items": [
-    {
-      "title": "M4 : Westbound : J24 Coldra to J26 Malpas : Congestion : Delays possible :",
-      "description": "Description: M4 : Westbound : J24 Coldra to J26 Malpas : Congestion : Delays possible :, Start time: 09/12/2026 16:03 , Expected end time: 09/12/2026 19:03, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 16:03",
-      "link": "https://traffic.wales/road-traffic-alerts/596516",
-      "date": "Wed, 09 Dec 2026 16:03:18 +0000",
-      "lat": 51.596832,
-      "lon": -2.964887,
-      "feed": "Incidents and events"
-    },
     {
       "title": "M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :",
       "description": "Description: M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 9:02",
