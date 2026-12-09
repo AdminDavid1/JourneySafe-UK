@@ -370,31 +370,31 @@ startFollowButton.addEventListener('click',()=>{
   if(!window.isSecureContext){routeFollowStatus.textContent='GPS requires the secure HTTPS website.';return;}
   routeFollowActive=true;
   startFollowButton.disabled=true;
-  routeFollowStatus.textContent='Follow button pressed. Connecting to your phone GPS…';
-  if(latestGpsPosition){
-    updateRouteFollow(latestGpsPosition);
-    routeFollowStatus.textContent='GPS is connected. Route-follow preview is active; waiting for the next live position update. This is not coach-safe navigation.';
-  }
-  if(gpsWatchId===null){
-    let settled=false;
-    const watchdog=setTimeout(()=>{
-      if(settled)return;
-      routeFollowStatus.textContent='GPS has not sent a new position yet. Your last known position remains on the map. Try again when safely parked.';
-      routeFollowActive=false;
-      startFollowButton.disabled=false;
-    },35000);
-    gpsWatchId=navigator.geolocation.watchPosition(pos=>{
-      settled=true;clearTimeout(watchdog);
-      latestGpsPosition=pos;
-      showGpsPosition(pos);
-      updateRouteFollow(pos);
-      routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
-    },error=>{
-      settled=true;clearTimeout(watchdog);
-      routeFollowStatus.textContent='GPS tracking error: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
-      routeFollowActive=false;startFollowButton.disabled=false;gpsWatchId=null;
-    },{enableHighAccuracy:true,maximumAge:3000,timeout:25000});
-  }
+  routeFollowStatus.textContent='Follow started. Requesting a fresh GPS position from your phone…';
+  if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
+  let settled=false;
+  const watchdog=setTimeout(()=>{
+    if(settled)return;
+    routeFollowStatus.textContent='No fresh GPS position arrived within 35 seconds. Check that phone Location is on and try again outdoors.';
+    routeFollowActive=false;
+    startFollowButton.disabled=false;
+    if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
+  },35000);
+  gpsWatchId=navigator.geolocation.watchPosition(pos=>{
+    settled=true;
+    clearTimeout(watchdog);
+    latestGpsPosition=pos;
+    showGpsPosition(pos);
+    updateRouteFollow(pos);
+    routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
+  },error=>{
+    settled=true;
+    clearTimeout(watchdog);
+    routeFollowStatus.textContent='GPS tracking error: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
+    routeFollowActive=false;
+    startFollowButton.disabled=false;
+    if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
+  },{enableHighAccuracy:true,maximumAge:0,timeout:25000});
 });
 stopFollowButton.addEventListener('click',()=>{
   routeFollowActive=false;
