@@ -496,13 +496,16 @@ previewRouteButton.addEventListener('click',async()=>{
       if(!relevant.length){
         const none=document.createElement('p');none.textContent='No tagged restriction records were found within approximately 75 metres of the route points in the current snapshot. This is not a clearance: the dataset is incomplete and the car route has not been checked for coach suitability.';stepsBox.appendChild(none);
       }else{
-        const summary=document.createElement('p');summary.textContent=relevant.length+' possible nearby restriction record(s) found. Review each original map record and local signs; proximity alone does not prove it applies to the route.';stepsBox.appendChild(summary);
+        const legend=document.createElement('div');legend.style.display='flex';legend.style.flexWrap='wrap';legend.style.gap='8px';legend.style.margin='10px 0 14px';
+        const redKey=document.createElement('span');redKey.textContent='RED — possible coach profile conflict';redKey.style.cssText='display:inline-block;padding:7px 10px;border:1px solid #ef4444;border-radius:8px;background:#451d25;color:#fff;font-weight:800';legend.appendChild(redKey);
+        const amberKey=document.createElement('span');amberKey.textContent='AMBER — restriction record to check';amberKey.style.cssText='display:inline-block;padding:7px 10px;border:1px solid #f59e0b;border-radius:8px;background:#49351a;color:#fff;font-weight:800';legend.appendChild(amberKey);stepsBox.appendChild(legend);
+        const summary=document.createElement('p');summary.textContent=relevant.length+' possible restriction record(s) found within about 75 m of the route. Red means the recorded limit or access tag may conflict with your coach profile. Amber means a restriction is recorded but no profile conflict was identified. Check the original record and road signs.';stepsBox.appendChild(summary);
         let profileConflictCount=0;
         relevant.slice(0,25).forEach(match=>{
           const record=match.record,tags={...(record.tags||{}),...(record.restrictions||{})};
           const dimensionTags=['maxheight','maxwidth','maxlength','maxweight'].filter(key=>tags[key]!==undefined);
           if(match.conflicts.length) profileConflictCount++;
-          if((dimensionTags.length||match.conflicts.length)&&Number.isFinite(record.lat)&&Number.isFinite(record.lon)){
+          if(Number.isFinite(record.lat)&&Number.isFinite(record.lon)){
             const markerConflict=match.conflicts.length>0;
             const marker=L.circleMarker([record.lat,record.lon],{radius:8,color:markerConflict?'#ef4444':'#f59e0b',weight:2,fillColor:markerConflict?'#ef4444':'#f59e0b',fillOpacity:0.9}).addTo(restrictionMarkerLayer);
             const popup=document.createElement('div');
@@ -513,12 +516,14 @@ previewRouteButton.addEventListener('click',async()=>{
             marker.bindPopup(popup);
           }
           const row=document.createElement('div');row.className='traffic-item';
-          const title=document.createElement('strong');title.textContent=(record.name||record.road||record.id)+' — about '+Math.round(match.distance)+' m from route';row.appendChild(title);
-          const detail=document.createElement('div');
+          row.style.cssText='padding:12px;margin:10px 0;border:1px solid '+(match.conflicts.length?'#ef4444':'#f59e0b')+';border-left-width:5px;border-radius:10px;background:'+(match.conflicts.length?'#351b25':'#382d1c');
+          const status=document.createElement('strong');status.textContent=match.conflicts.length?'RED — POSSIBLE COACH CONFLICT':'AMBER — RESTRICTION TO CHECK';status.style.cssText='display:block;margin-bottom:5px;color:#fff;font-size:.95rem';row.appendChild(status);
+          const title=document.createElement('div');title.textContent=(record.name||record.road||record.id)+' — about '+Math.round(match.distance)+' m from route';title.style.fontWeight='800';row.appendChild(title);
+          const detail=document.createElement('div');detail.style.margin='6px 0';
           const details=['maxheight','maxwidth','maxlength','maxweight','hgv','access','vehicle','motor_vehicle'].filter(key=>tags[key]!==undefined).map(key=>key+': '+tags[key]);
           detail.textContent=details.join(' · ')||'Restriction-related map tags recorded';row.appendChild(detail);
-          if(match.conflicts.length){const conflict=document.createElement('div');conflict.textContent='Possible profile conflict: '+match.conflicts.join('; ');conflict.style.color='#ffcc70';conflict.style.fontWeight='800';row.appendChild(conflict);}
-          const note=document.createElement('small');note.textContent='Potential warning only — unverified OpenStreetMap data. Proximity and tag meaning must be checked; no automatic pass/fail decision is made.';row.appendChild(note);
+          if(match.conflicts.length){const conflict=document.createElement('div');conflict.textContent='Possible profile conflict: '+match.conflicts.join('; ');conflict.style.color='#ffb4b4';conflict.style.fontWeight='800';row.appendChild(conflict);}
+          const note=document.createElement('small');note.textContent='Unverified community map data. Distance from route does not prove this restriction applies to your road or direction. Check signs and authoritative information.';row.appendChild(note);
           if(record.osmUrl){const link=document.createElement('a');link.href=record.osmUrl;link.target='_blank';link.rel='noopener';link.textContent='Check original map record';link.style.display='inline-block';link.style.marginTop='5px';link.style.color='#70e2c4';row.appendChild(link);}
           stepsBox.appendChild(row);
         });
