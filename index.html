@@ -44,6 +44,18 @@
     <p class="small">Map data © OpenStreetMap contributors. GPS availability and accuracy depend on your phone, browser permissions and signal. Use only when safely parked; this is not navigation yet.</p>
   </section>
 
+
+  <section class="card" id="routePlanner">
+    <h1>Journey route preview</h1>
+    <p>Enter a start and destination to preview a standard road route on the map. The Scania Irizar i6 profile is set to 3.7 m high, but this preview does not check bridge heights, width, weight, coach access or turning restrictions.</p>
+    <div class="notice"><strong>Important:</strong> This is a general car-route preview, not coach navigation and not a coach-safe route. Do not follow it as driving instructions. Check an approved coach/HGV navigation system, signs and restrictions before travelling.</div>
+    <label for="routeStart">Starting point</label><input id="routeStart" autocomplete="street-address" placeholder="e.g. Tredegar, Wales" required>
+    <label for="routeDestination">Destination</label><input id="routeDestination" autocomplete="street-address" placeholder="e.g. Cardiff, Wales" required>
+    <div class="gps-actions"><button type="button" id="previewRouteButton">Preview route on map</button><button type="button" class="secondary" id="clearRouteButton">Clear route</button></div>
+    <div id="routeStatus" class="gps-status" role="status" aria-live="polite">No route preview requested.</div>
+    <p class="small">Route preview uses OpenStreetMap search and the OSRM standard driving profile. It does not use the vehicle dimensions as routing constraints. Use only while safely parked.</p>
+  </section>
+
   <section class="card" id="trafficSection">
     <h1>Wales live traffic & roadworks</h1>
     <p>Official Traffic Wales reports for incidents, major events and roadworks on Welsh motorways and trunk roads. Traffic Wales says its RSS feeds are updated every five minutes. This is an incident/roadworks notice service, not a measured live traffic-speed layer.</p>
@@ -182,6 +194,48 @@ stopLocationButton.addEventListener('click',()=>{
   gpsMessage('Location updates stopped. The last displayed position remains on the map.');
 });
 
+
+
+const routeStatus=document.getElementById('routeStatus');
+const previewRouteButton=document.getElementById('previewRouteButton');
+const clearRouteButton=document.getElementById('clearRouteButton');
+let routeLayer=null;
+async function findRoutePlace(query){
+  const url='https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=gb&q='+encodeURIComponent(query);
+  const response=await fetch(url,{headers:{'Accept':'application/json'}});
+  if(!response.ok) throw new Error('Place search failed (HTTP '+response.status+').');
+  const places=await response.json();
+  if(!places.length) throw new Error('Could not find: '+query+'. Try adding a town or postcode.');
+  return {lat:Number(places[0].lat),lon:Number(places[0].lon),label:places[0].display_name};
+}
+previewRouteButton.addEventListener('click',async()=>{
+  const start=document.getElementById('routeStart').value.trim();
+  const destination=document.getElementById('routeDestination').value.trim();
+  if(!start||!destination){routeStatus.textContent='Enter both a starting point and a destination.';return;}
+  if(!initGpsMap()) return;
+  previewRouteButton.disabled=true;
+  routeStatus.textContent='Finding the places and requesting a standard driving route…';
+  try{
+    const [from,to]=await Promise.all([findRoutePlace(start),findRoutePlace(destination)]);
+    const url='https://router.project-osrm.org/route/v1/driving/'+from.lon+','+from.lat+';'+to.lon+','+to.lat+'?overview=full&geometries=geojson&steps=false';
+    const response=await fetch(url);
+    if(!response.ok) throw new Error('Route service failed (HTTP '+response.status+').');
+    const data=await response.json();
+    if(data.code!=='Ok'||!data.routes?.length) throw new Error('No route was returned for those locations.');
+    const route=data.routes[0];
+    if(routeLayer) gpsMap.removeLayer(routeLayer);
+    routeLayer=L.geoJSON(route.geometry,{style:{color:'#42c6a5',weight:6,opacity:0.9}}).addTo(gpsMap);
+    gpsMap.fitBounds(routeLayer.getBounds().pad(0.12));
+    const km=(route.distance/1000).toFixed(1);
+    const mins=Math.round(route.duration/60);
+    routeStatus.textContent='Preview: '+from.label+' → '+to.label+'. Standard driving route: about '+km+' km; estimated '+mins+' minutes. NOT checked for 3.7 m coach height, width, length, weight, access or turning suitability.';
+  }catch(error){routeStatus.textContent='Could not create route preview: '+error.message+' This is not a coach-safe route.';}
+  finally{previewRouteButton.disabled=false;}
+});
+clearRouteButton.addEventListener('click',()=>{
+  if(routeLayer&&gpsMap){gpsMap.removeLayer(routeLayer);routeLayer=null;}
+  routeStatus.textContent='Route preview cleared.';
+});
 
 const trafficStatus=document.getElementById('trafficStatus');
 const trafficList=document.getElementById('trafficList');
