@@ -323,30 +323,35 @@ function startSharedGpsWatch(){
   if(!navigator.geolocation){gpsMessage('This browser does not provide GPS location.');return false;}
   if(!window.isSecureContext){gpsMessage('GPS requires the secure HTTPS website.');return false;}
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
-  gpsMessage('Asking Chrome for one fresh GPS position…');
-  // Match the standalone GPS test that successfully returned a position.
-  navigator.geolocation.getCurrentPosition(position=>{
+  // Reuse a very recent successful fix immediately; do not make Follow wait
+  // for a second getCurrentPosition request that may remain pending in Chrome.
+  if(latestGpsPosition && Date.now()-latestGpsPosition.timestamp<120000){
+    handleSharedGpsPosition(latestGpsPosition);
+    if(routeFollowActive){
+      routeFollowStatus.textContent='GPS connected using your recent fix. Waiting for live GPS updates…';
+    }
+  }else{
+    gpsMessage('Waiting for a fresh GPS update from Chrome…');
+    if(routeFollowActive){
+      routeFollowStatus.textContent='Follow started. Waiting for the first live GPS update…';
+    }
+  }
+  // Start watchPosition directly. It supplies the first fix as well as updates,
+  // avoiding a separate getCurrentPosition call before the watch can begin.
+  gpsWatchId=navigator.geolocation.watchPosition(position=>{
     handleSharedGpsPosition(position);
-    // Start continuous updates only after the first fix has arrived.
-    gpsWatchId=navigator.geolocation.watchPosition(pos=>{
-      handleSharedGpsPosition(pos);
-    },error=>{
-      gpsError(error);
-      if(routeFollowActive){
-        routeFollowStatus.textContent='GPS update error: '+({1:'permission denied.',2:'position unavailable.',3:'request timed out.'}[error.code]||'unknown error');
-        routeFollowActive=false;
-        startFollowButton.disabled=false;
-      }
-      if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
-    },{enableHighAccuracy:false,maximumAge:5000,timeout:25000});
+    if(routeFollowActive && routeFollowStatus.textContent.startsWith('GPS connected.')){
+      routeFollowStatus.textContent='GPS connected. Route-follow preview is active. No spoken turn instructions; not coach-safe navigation.';
+    }
   },error=>{
     gpsError(error);
     if(routeFollowActive){
-      routeFollowStatus.textContent='Chrome could not return the first GPS position: '+({1:'permission denied.',2:'position unavailable.',3:'request timed out.'}[error.code]||error.message||'unknown error');
+      routeFollowStatus.textContent='Live GPS error: '+({1:'permission denied.',2:'position unavailable.',3:'request timed out.'}[error.code]||error.message||'unknown error');
       routeFollowActive=false;
       startFollowButton.disabled=false;
     }
-  },{enableHighAccuracy:false,maximumAge:0,timeout:25000});
+    if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
+  },{enableHighAccuracy:true,maximumAge:0,timeout:30000});
   return true;
 }
 locateButton.addEventListener('click',()=>{
