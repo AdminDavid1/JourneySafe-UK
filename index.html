@@ -73,6 +73,19 @@
     <div id="trafficList" class="status" aria-live="polite">No traffic notices loaded.</div>
     <p class="small">Only feed entries that contain explicit geographic coordinates will be placed on the map. Notices without coordinates will remain in the list with no guessed pin. If the source blocks browser access, use the official Traffic Wales links above. Source: Traffic Wales; feeds cover Welsh motorways and trunk roads and may not cover local streets.</p>
   </section>
+  <section class="card" id="walesRestrictions">
+    <h1>Wales vehicle restrictions (community data)</h1>
+    <p>Browse mapped OpenStreetMap records for height, width, weight, length, axle-load and HGV restrictions across a Wales-wide search area.</p>
+    <div class="notice"><strong>Not a safety clearance:</strong> These are community-maintained, unverified map records. Coverage is incomplete and the search boundary may include a small border fringe outside Wales. No record at a location does not mean the road is clear. This layer does not yet alter route calculations.</div>
+    <div class="gps-actions">
+      <button type="button" id="loadRestrictionsButton">Load restriction records</button>
+      <button type="button" class="secondary" id="clearRestrictionsButton">Clear restriction pins</button>
+    </div>
+    <div id="restrictionsStatus" class="gps-status" role="status" aria-live="polite">Restriction data has not been loaded.</div>
+    <div id="restrictionsList" class="status" aria-live="polite">No restriction records loaded.</div>
+    <p class="small">Source: OpenStreetMap contributors. Records link to their original OSM objects. Data is refreshed by a scheduled GitHub workflow when the import succeeds. Always verify restrictions with official signs, road authorities and an appropriate vehicle-routing service.</p>
+  </section>
+
   <section class="card" id="vehicleProfiles">
     <h1>Vehicle profile</h1>
     <p>Starter reference: Scania Irizar i6 coach. Planning dimensions currently set to 3.7 m high and 2.55 m wide; length is a provisional 15 m placeholder. These are not verified measurements of your specific coach.</p>
