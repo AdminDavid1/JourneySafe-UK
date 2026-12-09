@@ -325,6 +325,61 @@ clearTrafficButton.addEventListener('click',()=>{
   trafficStatus.textContent='Traffic map markers cleared. Reload the feeds to check for current notices.';
 });
 
+
+const restrictionsStatus=document.getElementById('restrictionsStatus');
+const restrictionsList=document.getElementById('restrictionsList');
+const loadRestrictionsButton=document.getElementById('loadRestrictionsButton');
+const clearRestrictionsButton=document.getElementById('clearRestrictionsButton');
+let restrictionsLayer=null;
+function restrictionSummary(record){
+  return Object.entries(record.restrictions||{}).map(([key,value])=>key+': '+value).join(' · ');
+}
+function renderRestrictions(data){
+  const records=Array.isArray(data.records)?data.records:[];
+  if(!restrictionsLayer) restrictionsLayer=L.layerGroup().addTo(gpsMap);
+  restrictionsLayer.clearLayers();
+  const mapped=records.filter(r=>Number.isFinite(r.lat)&&Number.isFinite(r.lon));
+  mapped.forEach(record=>{
+    const summary=restrictionSummary(record)||'Vehicle restriction tag recorded';
+    const title=record.name||record.road||record.id;
+    const popup='<strong>'+escapeHtml(title)+'</strong><br>'+escapeHtml(summary)+'<br><small>Unverified OpenStreetMap record</small><br><a href="'+escapeHtml(record.osmUrl||'https://www.openstreetmap.org/')+'" target="_blank" rel="noopener">View original OSM record</a>';
+    L.circleMarker([record.lat,record.lon],{radius:7,color:'#ffcc70',weight:2,fillColor:'#ffcc70',fillOpacity:0.8}).bindPopup(popup).addTo(restrictionsLayer);
+  });
+  restrictionsList.replaceChildren();
+  if(!records.length){restrictionsList.textContent='No restriction records were returned. This does not mean roads are unrestricted.';}
+  else{
+    records.slice(0,30).forEach(record=>{
+      const row=document.createElement('div');row.className='traffic-item';
+      const title=document.createElement('strong');title.textContent=record.name||record.road||record.id;row.appendChild(title);
+      const detail=document.createElement('div');detail.textContent=restrictionSummary(record)||'Vehicle restriction tag recorded';row.appendChild(detail);
+      const meta=document.createElement('small');meta.textContent='OpenStreetMap · unverified community data';row.appendChild(meta);
+      if(record.osmUrl){const link=document.createElement('a');link.href=record.osmUrl;link.target='_blank';link.rel='noopener';link.textContent='View original record';link.style.display='inline-block';link.style.marginTop='5px';link.style.color='#70e2c4';row.appendChild(link);}
+      restrictionsList.appendChild(row);
+    });
+    if(records.length>30){const more=document.createElement('p');more.textContent='Showing first 30 of '+records.length+' records in the list. All mapped records are shown on the map.';restrictionsList.appendChild(more);}
+  }
+  restrictionsStatus.textContent=records.length+' community restriction records loaded; '+mapped.length+' mapped. Snapshot: '+(data.updatedAt?new Date(data.updatedAt).toLocaleString():'date not supplied')+'. '+(data.warning||'');
+  if(mapped.length){const bounds=L.latLngBounds(mapped.map(r=>[r.lat,r.lon]));gpsMap.fitBounds(bounds.pad(0.12));}
+}
+loadRestrictionsButton.addEventListener('click',async()=>{
+  if(!initGpsMap()) return;
+  loadRestrictionsButton.disabled=true;
+  restrictionsStatus.textContent='Loading the latest Wales restriction snapshot…';
+  try{
+    const response=await fetch('./wales-restrictions.json?refresh='+Date.now(),{cache:'no-store'});
+    if(!response.ok) throw new Error('Snapshot unavailable (HTTP '+response.status+').');
+    const data=await response.json();
+    renderRestrictions(data);
+  }catch(error){
+    restrictionsStatus.textContent='Could not load restriction data: '+error.message+'. Please try again later.';
+    restrictionsList.textContent='No restriction data loaded. This is not confirmation that roads are clear.';
+  }finally{loadRestrictionsButton.disabled=false;}
+});
+clearRestrictionsButton.addEventListener('click',()=>{
+  if(restrictionsLayer) restrictionsLayer.clearLayers();
+  restrictionsStatus.textContent='Restriction map pins cleared. Reload the snapshot to display them again.';
+});
+
 const form=document.getElementById('reportForm');
 form.addEventListener('submit',e=>{
   e.preventDefault();
