@@ -235,22 +235,21 @@ loadTrafficButton.addEventListener('click',async()=>{
   if(!window.L){trafficStatus.textContent='The map library is unavailable. Check your connection and reload.';return;}
   if(!initGpsMap()) return;
   if(!trafficLayer) trafficLayer=L.layerGroup().addTo(gpsMap);
-  loadTrafficButton.disabled=true;trafficStatus.textContent='Loading official Traffic Wales feeds…';
+  loadTrafficButton.disabled=true;trafficStatus.textContent='Loading the latest published Traffic Wales snapshot…';
   try{
-    const results=await Promise.all(trafficFeeds.map(async feed=>{
-      const response=await fetch(feed.url,{cache:'no-store'});
-      if(!response.ok) throw new Error('Traffic Wales returned HTTP '+response.status+'.');
-      return parseTrafficFeed(await response.text(),feed.label);
-    }));
-    const items=results.flat();
+    const response=await fetch('./traffic-data.json?refresh='+Date.now(),{cache:'no-store'});
+    if(!response.ok) throw new Error('Traffic snapshot not available yet (HTTP '+response.status+').');
+    const data=await response.json();
+    const items=Array.isArray(data.items)?data.items:[];
     trafficLayer.clearLayers();
     renderTrafficNotices(items);
-    const mapped=items.filter(item=>item.lat!==null&&item.lon!==null&&item.lat>=49&&item.lat<=61&&item.lon>=-9&&item.lon<=3);
+    const mapped=items.filter(item=>Number.isFinite(item.lat)&&Number.isFinite(item.lon)&&item.lat>=49&&item.lat<=61&&item.lon>=-9&&item.lon<=3);
     if(mapped.length===1) gpsMap.setView([mapped[0].lat,mapped[0].lon],11);
     else if(mapped.length>1){const bounds=L.latLngBounds(mapped.map(item=>[item.lat,item.lon]));gpsMap.fitBounds(bounds.pad(0.15));}
+    trafficStatus.textContent=(data.updatedAt?'Snapshot generated '+new Date(data.updatedAt).toLocaleString()+'. ':'')+items.length+' official notices loaded; '+mapped.length+' mapped using coordinates supplied by the feed. '+(data.warning||'');
   }catch(error){
-    trafficStatus.textContent='Could not load the feeds directly in this browser ('+error.message+'). This may be a cross-origin restriction. No traffic pins have been invented. Open the official Traffic Wales feed links above to view the live notices.';
-    trafficList.textContent='Feed unavailable in-app. You can still open the official incident and roadworks feeds using the links above.';
+    trafficStatus.textContent='Traffic snapshot could not be loaded ('+error.message+'). The background feed updater may still be running for its first time. No traffic pins have been invented.';
+    trafficList.textContent='No traffic data loaded. Please try again later or open the official Traffic Wales links above.';
   }finally{loadTrafficButton.disabled=false;}
 });
 clearTrafficButton.addEventListener('click',()=>{
