@@ -370,41 +370,69 @@ startFollowButton.addEventListener('click',()=>{
   if(!window.isSecureContext){routeFollowStatus.textContent='GPS requires the secure HTTPS website.';return;}
   routeFollowActive=true;
   startFollowButton.disabled=true;
-  routeFollowStatus.textContent='Follow started. Asking Chrome for one fresh GPS fix…';
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
   let settled=false;
+  let elapsed=0;
+  let permissionState='not checked';
+  routeFollowStatus.textContent='GPS diagnostic started. Checking Chrome permission…';
+  const heartbeat=setInterval(()=>{
+    if(settled)return;
+    elapsed+=5;
+    routeFollowStatus.textContent='Chrome location permission: '+permissionState+'. Waiting for GPS response ('+elapsed+' seconds)…';
+  },5000);
   const watchdog=setTimeout(()=>{
     if(settled)return;
-    routeFollowStatus.textContent='No GPS response within 30 seconds. Chrome has not returned a fresh location.';
+    settled=true;
+    clearInterval(heartbeat);
+    routeFollowStatus.textContent='GPS diagnostic: no location callback after 25 seconds. Chrome permission: '+permissionState+'. Page visible: '+(document.visibilityState==='visible'?'yes':'no')+'. Secure HTTPS: yes. This points to Chrome not completing its GPS request.';
     routeFollowActive=false;
     startFollowButton.disabled=false;
-  },30000);
-  navigator.geolocation.getCurrentPosition(pos=>{
-    settled=true;
-    clearTimeout(watchdog);
-    latestGpsPosition=pos;
-    showGpsPosition(pos);
-    updateRouteFollow(pos);
-    routeFollowStatus.textContent='GPS connected. Starting continuous route-follow updates…';
-    gpsWatchId=navigator.geolocation.watchPosition(next=>{
-      latestGpsPosition=next;
-      showGpsPosition(next);
-      if(routeFollowActive)updateRouteFollow(next);
+  },25000);
+  const requestPosition=()=>{
+    routeFollowStatus.textContent='Chrome location permission: '+permissionState+'. Requesting one GPS position…';
+    navigator.geolocation.getCurrentPosition(pos=>{
+      if(settled)return;
+      settled=true;
+      clearTimeout(watchdog);
+      clearInterval(heartbeat);
+      latestGpsPosition=pos;
+      showGpsPosition(pos);
+      updateRouteFollow(pos);
+      routeFollowStatus.textContent='GPS diagnostic passed. Chrome returned a position. Starting continuous route-follow updates…';
+      gpsWatchId=navigator.geolocation.watchPosition(next=>{
+        latestGpsPosition=next;
+        showGpsPosition(next);
+        if(routeFollowActive)updateRouteFollow(next);
+      },error=>{
+        if(routeFollowActive){
+          routeFollowStatus.textContent='GPS fix received, but live updates stopped: '+({1:'permission denied.',2:'location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
+          routeFollowActive=false;
+          startFollowButton.disabled=false;
+          gpsWatchId=null;
+        }
+      },{enableHighAccuracy:true,maximumAge:3000,timeout:25000});
     },error=>{
-      if(routeFollowActive){
-        routeFollowStatus.textContent='GPS connected, but continuous updates stopped: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
-        routeFollowActive=false;
-        startFollowButton.disabled=false;
-        gpsWatchId=null;
-      }
-    },{enableHighAccuracy:true,maximumAge:3000,timeout:25000});
-  },error=>{
-    settled=true;
-    clearTimeout(watchdog);
-    routeFollowStatus.textContent='GPS request error: '+({1:'location permission denied.',2:'phone location unavailable.',3:'GPS timed out.'}[error.code]||'unknown error');
-    routeFollowActive=false;
-    startFollowButton.disabled=false;
-  },{enableHighAccuracy:false,maximumAge:15000,timeout:15000});
+      if(settled)return;
+      settled=true;
+      clearTimeout(watchdog);
+      clearInterval(heartbeat);
+      routeFollowStatus.textContent='GPS diagnostic error. Chrome returned code '+error.code+': '+({1:'permission denied.',2:'position unavailable.',3:'request timed out.'}[error.code]||'unknown error')+' Permission: '+permissionState+'.';
+      routeFollowActive=false;
+      startFollowButton.disabled=false;
+    },{enableHighAccuracy:false,maximumAge:15000,timeout:20000});
+  };
+  if(navigator.permissions&&navigator.permissions.query){
+    navigator.permissions.query({name:'geolocation'}).then(permission=>{
+      permissionState=permission.state;
+      requestPosition();
+    }).catch(()=>{
+      permissionState='query unavailable';
+      requestPosition();
+    });
+  }else{
+    permissionState='API unavailable';
+    requestPosition();
+  }
 });
 stopFollowButton.addEventListener('click',()=>{
   routeFollowActive=false;
