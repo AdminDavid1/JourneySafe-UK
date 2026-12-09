@@ -39,7 +39,7 @@ jobs:
             return m ? decode(m[1]) : '';
           }
           function getLink(xml) {
-            const href = xml.match(/<(?:[\\w.-]+:)?link\\b[^>]*href=["']([^"']+)["'][^>]*\\/?\\s*>/i);
+            const href = xml.match(/<(?:[\w.-]+:)?link\b[^>]*href=["']([^"']+)["'][^>]*\/?\s*>/i);
             return href ? decode(href[1]) : tag(xml, 'link');
           }
           (async () => {
