@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T23:04:40.415Z",
+  "updatedAt": "2026-12-09T23:20:07.487Z",
   "items": [
+    {
+      "title": "A40 : Northbound : Raglan to Mitchel Troy : Incident : Closed :",
+      "description": "Description: A40 : Northbound : Raglan to Mitchel Troy : Incident : Closed :, Start time: 09/12/2026 23:00 , Expected end time: 10/12/2026 14:58, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 23:00",
+      "link": "https://traffic.wales/road-traffic-alerts/596530",
+      "date": "Wed, 09 Dec 2026 23:00:06 +0000",
+      "lat": 51.76587,
+      "lon": -2.856199,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :",
       "description": "Description: M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 9:02",
