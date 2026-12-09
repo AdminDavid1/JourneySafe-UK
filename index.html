@@ -289,8 +289,10 @@ function showGpsPosition(position){
   try{localStorage.setItem('journeysafe-uk-last-location-v1',JSON.stringify({lat,lon,accuracy,timestamp:position.timestamp}));}catch(e){}
   if(!initGpsMap()) return;
   const point=[lat,lon];
+  const firstGpsFix=!gpsMarker;
   if(!gpsMarker) gpsMarker=L.marker(point).addTo(gpsMap).bindPopup('Your phone GPS position');
   else gpsMarker.setLatLng(point);
+  if(firstGpsFix) gpsMap.setView(point,15);
   if(!gpsAccuracy) gpsAccuracy=L.circle(point,{radius:accuracy,color:'#42c6a5',fillOpacity:0.12}).addTo(gpsMap);
   else gpsAccuracy.setLatLng(point).setRadius(accuracy);
   // GPS updates only move the position marker. Do not recenter the map or reopen
