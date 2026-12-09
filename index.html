@@ -369,8 +369,19 @@ startFollowButton.addEventListener('click',()=>{
   if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
   routeFollowActive=true;
   startFollowButton.disabled=true;
-  routeFollowStatus.textContent='Asking your phone for its location. Check for a location permission message from Chrome.';
+  routeFollowStatus.textContent='Requesting GPS from Chrome… waiting for the phone to respond.';
+  let gpsRequestFinished=false;
+  const gpsWatchdog=setTimeout(()=>{
+    if(gpsRequestFinished)return;
+    gpsRequestFinished=true;
+    routeFollowActive=false;
+    startFollowButton.disabled=false;
+    routeFollowStatus.textContent='Chrome has not responded to the GPS request after 35 seconds. The app is not receiving a location result. Close this page, reopen JourneySafe in Chrome, and try “Show my location” in the Map & GPS tab. If that also hangs, Chrome or Android is blocking/stalling the location service.';
+  },35000);
   navigator.geolocation.getCurrentPosition(position=>{
+    if(gpsRequestFinished)return;
+    gpsRequestFinished=true;
+    clearTimeout(gpsWatchdog);
     showGpsPosition(position);
     updateRouteFollow(position);
     routeFollowStatus.textContent='GPS connected. Route following is active. Keep this page open; this is a location preview, not coach-safe navigation.';
@@ -383,6 +394,9 @@ startFollowButton.addEventListener('click',()=>{
       gpsWatchId=null;
     },{enableHighAccuracy:true,maximumAge:3000,timeout:25000});
   },error=>{
+    if(gpsRequestFinished)return;
+    gpsRequestFinished=true;
+    clearTimeout(gpsWatchdog);
     routeFollowStatus.textContent='Could not get GPS: '+({1:'permission denied. In Chrome, tap the icon beside the website address, open Permissions, and allow Location.',2:'phone location unavailable. Turn on Location in phone settings and try outdoors.',3:'request timed out. Try again outdoors.'}[error.code]||'unknown error')+'.';
     routeFollowActive=false;
     startFollowButton.disabled=false;
