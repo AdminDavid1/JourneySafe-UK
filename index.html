@@ -80,7 +80,7 @@
     </div>
     <section class="card dashboard-status">
       <h2>Your vehicle planning profile</h2>
-      <p><strong>Scania Irizar i6</strong> · 3.7 m high · 2.55 m wide · 15 m provisional length.</p>
+      <p><strong>Scania Irizar i6</strong> · 3.7 m high · 2.55 m wide · 14 m length.</p>
       <p class="small">These are planning values, not verified measurements. The route preview does not apply vehicle dimensions or provide coach-safe routing.</p>
     </section>
     <section class="card dashboard-status">
@@ -160,15 +160,15 @@
   <section class="tab-panel" id="panel-vehicle" role="tabpanel" aria-labelledby="tab-vehicle">
   <section class="card" id="vehicleProfiles">
     <h1>Vehicle profile</h1>
-    <p>Starter reference: Scania Irizar i6 coach. Planning dimensions currently set to 3.7 m high and 2.55 m wide; length is a provisional 15 m placeholder. These are not verified measurements of your specific coach.</p>
-    <div class="notice"><strong>Planning profile only:</strong> Height 3.7 m; width 2.55 m; provisional length 15 m. Confirm all actual overall measurements and gross weight from the vehicle documents or operator. The current route preview does not apply these dimensions to route calculations and does not detect restricted roads or low bridges.</div>
+    <p>Starter reference: Scania Irizar i6 coach. Planning dimensions currently set to 3.7 m high and 2.55 m wide; length is set to 14 m. These are not verified measurements of your specific coach.</p>
+    <div class="notice"><strong>Planning profile only:</strong> Height 3.7 m; width 2.55 m; length 14 m. Confirm all actual overall measurements and gross weight from the vehicle documents or operator. The current route preview does not apply these dimensions to route calculations and does not detect restricted roads or low bridges.</div>
     <form id="vehicleForm">
       <label for="vehicleName">Vehicle name</label><input id="vehicleName" required value="Scania Irizar i6 — planning placeholder">
       <label for="vehicleType">Vehicle type</label><select id="vehicleType" required><option>Single-deck coach</option></select>
       <div class="grid">
         <div><label for="vehicleHeight">Height (metres)</label><input id="vehicleHeight" type="number" min="0" step="0.001" required value="3.7"></div>
         <div><label for="vehicleWidth">Width (metres)</label><input id="vehicleWidth" type="number" min="0" step="0.001" required value="2.55"></div>
-        <div><label for="vehicleLength">Length (metres)</label><input id="vehicleLength" type="number" min="0" step="0.01" required value="15"></div>
+        <div><label for="vehicleLength">Length (metres)</label><input id="vehicleLength" type="number" min="0" step="0.01" required value="14"></div>
         <div><label for="vehicleWeight">Gross weight (tonnes)</label><input id="vehicleWeight" type="number" min="0" step="0.1" placeholder="Leave blank until confirmed"></div>
       </div>
       <label for="planningSpeed">Planning speed (mph)</label><input id="planningSpeed" type="number" min="1" max="100" value="62" required>
@@ -457,7 +457,7 @@ previewRouteButton.addEventListener('click',async()=>{
         const number=id=>{const value=Number(document.getElementById(id)?.value);return Number.isFinite(value)&&value>0?value:null;};
         const saved=(()=>{try{return JSON.parse(localStorage.getItem('journeysafe-uk-vehicles-v1')||'[]');}catch{return [];}})();
         const latest=saved.length?saved[saved.length-1]:null;
-        return {height:number('vehicleHeight')??latest?.height??3.7,width:number('vehicleWidth')??latest?.width??2.55,length:number('vehicleLength')??latest?.length??15,weight:number('vehicleWeight')??latest?.weight??null};
+        return {height:number('vehicleHeight')??latest?.height??3.7,width:number('vehicleWidth')??latest?.width??2.55,length:number('vehicleLength')??latest?.length??14,weight:number('vehicleWeight')??latest?.weight??null};
       })();
       const parseOsmMeasure=(raw,key)=>{
         if(raw===undefined||raw===null)return null;
