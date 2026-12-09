@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:54:15.356Z",
+  "updatedAt": "2026-12-09T20:03:01.366Z",
   "items": [
     {
       "title": "A465 : Westbound : Neath to Llandarcy : Incident : Road closed : Due to Accident : Delays",
@@ -93,9 +93,9 @@
     },
     {
       "title": "M4 : Eastbound : J33 Capel Llanilltern : Resurfacing work : Entry slip road closed : Diversions in place : 09/12/26-10/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Resurfacing work : Entry slip road closed : Diversions in place : 09/12/26-10/12/26 2000-0600 :, Start time: 09/12/2026 20:00 , End Date: 10/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 04/12/2026 13:40",
+      "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Resurfacing work : Entry slip road closed : Diversions in place : 09/12/26-10/12/26 2000-0600 :, Start time: 09/12/2026 20:00 , End Date: 10/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 20:00",
       "link": "https://traffic.wales/road-traffic-alerts/596433",
-      "date": "Fri, 04 Dec 2026 13:40:58 +0000",
+      "date": "Wed, 09 Dec 2026 20:00:00 +0000",
       "lat": 51.506802,
       "lon": -3.308591,
       "feed": "Roadworks"
@@ -129,9 +129,9 @@
     },
     {
       "title": "M4 : Eastbound : J23A Magor : Roadworks : Road closed : between the slips 09/12/26-11/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J23A Magor : Roadworks : Road closed : between the slips 09/12/26-11/12/26 2000-0600 :, Start time: 09/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 04/12/2026 13:33",
+      "description": "Description: M4 : Eastbound : J23A Magor : Roadworks : Road closed : between the slips 09/12/26-11/12/26 2000-0600 :, Start time: 09/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 20:00",
       "link": "https://traffic.wales/road-traffic-alerts/596427",
-      "date": "Fri, 04 Dec 2026 13:33:04 +0000",
+      "date": "Wed, 09 Dec 2026 20:00:00 +0000",
       "lat": 51.587032,
       "lon": -2.839719,
       "feed": "Roadworks"
