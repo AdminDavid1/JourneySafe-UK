@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-10T00:02:04.951Z",
+  "updatedAt": "2026-12-10T00:06:17.759Z",
   "items": [
+    {
+      "title": "A494 : Both directions : Hengwm : 16/12/26-18/12/26 0700-1800 : Resurfacing work : Temporary traffic lights : 10mph convoy :",
+      "description": "Description: A494 : Both directions : Hengwm : 16/12/26-18/12/26 0700-1800 : Resurfacing work : Temporary traffic lights : 10mph convoy :, Start time: 16/12/2026 7:00 , End Date: 18/12/2026 18:00, Severity: Moderate, Source: Welsh Government, Last updated: 09/12/2026 10:43",
+      "link": "https://traffic.wales/road-traffic-alerts/596531",
+      "date": "Wed, 09 Dec 2026 10:43:44 +0000",
+      "lat": 52.940647,
+      "lon": -3.531268,
+      "feed": "Roadworks"
+    },
     {
       "title": "M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :",
       "description": "Description: M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 9:02",
