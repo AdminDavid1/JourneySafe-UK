@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a43">
+<title>JourneySafe UK — Coach Routing Test Centre</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#172b4d;background:#f2f5f8}
+*{box-sizing:border-box}body{margin:0}header{background:#102a43;color:#fff;padding:22px 16px}
+main{max-width:760px;margin:auto;padding:16px}.panel{background:#fff;border:1px solid #d7e0e8;border-radius:14px;padding:16px;margin:0 0 14px}
+h1{font-size:1.35rem;margin:0 0 6px}h2{font-size:1.08rem;margin:0 0 12px}.muted{color:#526579;font-size:.92rem}
+.warning{border-left:5px solid #b45309;background:#fff7ed;padding:12px;border-radius:8px}
+label{display:block;font-weight:650;margin:12px 0 5px}input{width:100%;font:inherit;padding:12px;border:1px solid #9aabbc;border-radius:8px;background:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.btn{display:inline-block;border:0;border-radius:9px;padding:12px 16px;font:inherit;font-weight:700;background:#145a86;color:#fff;margin-top:14px}
+.btn.secondary{background:#e5edf4;color:#17324d}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102a43;color:#e8f1f8;padding:12px;border-radius:8px;font-size:.82rem}
+.status{font-weight:700;margin-top:10px}.ok{color:#176b43}.bad{color:#9a3412}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>JourneySafe UK</h1><div>Coach Routing Test Centre · Experimental</div></header>
+<main>
+<section class="panel warning">
+<strong>TEST TOOL ONLY — NOT NAVIGATION</strong>
+<p>This page does not calculate routes, check live restrictions, or confirm a road is suitable for a coach. Do not use it while driving. A successful profile check is not a route-safety check.</p>
+</section>
+<section class="panel">
+<h2>Coach profile — planning values</h2>
+<p class="muted">Starter values previously supplied for the Scania Irizar i6. Confirm every value from the actual vehicle plate and operator documents before any routing test.</p>
+<div class="grid">
+<div><label for="height">Height (metres)</label><input id="height" type="number" min="0.1" max="10" step="0.01" value="3.70"></div>
+<div><label for="width">Width (metres)</label><input id="width" type="number" min="0.1" max="5" step="0.01" value="2.55"></div>
+<div><label for="length">Length (metres)</label><input id="length" type="number" min="0.1" max="30" step="0.01" value="14.00"></div>
+<div><label for="weight">Gross weight (metric tonnes)</label><input id="weight" type="number" min="0.1" max="100" step="0.01" value="14.00"></div>
+</div>
+<div id="validation" class="status" aria-live="polite">Check the entered values.</div>
+<button class="btn" id="check" type="button">Check vehicle profile</button>
+<button class="btn secondary" id="copy" type="button">Copy test profile</button>
+<pre id="profile" aria-live="polite">No profile check completed.</pre>
+</section>
+<section class="panel">
+<h2>Manual restriction test record</h2>
+<p class="muted">Use this to record a known restriction for later comparison with a properly running routing engine. Do not enter a route and assume it has been checked.</p>
+<label for="place">Road, bridge or location</label><input id="place" placeholder="e.g. named bridge or road">
+<label for="restriction">Known restriction and source</label><input id="restriction" placeholder="e.g. signed height limit; source/date">
+<label for="expected">Expected test outcome</label><input id="expected" placeholder="e.g. route must avoid this road">
+<button class="btn" id="record" type="button">Create test record</button>
+<pre id="recordout">No test record created.</pre>
+</section>
+<section class="panel">
+<h2>What is not tested here</h2>
+<ul>
+<li>No Valhalla server is connected.</li>
+<li>No map matching, route calculation or turn instructions.</li>
+<li>No authoritative restriction database is loaded.</li>
+<li>No axle-load, axle-count, direction, time-window or access-exemption validation.</li>
+<li>No coach-safe or legally compliant route certification.</li>
+</ul>
+<p class="muted">Records are created in this page only. They are not uploaded or shared.</p>
+</section>
+<p class="muted">JourneySafe UK development test page. Always obey road signs, restrictions and operator procedures.</p>
+</main>
+<script>
+const ids=['height','width','length','weight'];
+function readProfile(){return Object.fromEntries(ids.map(id=>[id,Number(document.getElementById(id).value)]))}
+function valid(p){return ids.every(id=>Number.isFinite(p[id])&&p[id]>0)}
+function showProfile(){
+ const p=readProfile(),v=document.getElementById('validation'),out=document.getElementById('profile');
+ if(!valid(p)){v.textContent='Invalid profile: enter a positive number for every dimension and weight.';v.className='status bad';out.textContent='Profile not accepted.';return null}
+ v.textContent='Values are present and positive only. They have NOT been verified against the vehicle.';v.className='status ok';
+ out.textContent=JSON.stringify({vehicle:'User-entered coach profile',units:{height:'m',width:'m',length:'m',gross_weight:'metric tonnes'},values:p,verification:'NOT VERIFIED',routing_status:'NO ROUTE ENGINE CONNECTED'},null,2);
+ return p;
+}
+document.getElementById('check').addEventListener('click',showProfile);
+document.getElementById('copy').addEventListener('click',async()=>{const p=showProfile();if(!p)return;try{await navigator.clipboard.writeText(JSON.stringify(p,null,2));document.getElementById('validation').textContent='Profile copied. Values remain unverified.'}catch(e){document.getElementById('validation').textContent='Copy unavailable in this browser. You can select the profile text manually.'}});
+document.getElementById('record').addEventListener('click',()=>{
+ const place=document.getElementById('place').value.trim(),restriction=document.getElementById('restriction').value.trim(),expected=document.getElementById('expected').value.trim();
+ if(!place||!restriction||!expected){document.getElementById('recordout').textContent='Complete all three fields before creating a record.';return}
+ document.getElementById('recordout').textContent=JSON.stringify({location:place,known_restriction:restriction,expected_outcome:expected,status:'UNVERIFIED MANUAL TEST CASE',created_at:new Date().toISOString(),shared:false},null,2);
+});
+</script>
+</body>
+</html>
