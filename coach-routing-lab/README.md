@@ -19,7 +19,7 @@ Do not assume the 14-tonne value is correct for every loaded condition. Axle cou
 
 ## Start a local Wales test server
 
-Requirements: a computer with Docker Engine and the Docker Compose plugin, plus sufficient disk space and memory for a Wales road graph.
+Requirements: a computer with Docker Engine and the Docker Compose plugin, plus sufficient disk space and memory for a Wales road graph. The Compose file pins the Valhalla scripted image to version 3.9.1 and limits the service to two threads for a more repeatable, less resource-intensive test.
 
 From this folder, run:
 
@@ -54,7 +54,7 @@ curl -sS -X POST 'http://localhost:8002/route' \
   --data-binary @sample-bus-route.json
 ```
 
-The request uses Valhalla's `bus` costing with the entered dimensions and gross weight. The `exclude_restricted` location search filter helps prevent snapping the start/end points onto edges where the costing vehicle exceeds recorded restrictions. It is not a substitute for checking the complete route and does not make missing or inaccurate map data safe.
+The request uses Valhalla's `bus` costing with the entered dimensions and gross weight. The `exclude_restricted` location search filter helps prevent snapping the start/end points onto edges where the costing vehicle exceeds recorded restrictions. The API documentation explicitly notes that this location filter does not consider time-dependent restrictions or restrictions that exempt destination access. Vehicle dimensions and weight are also supplied to the bus costing model, but the actual behavior must be tested against the pinned server version. This is not a substitute for checking the complete route and does not make missing or inaccurate map data safe.
 
 ## Known limitations — do not skip
 
