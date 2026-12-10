@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-10T07:25:05.116Z",
+  "updatedAt": "2026-12-10T09:34:33.115Z",
   "items": [
     {
-      "title": "M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :",
-      "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :, Start time: 10/12/2026 7:18 , Expected end time: 10/12/2026 11:17, Severity: Moderate, Source: Welsh Government, Last updated: 10/12/2026 7:18",
-      "link": "https://traffic.wales/road-traffic-alerts/596535",
-      "date": "Thu, 10 Dec 2026 07:18:03 +0000",
-      "lat": 51.506802,
-      "lon": -3.308591,
+      "title": "A470 : Both directions : Builth Wells to Llyswen : Incident : Accident : Closed : Local diversions in place",
+      "description": "Description: A470 : Both directions : Builth Wells to Llyswen : Incident : Accident : Closed : Local diversions in place, Start time: 10/12/2026 9:16 , Expected end time: 10/12/2026 15:00, Severity: Road closure, Source: Welsh Government, Last updated: 10/12/2026 9:16",
+      "link": "https://traffic.wales/road-traffic-alerts/596546",
+      "date": "Thu, 10 Dec 2026 09:16:28 +0000",
+      "lat": 52.070717,
+      "lon": -3.303419,
       "feed": "Incidents and events"
     },
     {
@@ -17,15 +17,6 @@
       "date": "Thu, 10 Dec 2026 07:14:57 +0000",
       "lat": 51.5313,
       "lon": -3.253375,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Eastbound : J27 High Cross to J25A Grove Park : Congestion : Delays possible :",
-      "description": "Description: M4 : Eastbound : J27 High Cross to J25A Grove Park : Congestion : Delays possible :, Start time: 10/12/2026 6:23 , Expected end time: 10/12/2026 8:23, Severity: Moderate, Source: Welsh Government, Last updated: 10/12/2026 6:23",
-      "link": "https://traffic.wales/road-traffic-alerts/596533",
-      "date": "Thu, 10 Dec 2026 06:23:48 +0000",
-      "lat": 51.596973,
-      "lon": -3.014599,
       "feed": "Incidents and events"
     },
     {
