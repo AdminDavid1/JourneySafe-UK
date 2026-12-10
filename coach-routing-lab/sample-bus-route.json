@@ -1,0 +1,31 @@
+{
+  "locations": [
+    {
+      "lat": 51.750198,
+      "lon": -3.415324,
+      "type": "break",
+      "search_filter": {
+        "exclude_restricted": true
+      }
+    },
+    {
+      "lat": 51.650000,
+      "lon": -3.180000,
+      "type": "break",
+      "search_filter": {
+        "exclude_restricted": true
+      }
+    }
+  ],
+  "costing": "bus",
+  "costing_options": {
+    "bus": {
+      "height": 3.7,
+      "width": 2.55,
+      "length": 14.0,
+      "weight": 14.0
+    }
+  },
+  "units": "miles",
+  "language": "en-GB"
+}
