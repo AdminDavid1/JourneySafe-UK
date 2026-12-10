@@ -427,17 +427,34 @@ function updateRouteFollow(position){
   const coords=Array.isArray(routeCoordinates)?routeCoordinates:[];
   if(coords.length<2){routeFollowStatus.textContent='Route geometry is unavailable. Please preview the route again.';return;}
   const current=[position.coords.longitude,position.coords.latitude];
-  let nearestIndex=0,nearestDistance=Infinity,total=0;
-  const cumulative=[0];
+  const rad=value=>value*Math.PI/180;
+  let nearestDistance=Infinity, total=0, nearestProgress=0;
+  const accuracy=Number(position.coords.accuracy)||0;
+  // Find the closest point on each route segment, not just the nearest
+  // stored vertex. This improves the progress estimate on long segments.
   for(let i=1;i<coords.length;i++){
-    total+=routeDistanceMetres(coords[i-1],coords[i]);cumulative.push(total);
-    const distance=routeDistanceMetres(current,coords[i]);
-    if(distance<nearestDistance){nearestDistance=distance;nearestIndex=i;}
+    const a=coords[i-1], b=coords[i];
+    const segmentLength=routeDistanceMetres(a,b);
+    const meanLat=rad((a[1]+b[1]+current[1])/3);
+    const metresPerLon=111320*Math.cos(meanLat);
+    const ax=(a[0]-current[0])*metresPerLon;
+    const ay=(a[1]-current[1])*110540;
+    const bx=(b[0]-current[0])*metresPerLon;
+    const by=(b[1]-current[1])*110540;
+    const dx=bx-ax, dy=by-ay;
+    const denominator=dx*dx+dy*dy;
+    const fraction=denominator>0?Math.max(0,Math.min(1,-(ax*dx+ay*dy)/denominator)):0;
+    const offsetX=ax+fraction*dx, offsetY=ay+fraction*dy;
+    const distance=Math.hypot(offsetX,offsetY);
+    if(distance<nearestDistance){
+      nearestDistance=distance;
+      nearestProgress=total+segmentLength*fraction;
+    }
+    total+=segmentLength;
   }
-  const remaining=Math.max(0,total-(cumulative[nearestIndex]||0));
+  const remaining=Math.max(0,total-nearestProgress);
   const remainingMiles=(remaining/1609.344).toFixed(1);
   const distanceText=nearestDistance<1000?Math.round(nearestDistance)+' m':(nearestDistance/1000).toFixed(1)+' km';
-  const accuracy=Number(position.coords.accuracy)||0;
   const warningThreshold=Math.max(200,accuracy*2);
   routeFollowStatus.textContent=nearestDistance>warningThreshold
     ?'POSSIBLE OFF-ROUTE WARNING: GPS is about '+distanceText+' from the mapped route (GPS accuracy about '+Math.round(accuracy)+' m). Pull over somewhere safe before checking your position and route. This is an estimate, not a confirmed road-position warning. Approx. '+remainingMiles+' miles remain on the preview.'
