@@ -479,7 +479,7 @@ previewRouteButton.addEventListener('click',async()=>{
   try{
     const fromPromise=useCurrentGpsAsRouteStart&&latestGpsPosition?Promise.resolve({lat:latestGpsPosition.coords.latitude,lon:latestGpsPosition.coords.longitude,label:'Your current GPS position'}):findRoutePlace(start);
     const [from,to]=await Promise.all([fromPromise,findRoutePlace(destination)]);
-    const url='https://router.project-osrm.org/route/v1/driving/'+from.lon+','+from.lat+';'+to.lon+','+to.lat+'?overview=full&geometries=geojson&steps=true';
+    const url='https://router.project-osrm.org/route/v1/driving/'+from.lon+','+from.lat+';'+to.lon+','+to.lat+'?overview=full&geometries=geojson&steps=false';
     const response=await fetch(url);
     if(!response.ok) throw new Error('Route service failed (HTTP '+response.status+').');
     const data=await response.json();
