@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-10T05:50:20.428Z",
+  "updatedAt": "2026-12-10T07:25:05.116Z",
   "items": [
+    {
+      "title": "M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :",
+      "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :, Start time: 10/12/2026 7:18 , Expected end time: 10/12/2026 11:17, Severity: Moderate, Source: Welsh Government, Last updated: 10/12/2026 7:18",
+      "link": "https://traffic.wales/road-traffic-alerts/596535",
+      "date": "Thu, 10 Dec 2026 07:18:03 +0000",
+      "lat": 51.506802,
+      "lon": -3.308591,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "A470 : Southbound : Taff's Well to Coryton Interchange : Congestion : Delays possible :",
+      "description": "Description: A470 : Southbound : Taff's Well to Coryton Interchange : Congestion : Delays possible :, Start time: 10/12/2026 7:14 , Expected end time: 10/12/2026 11:14, Severity: Moderate, Source: Welsh Government, Last updated: 10/12/2026 7:14",
+      "link": "https://traffic.wales/road-traffic-alerts/596534",
+      "date": "Thu, 10 Dec 2026 07:14:57 +0000",
+      "lat": 51.5313,
+      "lon": -3.253375,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Eastbound : J27 High Cross to J25A Grove Park : Congestion : Delays possible :",
+      "description": "Description: M4 : Eastbound : J27 High Cross to J25A Grove Park : Congestion : Delays possible :, Start time: 10/12/2026 6:23 , Expected end time: 10/12/2026 8:23, Severity: Moderate, Source: Welsh Government, Last updated: 10/12/2026 6:23",
+      "link": "https://traffic.wales/road-traffic-alerts/596533",
+      "date": "Thu, 10 Dec 2026 06:23:48 +0000",
+      "lat": 51.596973,
+      "lon": -3.014599,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
       "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 10/12/2026 4:40 , Expected end time: 10/12/2026 17:00, Severity: Slight, Source: Welsh Government, Last updated: 10/12/2026 4:40",
@@ -101,15 +128,6 @@
       "feed": "Roadworks"
     },
     {
-      "title": "M4 : Eastbound : J33 Capel Llanilltern : Resurfacing work : Entry slip road closed : Diversions in place : 09/12/26-10/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Resurfacing work : Entry slip road closed : Diversions in place : 09/12/26-10/12/26 2000-0600 :, Start time: 09/12/2026 20:00 , End Date: 10/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596433",
-      "date": "Wed, 09 Dec 2026 20:00:00 +0000",
-      "lat": 51.506802,
-      "lon": -3.308591,
-      "feed": "Roadworks"
-    },
-    {
       "title": "M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :",
       "description": "Description: M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :, Start time: 06/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 06/12/2026 20:00",
       "link": "https://traffic.wales/road-traffic-alerts/596434",
@@ -146,39 +164,12 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A4232 : Northbound : M4 J33 Capel Llanilltern to A48 Interchange : Roadworks : Road closed : Diversions in place : 07/12/26-10/12/26 2000-0600 :",
-      "description": "Description: A4232 : Northbound : M4 J33 Capel Llanilltern to A48 Interchange : Roadworks : Road closed : Diversions in place : 07/12/26-10/12/26 2000-0600 :, Start time: 07/12/2026 20:00 , End Date: 10/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596423",
-      "date": "Mon, 07 Dec 2026 20:00:00 +0000",
-      "lat": 51.489201,
-      "lon": -3.28856,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A494 : Westbound : A55 J33B Ewloe : Roadworks : Exit slip road closed : Diversions in place : 06/12/26-10/12/26 1900-0600 :",
-      "description": "Description: A494 : Westbound : A55 J33B Ewloe : Roadworks : Exit slip road closed : Diversions in place : 06/12/26-10/12/26 1900-0600 :, Start time: 06/12/2026 19:00 , End Date: 10/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 06/12/2026 19:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596420",
-      "date": "Sun, 06 Dec 2026 19:00:00 +0000",
-      "lat": 53.189182,
-      "lon": -3.076322,
-      "feed": "Roadworks"
-    },
-    {
       "title": "A55 : Eastbound : Penmaenbach Headland to J17 Conwy Morfa : Maintenance work : Tunnel closed : Contraflow : Width limit 3.25m : 10/12/26-13/12/26 1900-0700 :",
       "description": "Description: A55 : Eastbound : Penmaenbach Headland to J17 Conwy Morfa : Maintenance work : Tunnel closed : Contraflow : Width limit 3.25m : 10/12/26-13/12/26 1900-0700 :, Start time: 10/12/2026 19:00 , End Date: 13/12/2026 7:00, Severity: Severe, Source: Welsh Government, Last updated: 30/11/2026 10:32",
       "link": "https://traffic.wales/road-traffic-alerts/596409",
       "date": "Mon, 30 Nov 2026 10:32:52 +0000",
       "lat": 53.286659,
       "lon": -3.87017,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A55 : Westbound : J17 Conwy Morfa to J16A Dwygyfylchi : Maintenance work : Tunnel closed : Contraflow : Width limit 3.25m : 07/12/26-10/12/26 1900-0700 :",
-      "description": "Description: A55 : Westbound : J17 Conwy Morfa to J16A Dwygyfylchi : Maintenance work : Tunnel closed : Contraflow : Width limit 3.25m : 07/12/26-10/12/26 1900-0700 :, Start time: 07/12/2026 19:00 , End Date: 10/12/2026 7:00, Severity: Severe, Source: Welsh Government, Last updated: 07/12/2026 19:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596309",
-      "date": "Mon, 07 Dec 2026 19:00:00 +0000",
-      "lat": 53.287235,
-      "lon": -3.874515,
       "feed": "Roadworks"
     },
     {
