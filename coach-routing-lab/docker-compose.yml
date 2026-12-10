@@ -1,11 +1,12 @@
 services:
   valhalla:
-    image: ghcr.io/valhalla/valhalla-scripted:latest
+    image: ghcr.io/valhalla/valhalla-scripted:3.9.1
     container_name: journeysafe-valhalla-lab
     ports:
       - "8002:8002"
     environment:
       tile_urls: https://download.geofabrik.de/europe/great-britain/wales-latest.osm.pbf
+      server_threads: "2"
     volumes:
       - ./valhalla-data:/custom_files
     restart: unless-stopped
