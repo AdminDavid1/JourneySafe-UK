@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-10T11:13:05.403Z",
+  "updatedAt": "2026-12-10T12:43:46.383Z",
   "items": [
     {
-      "title": "A470 : Both directions : Builth Wells to Llyswen : Incident : Accident : Closed : Local diversions in place",
-      "description": "Description: A470 : Both directions : Builth Wells to Llyswen : Incident : Accident : Closed : Local diversions in place, Start time: 10/12/2026 9:16 , Expected end time: 10/12/2026 15:00, Severity: Road closure, Source: Welsh Government, Last updated: 10/12/2026 9:16",
-      "link": "https://traffic.wales/road-traffic-alerts/596546",
-      "date": "Thu, 10 Dec 2026 09:16:28 +0000",
+      "title": "A470 : Now open : Both directions : Builth Wells to Llyswen",
+      "description": "Description: A470 : Now open : Both directions : Builth Wells to Llyswen, Start time: 10/12/2026 12:35 , Expected end time: 10/12/2026 11:33, Severity: Road closure, Source: Welsh Government, Last updated: 10/12/2026 12:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596550",
+      "date": "Thu, 10 Dec 2026 12:35:05 +0000",
       "lat": 52.070717,
       "lon": -3.303419,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Southbound : Taff's Well to Coryton Interchange : Congestion : Delays possible :",
-      "description": "Description: A470 : Southbound : Taff's Well to Coryton Interchange : Congestion : Delays possible :, Start time: 10/12/2026 7:14 , Expected end time: 10/12/2026 11:14, Severity: Moderate, Source: Welsh Government, Last updated: 10/12/2026 7:14",
-      "link": "https://traffic.wales/road-traffic-alerts/596534",
-      "date": "Thu, 10 Dec 2026 07:14:57 +0000",
-      "lat": 51.5313,
-      "lon": -3.253375,
       "feed": "Incidents and events"
     },
     {
