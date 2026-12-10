@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T04:56:23.093Z",
-  "osmBase": "2026-12-10T04:54:21Z",
+  "updatedAt": "2026-12-10T16:25:33.500Z",
+  "osmBase": "2026-12-10T16:23:57Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4252,
+  "recordCount": 4254,
   "records": [
     {
       "id": "node/7215343",
@@ -10240,6 +10240,7 @@
         "cycleway:both": "no",
         "highway": "residential",
         "lane_markings": "no",
+        "lit": "yes",
         "maxspeed": "30 mph",
         "maxweight": "7.5",
         "name": "Saint Gregory's Road",
@@ -15907,6 +15908,7 @@
         "highway": "tertiary",
         "lit": "yes",
         "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
         "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
         "maxwidth": "6'6\"",
         "maxwidth:conditional": "none @ destination",
@@ -17607,6 +17609,7 @@
         "lcn": "yes",
         "lit": "yes",
         "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
         "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
         "maxwidth": "6'6\"",
         "maxwidth:conditional": "none @ destination",
@@ -33072,6 +33075,7 @@
       "tags": {
         "highway": "tertiary",
         "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
         "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
         "maxwidth": "6'6\"",
         "maxwidth:conditional": "none @ destination",
@@ -38275,6 +38279,34 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/81544572"
+    },
+    {
+      "id": "way/81973038",
+      "osmType": "way",
+      "osmId": 81973038,
+      "lat": 52.710855,
+      "lon": -2.7618769,
+      "name": "New Street",
+      "road": "residential",
+      "restrictions": {
+        "maxwidth": "6'6\""
+      },
+      "tags": {
+        "cycleway:left": "lane",
+        "cycleway:left:oneway": "yes",
+        "highway": "residential",
+        "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
+        "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
+        "maxwidth": "6'6\"",
+        "maxwidth:conditional": "none @ destination",
+        "name": "New Street",
+        "sidewalk": "both",
+        "surface": "asphalt"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/81973038"
     },
     {
       "id": "way/82116881",
@@ -52956,6 +52988,7 @@
       },
       "tags": {
         "highway": "living_street",
+        "lit": "yes",
         "maxspeed": "20 mph",
         "maxweight": "7.5",
         "name": "Saint Gregory's Road",
@@ -73941,8 +73974,8 @@
       "id": "way/815656470",
       "osmType": "way",
       "osmId": 815656470,
-      "lat": 52.7108176,
-      "lon": -2.7621176,
+      "lat": 52.7107917,
+      "lon": -2.7621019,
       "name": "New Street",
       "road": "tertiary",
       "restrictions": {
@@ -73954,6 +73987,7 @@
         "lanes": "2",
         "lit": "yes",
         "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
         "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
         "maxwidth": "6'6\"",
         "maxwidth:conditional": "none @ destination",
@@ -75429,6 +75463,7 @@
         "lanes": "2",
         "lit": "yes",
         "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
         "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
         "maxwidth": "6'6\"",
         "maxwidth:conditional": "none @ destination",
@@ -77964,6 +77999,7 @@
         "lanes": "2",
         "lit": "yes",
         "maxspeed": "20 mph",
+        "maxspeed:type": "sign",
         "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
         "maxwidth": "6'6\"",
         "maxwidth:conditional": "none @ destination",
@@ -108407,6 +108443,37 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/1592062227"
+    },
+    {
+      "id": "way/1592847182",
+      "osmType": "way",
+      "osmId": 1592847182,
+      "lat": 52.7108781,
+      "lon": -2.7621251,
+      "name": "New Street",
+      "road": "tertiary",
+      "restrictions": {
+        "maxwidth": "6'6\""
+      },
+      "tags": {
+        "cycleway:both": "no",
+        "highway": "tertiary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "30 mph",
+        "maxspeed:type": "sign",
+        "maxweightrating:hgv:conditional": "7.5 @ (23:00-07:00)",
+        "maxwidth": "6'6\"",
+        "maxwidth:conditional": "none @ destination",
+        "name": "New Street",
+        "old_ref": "A488",
+        "sidewalk": "both",
+        "source": "survey",
+        "surface": "asphalt"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/1592847182"
     },
     {
       "id": "relation/272778",
