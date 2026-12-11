@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-11T20:57:52.274Z",
+  "updatedAt": "2026-12-11T21:57:46.591Z",
   "items": [
     {
       "title": "A5 : Both directions : Menai Bridge : Incident : Accident : Closed :",
-      "description": "Description: A5 : Both directions : Menai Bridge : Incident : Accident : Closed :, Start time: 11/12/2026 20:05 , Expected end time: 11/12/2026 23:55, Severity: Road closure, Source: Welsh Government, Last updated: 11/12/2026 20:05",
+      "description": "Description: A5 : Both directions : Menai Bridge : Incident : Accident : Closed :, Start time: 11/12/2026 21:52 , Expected end time: 12/12/2026 9:52, Severity: Road closure, Source: Welsh Government, Last updated: 11/12/2026 21:52",
       "link": "https://traffic.wales/road-traffic-alerts/596581",
-      "date": "Fri, 11 Dec 2026 20:05:04 +0000",
+      "date": "Fri, 11 Dec 2026 21:52:24 +0000",
       "lat": 53.226154,
       "lon": -4.168646,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Westbound : Prince of Wales Bridge to J26 Malpas : Congestion : Delays possible :",
-      "description": "Description: M4 : Westbound : Prince of Wales Bridge to J26 Malpas : Congestion : Delays possible :, Start time: 11/12/2026 15:55 , Expected end time: 11/12/2026 21:55, Severity: Moderate, Source: Welsh Government, Last updated: 11/12/2026 15:55",
-      "link": "https://traffic.wales/road-traffic-alerts/596568",
-      "date": "Fri, 11 Dec 2026 15:55:11 +0000",
-      "lat": 51.591202,
-      "lon": -2.852181,
       "feed": "Incidents and events"
     },
     {
