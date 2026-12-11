@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-11T06:02:20.401Z",
+  "updatedAt": "2026-12-11T07:46:15.974Z",
   "items": [
+    {
+      "title": "A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :",
+      "description": "Description: A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :, Start time: 11/12/2026 7:21 , Expected end time: 11/12/2026 9:21, Severity: Moderate, Source: Welsh Government, Last updated: 11/12/2026 7:21",
+      "link": "https://traffic.wales/road-traffic-alerts/596566",
+      "date": "Fri, 11 Dec 2026 07:21:25 +0000",
+      "lat": 51.542923,
+      "lon": -3.262203,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :",
       "description": "Description: A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 7:35",
@@ -20,19 +29,10 @@
       "feed": "Roadworks"
     },
     {
-      "title": "M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :",
-      "description": "Description: M4 : Westbound : J23A Magor : Resurfacing work : Closed : Diversions in place : 08/12/26-11/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 9:02",
-      "link": "https://traffic.wales/road-traffic-alerts/596509",
-      "date": "Wed, 09 Dec 2026 09:02:26 +0000",
-      "lat": 51.587032,
-      "lon": -2.839719,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :",
-      "description": "Description: A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 07/12/2026 17:39",
-      "link": "https://traffic.wales/road-traffic-alerts/596502",
-      "date": "Mon, 07 Dec 2026 17:39:42 +0000",
+      "title": "A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :",
+      "description": "Description: A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596500",
+      "date": "Mon, 07 Dec 2026 17:35:19 +0000",
       "lat": 53.220188,
       "lon": -4.188902,
       "feed": "Roadworks"
@@ -47,10 +47,10 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :",
-      "description": "Description: A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:35",
-      "link": "https://traffic.wales/road-traffic-alerts/596500",
-      "date": "Mon, 07 Dec 2026 17:35:19 +0000",
+      "title": "A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :",
+      "description": "Description: A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 07/12/2026 17:39",
+      "link": "https://traffic.wales/road-traffic-alerts/596502",
+      "date": "Mon, 07 Dec 2026 17:39:42 +0000",
       "lat": 53.220188,
       "lon": -4.188902,
       "feed": "Roadworks"
@@ -98,42 +98,6 @@
       "date": "Fri, 04 Dec 2026 08:06:06 +0000",
       "lat": 51.833153,
       "lon": -3.056581,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :, Start time: 06/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 06/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596434",
-      "date": "Sun, 06 Dec 2026 20:00:00 +0000",
-      "lat": 51.562492,
-      "lon": -3.740239,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "M4 : Eastbound : J25A Grove Park to J26 Malpas : Roadworks : Entry slips road closed : 08/12/26-11/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J25A Grove Park to J26 Malpas : Roadworks : Entry slips road closed : 08/12/26-11/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 08/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596429",
-      "date": "Tue, 08 Dec 2026 20:00:00 +0000",
-      "lat": 51.603439,
-      "lon": -2.99628,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "M4 : Westbound : J24 Coldra to J28 Tredegar Park : Roadworks : Road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :",
-      "description": "Description: M4 : Westbound : J24 Coldra to J28 Tredegar Park : Roadworks : Road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :, Start time: 06/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 06/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596428",
-      "date": "Sun, 06 Dec 2026 20:00:00 +0000",
-      "lat": 51.603439,
-      "lon": -2.99628,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "M4 : Eastbound : J23A Magor : Roadworks : Road closed : between the slips 09/12/26-11/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J23A Magor : Roadworks : Road closed : between the slips 09/12/26-11/12/26 2000-0600 :, Start time: 09/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 09/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596427",
-      "date": "Wed, 09 Dec 2026 20:00:00 +0000",
-      "lat": 51.587032,
-      "lon": -2.839719,
       "feed": "Roadworks"
     },
     {
