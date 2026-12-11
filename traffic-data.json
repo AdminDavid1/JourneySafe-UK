@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T18:28:51.763Z",
+  "updatedAt": "2026-12-11T19:57:28.237Z",
   "items": [
     {
-      "title": "M48 : Eastbound : J1 Aust to J2 Newhouse : Incident : Accident : Delays",
-      "description": "Description: M48 : Eastbound : J1 Aust to J2 Newhouse : Incident : Accident : Delays, Start time: 11/12/2026 18:12 , Expected end time: 11/12/2026 20:12, Severity: Moderate, Source: Welsh Government, Last updated: 11/12/2026 18:12",
-      "link": "https://traffic.wales/road-traffic-alerts/596578",
-      "date": "Fri, 11 Dec 2026 18:12:05 +0000",
+      "title": "M48 : Now clear : Eastbound : J1 Aust to J2 Newhouse",
+      "description": "Description: M48 : Now clear : Eastbound : J1 Aust to J2 Newhouse, Start time: 11/12/2026 19:50 , Expected end time: 11/12/2026 18:45, Severity: Moderate, Source: Welsh Government, Last updated: 11/12/2026 19:50",
+      "link": "https://traffic.wales/road-traffic-alerts/596580",
+      "date": "Fri, 11 Dec 2026 19:50:06 +0000",
       "lat": 51.610458,
       "lon": -2.64214,
       "feed": "Incidents and events"
