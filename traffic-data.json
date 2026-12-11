@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-11T12:32:25.355Z",
+  "updatedAt": "2026-12-11T14:18:43.841Z",
   "items": [
+    {
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 11/12/2026 13:48 , Expected end time: 11/12/2026 19:48, Severity: Moderate, Source: Welsh Government, Last updated: 11/12/2026 13:48",
+      "link": "https://traffic.wales/road-traffic-alerts/596569",
+      "date": "Fri, 11 Dec 2026 13:48:41 +0000",
+      "lat": 51.489201,
+      "lon": -3.28856,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Westbound : J23A Magor to J26 Malpas : Congestion : Delays possible :",
+      "description": "Description: M4 : Westbound : J23A Magor to J26 Malpas : Congestion : Delays possible :, Start time: 11/12/2026 13:55 , Expected end time: 11/12/2026 19:55, Severity: Moderate, Source: Welsh Government, Last updated: 11/12/2026 13:55",
+      "link": "https://traffic.wales/road-traffic-alerts/596568",
+      "date": "Fri, 11 Dec 2026 13:55:19 +0000",
+      "lat": 51.601833,
+      "lon": -2.92702,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :",
       "description": "Description: A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 7:35",
