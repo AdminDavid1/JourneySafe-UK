@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:56:52.288Z",
+  "updatedAt": "2026-12-11T01:04:39.210Z",
   "items": [
     {
       "title": "M4 : Westbound : J22 Pilning/Prince of Wales Bridge to J23 Rogiet : Congestion :",
@@ -9,6 +9,15 @@
       "lat": 51.582088,
       "lon": -2.735805,
       "feed": "Incidents and events"
+    },
+    {
+      "title": "A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :",
+      "description": "Description: A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 7:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596564",
+      "date": "Mon, 07 Dec 2026 07:35:44 +0000",
+      "lat": 51.803188,
+      "lon": -2.718194,
+      "feed": "Roadworks"
     },
     {
       "title": "A494 : Both directions : Hengwm : 16/12/26-18/12/26 0700-1800 : Resurfacing work : Temporary traffic lights : 10mph convoy :",
@@ -74,21 +83,21 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Both directions : Britannia Bridge to J7A Llanfair PG : 14/12/26-17/12/26 2000-1700 : Emergency work : 1 lane closed :",
-      "description": "Description: A55 : Both directions : Britannia Bridge to J7A Llanfair PG : 14/12/26-17/12/26 2000-1700 : Emergency work : 1 lane closed :, Start time: 14/12/2026 20:00 , End Date: 17/12/2026 17:00, Severity: Moderate, Source: Welsh Government, Last updated: 07/12/2026 17:33",
-      "link": "https://traffic.wales/road-traffic-alerts/596477",
-      "date": "Mon, 07 Dec 2026 17:33:21 +0000",
-      "lat": 53.227341,
-      "lon": -4.196048,
-      "feed": "Roadworks"
-    },
-    {
       "title": "A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :",
       "description": "Description: A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :, Start time: 14/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 04/12/2026 11:55",
       "link": "https://traffic.wales/road-traffic-alerts/596476",
       "date": "Fri, 04 Dec 2026 11:55:38 +0000",
       "lat": 53.292828,
       "lon": -3.674691,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A55 : Both directions : Britannia Bridge to J7A Llanfair PG : 14/12/26-17/12/26 2000-1700 : Emergency work : 1 lane closed :",
+      "description": "Description: A55 : Both directions : Britannia Bridge to J7A Llanfair PG : 14/12/26-17/12/26 2000-1700 : Emergency work : 1 lane closed :, Start time: 14/12/2026 20:00 , End Date: 17/12/2026 17:00, Severity: Moderate, Source: Welsh Government, Last updated: 07/12/2026 17:33",
+      "link": "https://traffic.wales/road-traffic-alerts/596477",
+      "date": "Mon, 07 Dec 2026 17:33:21 +0000",
+      "lat": 53.227341,
+      "lon": -4.196048,
       "feed": "Roadworks"
     },
     {
