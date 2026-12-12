@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-12T15:40:52.861Z",
+  "updatedAt": "2026-12-12T16:42:25.101Z",
   "items": [
-    {
-      "title": "A4232 : Now clear : Northbound : St Fagans to M4 J33 Capel Llanilltern",
-      "description": "Description: A4232 : Now clear : Northbound : St Fagans to M4 J33 Capel Llanilltern, Start time: 12/12/2026 15:25 , Expected end time: 12/12/2026 15:02, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 15:25",
-      "link": "https://traffic.wales/road-traffic-alerts/596604",
-      "date": "Sat, 12 Dec 2026 15:25:33 +0000",
-      "lat": 51.495197,
-      "lon": -3.294911,
-      "feed": "Incidents and events"
-    },
     {
       "title": "M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :",
       "description": "Description: M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :, Start time: 16/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:58",
