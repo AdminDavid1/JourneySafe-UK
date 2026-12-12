@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T04:48:14.615Z",
-  "osmBase": "2026-12-11T04:45:58Z",
+  "updatedAt": "2026-12-12T04:40:21.940Z",
+  "osmBase": "2026-12-12T04:38:50Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4254,
+  "recordCount": 4255,
   "records": [
     {
       "id": "node/7215343",
@@ -59702,8 +59702,8 @@
       "id": "way/372658568",
       "osmType": "way",
       "osmId": 372658568,
-      "lat": 51.6056315,
-      "lon": -3.648609,
+      "lat": 51.6056369,
+      "lon": -3.6486161,
       "name": "Ewenny Road",
       "road": "tertiary",
       "restrictions": {
@@ -105317,6 +105317,7 @@
       "tags": {
         "bicycle": "yes",
         "class:bicycle": "-3",
+        "cycleway": "no",
         "dual_carriageway": "yes",
         "highway": "trunk",
         "lanes": "2",
@@ -108474,6 +108475,29 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/1592847182"
+    },
+    {
+      "id": "way/1593475052",
+      "osmType": "way",
+      "osmId": 1593475052,
+      "lat": 52.7149838,
+      "lon": -2.8759318,
+      "name": "",
+      "road": "unclassified",
+      "restrictions": {
+        "maxheight": "15'3\""
+      },
+      "tags": {
+        "highway": "unclassified",
+        "lanes": "1",
+        "maxheight": "15'3\"",
+        "sidewalk": "no",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/1593475052"
     },
     {
       "id": "relation/272778",
