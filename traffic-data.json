@@ -1,31 +1,13 @@
 {
-  "updatedAt": "2026-12-12T14:40:36.722Z",
+  "updatedAt": "2026-12-12T15:40:52.861Z",
   "items": [
     {
-      "title": "A4232 : Now clear : Southbound : M4 J33 Capel Llanilltern to A48 Interchange",
-      "description": "Description: A4232 : Now clear : Southbound : M4 J33 Capel Llanilltern to A48 Interchange, Start time: 12/12/2026 14:30 , Expected end time: 12/12/2026 14:23, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 14:30",
-      "link": "https://traffic.wales/road-traffic-alerts/596600",
-      "date": "Sat, 12 Dec 2026 14:30:47 +0000",
-      "lat": 51.489201,
-      "lon": -3.28856,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Now clear : Eastbound : J28 Tredegar Park to J26 Malpas",
-      "description": "Description: M4 : Now clear : Eastbound : J28 Tredegar Park to J26 Malpas, Start time: 12/12/2026 14:31 , Expected end time: 12/12/2026 14:35, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 14:31",
-      "link": "https://traffic.wales/road-traffic-alerts/596597",
-      "date": "Sat, 12 Dec 2026 14:31:01 +0000",
-      "lat": 51.585602,
-      "lon": -3.034185,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Now clear : Westbound : J33 Capel Llanilltern",
-      "description": "Description: M4 : Now clear : Westbound : J33 Capel Llanilltern, Start time: 12/12/2026 14:30 , Expected end time: 12/12/2026 14:35, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 14:30",
-      "link": "https://traffic.wales/road-traffic-alerts/596598",
-      "date": "Sat, 12 Dec 2026 14:30:41 +0000",
-      "lat": 51.506802,
-      "lon": -3.308591,
+      "title": "A4232 : Now clear : Northbound : St Fagans to M4 J33 Capel Llanilltern",
+      "description": "Description: A4232 : Now clear : Northbound : St Fagans to M4 J33 Capel Llanilltern, Start time: 12/12/2026 15:25 , Expected end time: 12/12/2026 15:02, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 15:25",
+      "link": "https://traffic.wales/road-traffic-alerts/596604",
+      "date": "Sat, 12 Dec 2026 15:25:33 +0000",
+      "lat": 51.495197,
+      "lon": -3.294911,
       "feed": "Incidents and events"
     },
     {
