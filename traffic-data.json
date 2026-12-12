@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-12T07:04:38.511Z",
+  "updatedAt": "2026-12-12T08:50:17.333Z",
   "items": [
+    {
+      "title": "M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :",
+      "description": "Description: M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :, Start time: 16/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:58",
+      "link": "https://traffic.wales/road-traffic-alerts/596595",
+      "date": "Sat, 12 Dec 2026 07:58:20 +0000",
+      "lat": 51.532505,
+      "lon": -3.72583,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "M4 : Eastbound : J38 Margam : Cyclic maintenance : Entry slip road closed : Diversions in place : 13/12/26-18/12/26 2000-0600 :",
+      "description": "Description: M4 : Eastbound : J38 Margam : Cyclic maintenance : Entry slip road closed : Diversions in place : 13/12/26-18/12/26 2000-0600 :, Start time: 13/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:57",
+      "link": "https://traffic.wales/road-traffic-alerts/596594",
+      "date": "Sat, 12 Dec 2026 07:57:25 +0000",
+      "lat": 51.562492,
+      "lon": -3.740239,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "M4 : Westbound : J25A Grove Park : Cyclic maintenance : Offslip closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :",
+      "description": "Description: M4 : Westbound : J25A Grove Park : Cyclic maintenance : Offslip closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :, Start time: 14/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:56",
+      "link": "https://traffic.wales/road-traffic-alerts/596593",
+      "date": "Sat, 12 Dec 2026 07:56:17 +0000",
+      "lat": 51.604462,
+      "lon": -2.983775,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "M4 : Westbound : J25 Caerleon to J25A Grove Park : Cyclic maintenance : Offslip closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :",
+      "description": "Description: M4 : Westbound : J25 Caerleon to J25A Grove Park : Cyclic maintenance : Offslip closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :, Start time: 14/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:10",
+      "link": "https://traffic.wales/road-traffic-alerts/596592",
+      "date": "Sat, 12 Dec 2026 07:10:22 +0000",
+      "lat": 51.602306,
+      "lon": -2.97891,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "M4 : Westbound : J23A Magor : Resurfacing work : Offslip closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :",
+      "description": "Description: M4 : Westbound : J23A Magor : Resurfacing work : Offslip closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :, Start time: 14/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:09",
+      "link": "https://traffic.wales/road-traffic-alerts/596591",
+      "date": "Sat, 12 Dec 2026 07:09:09 +0000",
+      "lat": 51.587032,
+      "lon": -2.839719,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "M4 : Eastbound : J23 Rogiet : Carriageway maintenance : Road closed : Diversions in place : 13/12/26-14/12/26 2100-0600 :",
+      "description": "Description: M4 : Eastbound : J23 Rogiet : Carriageway maintenance : Road closed : Diversions in place : 13/12/26-14/12/26 2100-0600 :, Start time: 13/12/2026 21:00 , End Date: 14/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:07",
+      "link": "https://traffic.wales/road-traffic-alerts/596590",
+      "date": "Sat, 12 Dec 2026 07:07:37 +0000",
+      "lat": 51.587269,
+      "lon": -2.811953,
+      "feed": "Roadworks"
+    },
     {
       "title": "A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :",
       "description": "Description: A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 7:35",
@@ -29,21 +83,21 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :",
-      "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:36",
-      "link": "https://traffic.wales/road-traffic-alerts/596501",
-      "date": "Mon, 07 Dec 2026 17:36:46 +0000",
-      "lat": 53.224258,
-      "lon": -4.190737,
-      "feed": "Roadworks"
-    },
-    {
       "title": "A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :",
       "description": "Description: A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 07/12/2026 17:39",
       "link": "https://traffic.wales/road-traffic-alerts/596502",
       "date": "Mon, 07 Dec 2026 17:39:42 +0000",
       "lat": 53.220188,
       "lon": -4.188902,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :",
+      "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:36",
+      "link": "https://traffic.wales/road-traffic-alerts/596501",
+      "date": "Mon, 07 Dec 2026 17:36:46 +0000",
+      "lat": 53.224258,
+      "lon": -4.190737,
       "feed": "Roadworks"
     },
     {
@@ -65,21 +119,21 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :",
-      "description": "Description: A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :, Start time: 14/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 04/12/2026 11:55",
-      "link": "https://traffic.wales/road-traffic-alerts/596476",
-      "date": "Fri, 04 Dec 2026 11:55:38 +0000",
-      "lat": 53.292828,
-      "lon": -3.674691,
-      "feed": "Roadworks"
-    },
-    {
       "title": "A55 : Both directions : Britannia Bridge to J7A Llanfair PG : 14/12/26-17/12/26 2000-1700 : Emergency work : 1 lane closed :",
       "description": "Description: A55 : Both directions : Britannia Bridge to J7A Llanfair PG : 14/12/26-17/12/26 2000-1700 : Emergency work : 1 lane closed :, Start time: 14/12/2026 20:00 , End Date: 17/12/2026 17:00, Severity: Moderate, Source: Welsh Government, Last updated: 07/12/2026 17:33",
       "link": "https://traffic.wales/road-traffic-alerts/596477",
       "date": "Mon, 07 Dec 2026 17:33:21 +0000",
       "lat": 53.227341,
       "lon": -4.196048,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :",
+      "description": "Description: A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :, Start time: 14/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 04/12/2026 11:55",
+      "link": "https://traffic.wales/road-traffic-alerts/596476",
+      "date": "Fri, 04 Dec 2026 11:55:38 +0000",
+      "lat": 53.292828,
+      "lon": -3.674691,
       "feed": "Roadworks"
     },
     {
