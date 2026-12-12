@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:49:13.873Z",
+  "updatedAt": "2026-12-12T21:50:53.514Z",
   "items": [
     {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
@@ -111,18 +111,18 @@
     },
     {
       "title": "A55 : Westbound : J11 Llandygai to J10 Caernarfon Road : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :",
-      "description": "Description: A55 : Westbound : J11 Llandygai to J10 Caernarfon Road : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :, Start time: 12/12/2026 21:00 , End Date: 13/12/2026 5:00, Severity: Road closure, Source: Welsh Government, Last updated: 08/12/2026 12:45",
+      "description": "Description: A55 : Westbound : J11 Llandygai to J10 Caernarfon Road : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :, Start time: 12/12/2026 21:00 , End Date: 13/12/2026 5:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 21:00",
       "link": "https://traffic.wales/road-traffic-alerts/596489",
-      "date": "Tue, 08 Dec 2026 12:45:26 +0000",
+      "date": "Sat, 12 Dec 2026 21:00:00 +0000",
       "lat": 53.200382,
       "lon": -4.132769,
       "feed": "Roadworks"
     },
     {
       "title": "A55 : Eastbound : J9 Treborth to J11 Llandygai : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :",
-      "description": "Description: A55 : Eastbound : J9 Treborth to J11 Llandygai : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :, Start time: 12/12/2026 21:00 , End Date: 13/12/2026 5:00, Severity: Road closure, Source: Welsh Government, Last updated: 08/12/2026 12:41",
+      "description": "Description: A55 : Eastbound : J9 Treborth to J11 Llandygai : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :, Start time: 12/12/2026 21:00 , End Date: 13/12/2026 5:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 21:00",
       "link": "https://traffic.wales/road-traffic-alerts/596488",
-      "date": "Tue, 08 Dec 2026 12:41:32 +0000",
+      "date": "Sat, 12 Dec 2026 21:00:00 +0000",
       "lat": 53.202381,
       "lon": -4.141127,
       "feed": "Roadworks"
