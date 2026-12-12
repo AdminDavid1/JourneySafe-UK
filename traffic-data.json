@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-12T04:20:11.727Z",
+  "updatedAt": "2026-12-12T05:54:29.522Z",
   "items": [
     {
-      "title": "M4 : Eastbound : J28 Tredegar Park to J26 Malpas : Congestion : Delays possible :",
-      "description": "Description: M4 : Eastbound : J28 Tredegar Park to J26 Malpas : Congestion : Delays possible :, Start time: 12/12/2026 4:03 , Expected end time: 12/12/2026 6:03, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 4:03",
-      "link": "https://traffic.wales/road-traffic-alerts/596586",
-      "date": "Sat, 12 Dec 2026 04:03:08 +0000",
-      "lat": 51.585602,
-      "lon": -3.034185,
+      "title": "A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern",
+      "description": "Description: A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern, Start time: 12/12/2026 5:45 , Expected end time: 12/12/2026 4:44, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 5:45",
+      "link": "https://traffic.wales/road-traffic-alerts/596587",
+      "date": "Sat, 12 Dec 2026 05:45:06 +0000",
+      "lat": 51.489201,
+      "lon": -3.28856,
       "feed": "Incidents and events"
     },
     {
-      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
-      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 12/12/2026 3:53 , Expected end time: 12/12/2026 5:53, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 3:53",
-      "link": "https://traffic.wales/road-traffic-alerts/596585",
-      "date": "Sat, 12 Dec 2026 03:53:11 +0000",
-      "lat": 51.489201,
-      "lon": -3.28856,
+      "title": "M4 : Eastbound : J29 Castleton to J26 Malpas : Congestion : Delays possible :",
+      "description": "Description: M4 : Eastbound : J29 Castleton to J26 Malpas : Congestion : Delays possible :, Start time: 12/12/2026 4:20 , Expected end time: 12/12/2026 6:03, Severity: Moderate, Source: Welsh Government, Last updated: 12/12/2026 4:20",
+      "link": "https://traffic.wales/road-traffic-alerts/596586",
+      "date": "Sat, 12 Dec 2026 04:20:25 +0000",
+      "lat": 51.572979,
+      "lon": -3.03279,
       "feed": "Incidents and events"
     },
     {
