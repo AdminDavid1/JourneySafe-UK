@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T21:41:50.502Z",
+  "updatedAt": "2026-12-13T22:43:56.790Z",
   "items": [
     {
-      "title": "M4 : Eastbound : J42 Earlswood to J41 Pentyla/Baglan : Incident : Road closed :",
-      "description": "Description: M4 : Eastbound : J42 Earlswood to J41 Pentyla/Baglan : Incident : Road closed :, Start time: 13/12/2026 21:27 , Expected end time: 14/12/2026 1:27, Severity: Severe, Source: Welsh Government, Last updated: 13/12/2026 21:27",
-      "link": "https://traffic.wales/road-traffic-alerts/596613",
-      "date": "Sun, 13 Dec 2026 21:27:27 +0000",
+      "title": "M4 : Eastbound : J42 Earlswood to J41 Pentyla/Baglan : Incident : Lane closed : Delays possible :",
+      "description": "Description: M4 : Eastbound : J42 Earlswood to J41 Pentyla/Baglan : Incident : Lane closed : Delays possible :, Start time: 13/12/2026 22:08 , Expected end time: 14/12/2026 4:08, Severity: Moderate, Source: Welsh Government, Last updated: 13/12/2026 22:08",
+      "link": "https://traffic.wales/road-traffic-alerts/596614",
+      "date": "Sun, 13 Dec 2026 22:08:57 +0000",
       "lat": 51.619225,
       "lon": -3.815614,
       "feed": "Incidents and events"
