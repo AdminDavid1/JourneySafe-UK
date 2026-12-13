@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T04:40:21.940Z",
-  "osmBase": "2026-12-12T04:38:50Z",
+  "updatedAt": "2026-12-13T04:57:59.562Z",
+  "osmBase": "2026-12-13T04:56:02Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -350,8 +350,8 @@
       "id": "node/393204028",
       "osmType": "node",
       "osmId": 393204028,
-      "lat": 53.2649644,
-      "lon": -2.5104412,
+      "lat": 53.2649724,
+      "lon": -2.510415,
       "name": "",
       "road": "",
       "restrictions": {
@@ -1477,8 +1477,8 @@
       "id": "node/3347618565",
       "osmType": "node",
       "osmId": 3347618565,
-      "lat": 53.2651644,
-      "lon": -2.5093334,
+      "lat": 53.2651054,
+      "lon": -2.5092932,
       "name": "",
       "road": "",
       "restrictions": {
@@ -9494,8 +9494,11 @@
         "maxheight": "default"
       },
       "tags": {
+        "cycleway:left": "no",
         "dual_carriageway": "yes",
         "highway": "primary",
+        "lane_markings": "yes",
+        "lanes": "2",
         "lit": "yes",
         "maxheight": "default",
         "maxspeed": "40 mph",
@@ -10112,6 +10115,7 @@
         "maxheight": "default"
       },
       "tags": {
+        "cycleway:left": "no",
         "dual_carriageway": "yes",
         "highway": "tertiary",
         "lanes": "2",
@@ -10138,6 +10142,7 @@
         "maxheight": "default"
       },
       "tags": {
+        "cycleway:left": "no",
         "dual_carriageway": "yes",
         "highway": "tertiary",
         "lanes": "2",
@@ -10917,6 +10922,7 @@
         "maxwidth": "6'6\""
       },
       "tags": {
+        "cycleway:both": "no",
         "highway": "unclassified",
         "maxspeed": "20 mph",
         "maxwidth": "6'6\"",
@@ -10945,7 +10951,8 @@
         "maxspeed": "20 mph",
         "maxwidth": "6'6\"",
         "name": "Vineyard Street",
-        "postal_code": "L19"
+        "postal_code": "L19",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -10989,6 +10996,7 @@
         "maxwidth": "6'6\""
       },
       "tags": {
+        "cycleway:both": "no",
         "highway": "residential",
         "maxspeed": "20 mph",
         "maxwidth": "6'6\"",
@@ -27609,10 +27617,14 @@
         "maxheight": "default"
       },
       "tags": {
+        "cycleway:both": "no",
         "highway": "tertiary",
+        "lane_markings": "yes",
+        "lanes": "2",
         "maxheight": "default",
         "maxspeed": "30 mph",
         "name": "Dewhurst Road",
+        "sidewalk:both": "no",
         "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
@@ -79029,6 +79041,7 @@
         "maxheight": "default"
       },
       "tags": {
+        "cycleway:left": "no",
         "dual_carriageway": "yes",
         "highway": "primary",
         "lanes": "3",
@@ -99747,7 +99760,6 @@
         "maxheight": "11'3\""
       },
       "tags": {
-        "access": "permissive",
         "bicycle": "designated",
         "foot": "designated",
         "highway": "cycleway",
