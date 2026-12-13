@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-13T06:18:03.429Z",
+  "updatedAt": "2026-12-13T08:22:11.091Z",
   "items": [
+    {
+      "title": "A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :",
+      "description": "Description: A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 7:20",
+      "link": "https://traffic.wales/road-traffic-alerts/596610",
+      "date": "Sun, 13 Dec 2026 07:20:04 +0000",
+      "lat": 51.765869,
+      "lon": -2.856199,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A4042 : Westbound : Caerleon R/bout to Grove Park Roundabout : Cyclic maintenance : Road closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :",
+      "description": "Description: A4042 : Westbound : Caerleon R/bout to Grove Park Roundabout : Cyclic maintenance : Road closed : Diversions in place : 14/12/26-17/12/26 2000-0600 :, Start time: 14/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 7:17",
+      "link": "https://traffic.wales/road-traffic-alerts/596609",
+      "date": "Sun, 13 Dec 2026 07:17:58 +0000",
+      "lat": 51.809383,
+      "lon": -3.010104,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A465 : Eastbound : Llandarcy to Neath : Resurfacing work : Road closed : 14/12/26-16/12/26 2000-0600 :",
+      "description": "Description: A465 : Eastbound : Llandarcy to Neath : Resurfacing work : Road closed : 14/12/26-16/12/26 2000-0600 :, Start time: 14/12/2026 20:00 , End Date: 16/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 7:13",
+      "link": "https://traffic.wales/road-traffic-alerts/596608",
+      "date": "Sun, 13 Dec 2026 07:13:53 +0000",
+      "lat": 51.656296,
+      "lon": -3.835226,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A470 : Northbound : Upper Boat : Cyclic maintenance : Entry slip road closed : Diversions in place : 15/12/26-18/12/26 1930-0300 :",
+      "description": "Description: A470 : Northbound : Upper Boat : Cyclic maintenance : Entry slip road closed : Diversions in place : 15/12/26-18/12/26 1930-0300 :, Start time: 15/12/2026 19:30 , End Date: 18/12/2026 3:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 7:09",
+      "link": "https://traffic.wales/road-traffic-alerts/596607",
+      "date": "Sun, 13 Dec 2026 07:09:02 +0000",
+      "lat": 51.575249,
+      "lon": -3.28792,
+      "feed": "Roadworks"
+    },
     {
       "title": "M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :",
       "description": "Description: M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :, Start time: 16/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 7:58",
@@ -74,21 +110,21 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :",
-      "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:36",
-      "link": "https://traffic.wales/road-traffic-alerts/596501",
-      "date": "Mon, 07 Dec 2026 17:36:46 +0000",
-      "lat": 53.224258,
-      "lon": -4.190737,
-      "feed": "Roadworks"
-    },
-    {
       "title": "A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :",
       "description": "Description: A55 : Westbound : Britannia Bridge to J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Temporary traffic lights : 10mph convoy : Delays possible :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 07/12/2026 17:39",
       "link": "https://traffic.wales/road-traffic-alerts/596502",
       "date": "Mon, 07 Dec 2026 17:39:42 +0000",
       "lat": 53.220188,
       "lon": -4.188902,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :",
+      "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:36",
+      "link": "https://traffic.wales/road-traffic-alerts/596501",
+      "date": "Mon, 07 Dec 2026 17:36:46 +0000",
+      "lat": 53.224258,
+      "lon": -4.190737,
       "feed": "Roadworks"
     },
     {
@@ -125,15 +161,6 @@
       "date": "Fri, 04 Dec 2026 08:06:06 +0000",
       "lat": 51.833153,
       "lon": -3.056581,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A55 : Eastbound : Penmaenbach Headland to J17 Conwy Morfa : Maintenance work : Tunnel closed : Contraflow : Width limit 3.25m : 10/12/26-13/12/26 1900-0700 :",
-      "description": "Description: A55 : Eastbound : Penmaenbach Headland to J17 Conwy Morfa : Maintenance work : Tunnel closed : Contraflow : Width limit 3.25m : 10/12/26-13/12/26 1900-0700 :, Start time: 10/12/2026 19:00 , End Date: 13/12/2026 7:00, Severity: Severe, Source: Welsh Government, Last updated: 10/12/2026 19:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596409",
-      "date": "Thu, 10 Dec 2026 19:00:00 +0000",
-      "lat": 53.286659,
-      "lon": -3.87017,
       "feed": "Roadworks"
     },
     {
