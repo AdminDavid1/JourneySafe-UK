@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:15:30.894Z",
+  "updatedAt": "2026-12-13T06:18:03.429Z",
   "items": [
     {
       "title": "M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :",
@@ -74,12 +74,12 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :",
-      "description": "Description: A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:35",
-      "link": "https://traffic.wales/road-traffic-alerts/596500",
-      "date": "Mon, 07 Dec 2026 17:35:19 +0000",
-      "lat": 53.220188,
-      "lon": -4.188902,
+      "title": "A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :",
+      "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:36",
+      "link": "https://traffic.wales/road-traffic-alerts/596501",
+      "date": "Mon, 07 Dec 2026 17:36:46 +0000",
+      "lat": 53.224258,
+      "lon": -4.190737,
       "feed": "Roadworks"
     },
     {
@@ -92,30 +92,12 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :",
-      "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 15/12/26-17/12/26 2000-0600 : Emergency work : Entry slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:36",
-      "link": "https://traffic.wales/road-traffic-alerts/596501",
-      "date": "Mon, 07 Dec 2026 17:36:46 +0000",
-      "lat": 53.224258,
-      "lon": -4.190737,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A55 : Westbound : J11 Llandygai to J10 Caernarfon Road : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :",
-      "description": "Description: A55 : Westbound : J11 Llandygai to J10 Caernarfon Road : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :, Start time: 12/12/2026 21:00 , End Date: 13/12/2026 5:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 21:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596489",
-      "date": "Sat, 12 Dec 2026 21:00:00 +0000",
-      "lat": 53.200382,
-      "lon": -4.132769,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A55 : Eastbound : J9 Treborth to J11 Llandygai : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :",
-      "description": "Description: A55 : Eastbound : J9 Treborth to J11 Llandygai : 12/12/26-13/12/26 2100-0500 : Electrical work : Entry slip road closed : Exit slip road closed : Diversions in place :, Start time: 12/12/2026 21:00 , End Date: 13/12/2026 5:00, Severity: Road closure, Source: Welsh Government, Last updated: 12/12/2026 21:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596488",
-      "date": "Sat, 12 Dec 2026 21:00:00 +0000",
-      "lat": 53.202381,
-      "lon": -4.141127,
+      "title": "A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :",
+      "description": "Description: A55 : Westbound : J8A Carreg Bran : 15/12/26-17/12/26 2000-0600 : Emergency work : Exit slip road closed : Diversions in place :, Start time: 15/12/2026 20:00 , End Date: 17/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 17:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596500",
+      "date": "Mon, 07 Dec 2026 17:35:19 +0000",
+      "lat": 53.220188,
+      "lon": -4.188902,
       "feed": "Roadworks"
     },
     {
