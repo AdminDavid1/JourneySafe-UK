@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T04:57:59.562Z",
-  "osmBase": "2026-12-13T04:56:02Z",
+  "updatedAt": "2026-12-14T04:57:05.023Z",
+  "osmBase": "2026-12-14T04:55:03Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4255,
+  "recordCount": 4256,
   "records": [
     {
       "id": "node/7215343",
@@ -9525,8 +9525,11 @@
         "maxheight": "default"
       },
       "tags": {
+        "cycleway:left": "no",
         "dual_carriageway": "yes",
         "highway": "primary",
+        "lane_markings": "yes",
+        "lanes": "2",
         "lit": "yes",
         "maxheight": "default",
         "maxspeed": "60 mph",
@@ -9620,8 +9623,11 @@
         "maxheight": "default"
       },
       "tags": {
+        "cycleway:left": "no",
         "dual_carriageway": "yes",
         "highway": "primary",
+        "lane_markings": "yes",
+        "lanes": "2",
         "lit": "yes",
         "maxheight": "default",
         "maxspeed": "60 mph",
@@ -62355,7 +62361,7 @@
         "maxweight": "7.5",
         "name": "Northville Road",
         "oneway": "yes",
-        "sidewalk:left": "seperate",
+        "sidewalk:left": "separate",
         "sidewalk:right": "no",
         "surface": "asphalt"
       },
@@ -108359,7 +108365,7 @@
         "maxweight": "7.5",
         "name": "Northville Road",
         "oneway": "yes",
-        "sidewalk:left": "seperate",
+        "sidewalk:left": "separate",
         "sidewalk:right": "no",
         "surface": "asphalt"
       },
@@ -108510,6 +108516,27 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/1593475052"
+    },
+    {
+      "id": "way/1594087612",
+      "osmType": "way",
+      "osmId": 1594087612,
+      "lat": 51.7656604,
+      "lon": -3.35684,
+      "name": "",
+      "road": "service",
+      "restrictions": {
+        "maxheight": "2.2"
+      },
+      "tags": {
+        "highway": "service",
+        "maxheight": "2.2",
+        "oneway": "yes",
+        "service": "parking_aisle"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/1594087612"
     },
     {
       "id": "relation/272778",
