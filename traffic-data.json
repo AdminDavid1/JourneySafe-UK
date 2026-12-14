@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-14T12:18:01.269Z",
+  "updatedAt": "2026-12-14T14:15:09.752Z",
   "items": [
+    {
+      "title": "M4 : Eastbound : J45 Ynysforgan to J43 Llandarcy : Congestion : Delays possible :",
+      "description": "Description: M4 : Eastbound : J45 Ynysforgan to J43 Llandarcy : Congestion : Delays possible :, Start time: 14/12/2026 12:58 , Expected end time: 14/12/2026 16:58, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 12:58",
+      "link": "https://traffic.wales/road-traffic-alerts/596628",
+      "date": "Mon, 14 Dec 2026 12:58:27 +0000",
+      "lat": 51.664795,
+      "lon": -3.88084,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
       "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 14/12/2026 7:55 , Expected end time: 14/12/2026 19:55, Severity: Slight, Source: Welsh Government, Last updated: 14/12/2026 7:55",
