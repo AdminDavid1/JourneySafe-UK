@@ -1,40 +1,49 @@
 {
-  "updatedAt": "2026-12-14T17:37:27.841Z",
+  "updatedAt": "2026-12-14T18:58:13.769Z",
   "items": [
     {
-      "title": "M4 : Westbound : J41 Pentyla/Baglan to J44 Lon Las : Congestion : Delays possible :",
-      "description": "Description: M4 : Westbound : J41 Pentyla/Baglan to J44 Lon Las : Congestion : Delays possible :, Start time: 14/12/2026 16:51 , Expected end time: 14/12/2026 18:51, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 16:51",
-      "link": "https://traffic.wales/road-traffic-alerts/596636",
-      "date": "Mon, 14 Dec 2026 16:51:50 +0000",
-      "lat": 51.633686,
-      "lon": -3.839985,
+      "title": "M4 : Now clear : Eastbound : J45 Ynysforgan to J43 Llandarcy",
+      "description": "Description: M4 : Now clear : Eastbound : J45 Ynysforgan to J43 Llandarcy, Start time: 14/12/2026 18:46 , Expected end time: 14/12/2026 18:21, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 18:46",
+      "link": "https://traffic.wales/road-traffic-alerts/596640",
+      "date": "Mon, 14 Dec 2026 18:46:54 +0000",
+      "lat": 51.664795,
+      "lon": -3.88084,
       "feed": "Incidents and events"
     },
     {
-      "title": "M4 : Westbound : J24 Coldra to J26 Malpas : Congestion : Delays possible :",
-      "description": "Description: M4 : Westbound : J24 Coldra to J26 Malpas : Congestion : Delays possible :, Start time: 14/12/2026 16:08 , Expected end time: 14/12/2026 18:08, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 16:08",
-      "link": "https://traffic.wales/road-traffic-alerts/596634",
-      "date": "Mon, 14 Dec 2026 16:08:14 +0000",
+      "title": "A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern",
+      "description": "Description: A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern, Start time: 14/12/2026 18:46 , Expected end time: 14/12/2026 18:21, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 18:46",
+      "link": "https://traffic.wales/road-traffic-alerts/596641",
+      "date": "Mon, 14 Dec 2026 18:46:58 +0000",
+      "lat": 51.489201,
+      "lon": -3.28856,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Now clear : Westbound : J24 Coldra to J26 Malpas",
+      "description": "Description: M4 : Now clear : Westbound : J24 Coldra to J26 Malpas, Start time: 14/12/2026 18:46 , Expected end time: 14/12/2026 18:21, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 18:46",
+      "link": "https://traffic.wales/road-traffic-alerts/596642",
+      "date": "Mon, 14 Dec 2026 18:46:46 +0000",
       "lat": 51.596832,
       "lon": -2.964887,
       "feed": "Incidents and events"
     },
     {
-      "title": "A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :",
-      "description": "Description: A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :, Start time: 14/12/2026 16:15 , Expected end time: 14/12/2026 18:15, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 16:15",
-      "link": "https://traffic.wales/road-traffic-alerts/596635",
-      "date": "Mon, 14 Dec 2026 16:15:10 +0000",
+      "title": "A470 : Now clear : Northbound : Coryton to Nantgarw",
+      "description": "Description: A470 : Now clear : Northbound : Coryton to Nantgarw, Start time: 14/12/2026 18:47 , Expected end time: 14/12/2026 18:21, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 18:47",
+      "link": "https://traffic.wales/road-traffic-alerts/596643",
+      "date": "Mon, 14 Dec 2026 18:47:02 +0000",
       "lat": 51.542923,
       "lon": -3.262203,
       "feed": "Incidents and events"
     },
     {
-      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
-      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 14/12/2026 15:50 , Expected end time: 14/12/2026 19:50, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 15:50",
-      "link": "https://traffic.wales/road-traffic-alerts/596631",
-      "date": "Mon, 14 Dec 2026 15:50:55 +0000",
-      "lat": 51.489201,
-      "lon": -3.28856,
+      "title": "M4 : Now clear : Westbound : J41 Pentyla/Baglan to J44 Lon Las",
+      "description": "Description: M4 : Now clear : Westbound : J41 Pentyla/Baglan to J44 Lon Las, Start time: 14/12/2026 18:46 , Expected end time: 14/12/2026 18:21, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 18:46",
+      "link": "https://traffic.wales/road-traffic-alerts/596644",
+      "date": "Mon, 14 Dec 2026 18:46:51 +0000",
+      "lat": 51.633686,
+      "lon": -3.839985,
       "feed": "Incidents and events"
     },
     {
