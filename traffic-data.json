@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:28:39.844Z",
+  "updatedAt": "2026-12-14T10:36:07.585Z",
   "items": [
     {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
@@ -8,24 +8,6 @@
       "date": "Mon, 14 Dec 2026 07:55:27 +0000",
       "lat": 53.216312,
       "lon": -4.186006,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Eastbound : J35 Pencoed to J34 Miskin : Incident : Delays possible :",
-      "description": "Description: M4 : Eastbound : J35 Pencoed to J34 Miskin : Incident : Delays possible :, Start time: 14/12/2026 8:10 , Expected end time: 14/12/2026 10:10, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 8:10",
-      "link": "https://traffic.wales/road-traffic-alerts/596621",
-      "date": "Mon, 14 Dec 2026 08:10:40 +0000",
-      "lat": 51.510063,
-      "lon": -3.434376,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :",
-      "description": "Description: A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :, Start time: 14/12/2026 7:09 , Expected end time: 14/12/2026 10:08, Severity: Moderate, Source: Welsh Government, Last updated: 14/12/2026 7:09",
-      "link": "https://traffic.wales/road-traffic-alerts/596617",
-      "date": "Mon, 14 Dec 2026 07:09:04 +0000",
-      "lat": 51.542923,
-      "lon": -3.262203,
       "feed": "Incidents and events"
     },
     {
