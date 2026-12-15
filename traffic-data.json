@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-15T14:23:19.489Z",
+  "updatedAt": "2026-12-15T15:57:55.710Z",
   "items": [
+    {
+      "title": "M4 : Westbound : Prince of Wales Bridge to J24 Coldra : Congestion :",
+      "description": "Description: M4 : Westbound : Prince of Wales Bridge to J24 Coldra : Congestion :, Start time: 15/12/2026 15:08 , Expected end time: 15/12/2026 21:08, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 15:08",
+      "link": "https://traffic.wales/road-traffic-alerts/596667",
+      "date": "Tue, 15 Dec 2026 15:08:33 +0000",
+      "lat": 51.58124,
+      "lon": -2.728665,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
       "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 15/12/2026 11:35 , Expected end time: 15/12/2026 17:35, Severity: Slight, Source: Welsh Government, Last updated: 15/12/2026 11:35",
