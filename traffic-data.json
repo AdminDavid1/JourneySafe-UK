@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-15T17:14:53.625Z",
+  "updatedAt": "2026-12-15T18:33:11.116Z",
   "items": [
+    {
+      "title": "M4 : Now clear : Westbound : J36 Sarn",
+      "description": "Description: M4 : Now clear : Westbound : J36 Sarn, Start time: 15/12/2026 18:20 , Expected end time: 15/12/2026 18:10, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 18:20",
+      "link": "https://traffic.wales/road-traffic-alerts/596676",
+      "date": "Tue, 15 Dec 2026 18:20:38 +0000",
+      "lat": 51.533447,
+      "lon": -3.579429,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A4232 : Southbound : M4 J33 Capel Llanilltern to A48 Interchange : Congestion :",
       "description": "Description: A4232 : Southbound : M4 J33 Capel Llanilltern to A48 Interchange : Congestion :, Start time: 15/12/2026 16:35 , Expected end time: 16/12/2026 0:35, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 16:35",
@@ -11,48 +20,12 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "M4 : Westbound : J36 Sarn : Congestion : offslip : Delays possible :",
-      "description": "Description: M4 : Westbound : J36 Sarn : Congestion : offslip : Delays possible :, Start time: 15/12/2026 16:34 , Expected end time: 15/12/2026 20:34, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 16:34",
-      "link": "https://traffic.wales/road-traffic-alerts/596671",
-      "date": "Tue, 15 Dec 2026 16:34:41 +0000",
-      "lat": 51.533447,
-      "lon": -3.579429,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Northbound : Coryton to Upper Boat : Congestion : Delays possible :",
-      "description": "Description: A470 : Northbound : Coryton to Upper Boat : Congestion : Delays possible :, Start time: 15/12/2026 16:15 , Expected end time: 15/12/2026 20:15, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 16:15",
-      "link": "https://traffic.wales/road-traffic-alerts/596669",
-      "date": "Tue, 15 Dec 2026 16:15:30 +0000",
-      "lat": 51.550678,
-      "lon": -3.269168,
-      "feed": "Incidents and events"
-    },
-    {
       "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
       "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 15/12/2026 16:08 , Expected end time: 15/12/2026 20:08, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 16:08",
       "link": "https://traffic.wales/road-traffic-alerts/596668",
       "date": "Tue, 15 Dec 2026 16:08:32 +0000",
       "lat": 51.489201,
       "lon": -3.28856,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Westbound : Prince of Wales Bridge to J26 Malpas : Congestion :",
-      "description": "Description: M4 : Westbound : Prince of Wales Bridge to J26 Malpas : Congestion :, Start time: 15/12/2026 16:16 , Expected end time: 15/12/2026 22:16, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 16:16",
-      "link": "https://traffic.wales/road-traffic-alerts/596667",
-      "date": "Tue, 15 Dec 2026 16:16:38 +0000",
-      "lat": 51.591202,
-      "lon": -2.852181,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
-      "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 15/12/2026 11:35 , Expected end time: 15/12/2026 17:35, Severity: Slight, Source: Welsh Government, Last updated: 15/12/2026 11:35",
-      "link": "https://traffic.wales/road-traffic-alerts/596663",
-      "date": "Tue, 15 Dec 2026 11:35:35 +0000",
-      "lat": 53.216312,
-      "lon": -4.186006,
       "feed": "Incidents and events"
     },
     {
