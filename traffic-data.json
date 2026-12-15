@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-15T11:04:34.709Z",
+  "updatedAt": "2026-12-15T12:31:43.116Z",
   "items": [
     {
-      "title": "A470 : Northbound : Nantgarw : Congestion : offslip : Delays possible :",
-      "description": "Description: A470 : Northbound : Nantgarw : Congestion : offslip : Delays possible :, Start time: 15/12/2026 8:05 , Expected end time: 15/12/2026 12:05, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 8:05",
-      "link": "https://traffic.wales/road-traffic-alerts/596654",
-      "date": "Tue, 15 Dec 2026 08:05:40 +0000",
-      "lat": 51.562199,
-      "lon": -3.269999,
+      "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
+      "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 15/12/2026 11:35 , Expected end time: 15/12/2026 17:35, Severity: Slight, Source: Welsh Government, Last updated: 15/12/2026 11:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596663",
+      "date": "Tue, 15 Dec 2026 11:35:35 +0000",
+      "lat": 53.216312,
+      "lon": -4.186006,
       "feed": "Incidents and events"
     },
     {
