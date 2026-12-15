@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T04:57:05.023Z",
-  "osmBase": "2026-12-14T04:55:03Z",
+  "updatedAt": "2026-12-15T04:45:36.329Z",
+  "osmBase": "2026-12-15T04:43:54Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4256,
+  "recordCount": 4250,
   "records": [
     {
       "id": "node/7215343",
@@ -26534,21 +26534,18 @@
       "osmId": 29977002,
       "lat": 53.2223537,
       "lon": -4.1653321,
-      "name": "Pont Y Borth",
+      "name": "Menai Bridge",
       "road": "primary",
       "restrictions": {
-        "maxheight": "4.7",
-        "maxwidth": "2.6",
-        "maxweight": "7.5"
+        "maxwidth": "2.6"
       },
       "tags": {
         "highway": "primary",
         "lanes": "1",
-        "maxheight": "4.7",
         "maxspeed": "20 mph",
-        "maxweight": "7.5",
+        "maxweightrating:hgv": "7.5",
         "maxwidth": "2.6",
-        "name": "Pont Y Borth",
+        "name": "Menai Bridge",
         "name:cy": "Pont Y Borth",
         "name:en": "Menai Bridge",
         "oneway": "yes",
@@ -26556,8 +26553,7 @@
         "ref": "A5",
         "sidewalk:left": "separate",
         "sidewalk:right": "no",
-        "surface": "asphalt",
-        "width": "5"
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -45994,28 +45990,6 @@
       "osmUrl": "https://www.openstreetmap.org/way/143821799"
     },
     {
-      "id": "way/143901132",
-      "osmType": "way",
-      "osmId": 143901132,
-      "lat": 53.2257448,
-      "lon": -4.1670425,
-      "name": "",
-      "road": "service",
-      "restrictions": {
-        "maxheight": "4.2"
-      },
-      "tags": {
-        "covered": "yes",
-        "highway": "service",
-        "maxheight": "4.2",
-        "oneway": "yes",
-        "surface": "asphalt"
-      },
-      "source": "OpenStreetMap contributors",
-      "verification": "crowdsourced_unverified",
-      "osmUrl": "https://www.openstreetmap.org/way/143901132"
-    },
-    {
       "id": "way/144018815",
       "osmType": "way",
       "osmId": 144018815,
@@ -48709,33 +48683,6 @@
       "osmUrl": "https://www.openstreetmap.org/way/156738981"
     },
     {
-      "id": "way/156837876",
-      "osmType": "way",
-      "osmId": 156837876,
-      "lat": 53.222578,
-      "lon": -4.1633343,
-      "name": "Beach Road",
-      "road": "unclassified",
-      "restrictions": {
-        "maxheight": "6"
-      },
-      "tags": {
-        "highway": "unclassified",
-        "lane_markings": "no",
-        "maxheight": "6",
-        "maxheight:signed": "no",
-        "maxspeed": "20 mph",
-        "name": "Beach Road",
-        "name:cy": "Lôn Cei Bont",
-        "not:name": "Lon Cei Bont",
-        "surface": "asphalt",
-        "width": "5"
-      },
-      "source": "OpenStreetMap contributors",
-      "verification": "crowdsourced_unverified",
-      "osmUrl": "https://www.openstreetmap.org/way/156837876"
-    },
-    {
       "id": "way/156849690",
       "osmType": "way",
       "osmId": 156849690,
@@ -50020,6 +49967,7 @@
         "ele": "88.0",
         "highway": "unclassified",
         "lane_markings": "no",
+        "lit": "no",
         "maxspeed": "20 mph",
         "maxweight": "7.5",
         "name": "Circular Road",
@@ -56252,29 +56200,6 @@
       "osmUrl": "https://www.openstreetmap.org/way/303610711"
     },
     {
-      "id": "way/303677834",
-      "osmType": "way",
-      "osmId": 303677834,
-      "lat": 53.2638001,
-      "lon": -4.0917969,
-      "name": "",
-      "road": "service",
-      "restrictions": {
-        "maxheight": "5"
-      },
-      "tags": {
-        "highway": "service",
-        "maxheight": "5",
-        "maxheight:signed": "no",
-        "maxspeed": "20 mph",
-        "surface": "paving_stones",
-        "tunnel": "building_passage"
-      },
-      "source": "OpenStreetMap contributors",
-      "verification": "crowdsourced_unverified",
-      "osmUrl": "https://www.openstreetmap.org/way/303677834"
-    },
-    {
       "id": "way/305486379",
       "osmType": "way",
       "osmId": 305486379,
@@ -61260,30 +61185,6 @@
       "osmUrl": "https://www.openstreetmap.org/way/414004897"
     },
     {
-      "id": "way/414414079",
-      "osmType": "way",
-      "osmId": 414414079,
-      "lat": 53.2215159,
-      "lon": -4.2094968,
-      "name": "",
-      "road": "service",
-      "restrictions": {
-        "maxheight": "3"
-      },
-      "tags": {
-        "highway": "service",
-        "maxheight": "3",
-        "maxspeed": "20 mph",
-        "source": "survey",
-        "source:geometry": "Bing",
-        "surface": "concrete",
-        "tunnel": "building_passage"
-      },
-      "source": "OpenStreetMap contributors",
-      "verification": "crowdsourced_unverified",
-      "osmUrl": "https://www.openstreetmap.org/way/414414079"
-    },
-    {
       "id": "way/416372552",
       "osmType": "way",
       "osmId": 416372552,
@@ -62598,30 +62499,6 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/457972431"
-    },
-    {
-      "id": "way/458779967",
-      "osmType": "way",
-      "osmId": 458779967,
-      "lat": 53.2213106,
-      "lon": -4.2070114,
-      "name": "Llys Marcwis",
-      "road": "service",
-      "restrictions": {
-        "maxheight": "4"
-      },
-      "tags": {
-        "highway": "service",
-        "maxheight": "4",
-        "name": "Llys Marcwis",
-        "source": "Bing",
-        "source:name": "survey",
-        "surface": "asphalt",
-        "tunnel": "building_passage"
-      },
-      "source": "OpenStreetMap contributors",
-      "verification": "crowdsourced_unverified",
-      "osmUrl": "https://www.openstreetmap.org/way/458779967"
     },
     {
       "id": "way/459079712",
@@ -93317,33 +93194,6 @@
       "osmUrl": "https://www.openstreetmap.org/way/1195094893"
     },
     {
-      "id": "way/1195131619",
-      "osmType": "way",
-      "osmId": 1195131619,
-      "lat": 53.3165082,
-      "lon": -4.6445356,
-      "name": "Porth-y-Felin Road",
-      "road": "tertiary",
-      "restrictions": {
-        "maxheight": "10'9\""
-      },
-      "tags": {
-        "cycleway": "no",
-        "highway": "tertiary",
-        "lane_markings": "no",
-        "maxheight": "10'9\"",
-        "maxspeed": "20 mph",
-        "name": "Porth-y-Felin Road",
-        "sidewalk": "both",
-        "source": "GPS",
-        "source:name": "OS_OpenData_StreetView",
-        "surface": "asphalt"
-      },
-      "source": "OpenStreetMap contributors",
-      "verification": "crowdsourced_unverified",
-      "osmUrl": "https://www.openstreetmap.org/way/1195131619"
-    },
-    {
       "id": "way/1195656478",
       "osmType": "way",
       "osmId": 1195656478,
@@ -100103,9 +99953,7 @@
         "hgv": "designated"
       },
       "tags": {
-        "area": "yes",
-        "barrier": "border_control",
-        "building": "no",
+        "amenity": "parking",
         "hgv": "designated",
         "parking": "surface"
       },
