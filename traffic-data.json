@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:17:57.689Z",
+  "updatedAt": "2026-12-16T09:13:57.192Z",
   "items": [
     {
       "title": "M4 : Westbound : J24 Coldra to J27 High Cross : Congestion :",
@@ -20,10 +20,10 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
-      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 16/12/2026 7:24 , Expected end time: 16/12/2026 11:23, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 7:24",
+      "title": "A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern",
+      "description": "Description: A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern, Start time: 16/12/2026 9:06 , Expected end time: 16/12/2026 9:11, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 9:06",
       "link": "https://traffic.wales/road-traffic-alerts/596683",
-      "date": "Wed, 16 Dec 2026 07:24:05 +0000",
+      "date": "Wed, 16 Dec 2026 09:06:19 +0000",
       "lat": 51.489201,
       "lon": -3.28856,
       "feed": "Incidents and events"
