@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-16T16:19:42.561Z",
+  "updatedAt": "2026-12-16T17:00:23.366Z",
   "items": [
+    {
+      "title": "A470 : Northbound : Coryton to Upper Boat : Congestion : Delays possible :",
+      "description": "Description: A470 : Northbound : Coryton to Upper Boat : Congestion : Delays possible :, Start time: 16/12/2026 16:35 , Expected end time: 16/12/2026 22:35, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 16:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596702",
+      "date": "Wed, 16 Dec 2026 16:35:25 +0000",
+      "lat": 51.550678,
+      "lon": -3.269168,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Eastbound : J32 Coryton : offslip : Congestion : Delays possible :",
+      "description": "Description: M4 : Eastbound : J32 Coryton : offslip : Congestion : Delays possible :, Start time: 16/12/2026 16:33 , Expected end time: 16/12/2026 20:33, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 16:33",
+      "link": "https://traffic.wales/road-traffic-alerts/596701",
+      "date": "Wed, 16 Dec 2026 16:33:25 +0000",
+      "lat": 51.526028,
+      "lon": -3.245489,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Westbound : J35 Pencoed to J36 Sarn : Congestion : Congestion : Delays possible :",
+      "description": "Description: M4 : Westbound : J35 Pencoed to J36 Sarn : Congestion : Congestion : Delays possible :, Start time: 16/12/2026 16:20 , Expected end time: 16/12/2026 17:05, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 16:20",
+      "link": "https://traffic.wales/road-traffic-alerts/596700",
+      "date": "Wed, 16 Dec 2026 16:20:29 +0000",
+      "lat": 51.531357,
+      "lon": -3.536916,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
       "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 16/12/2026 14:52 , Expected end time: 16/12/2026 18:52, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 14:52",
