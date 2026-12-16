@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-15T23:14:59.988Z",
+  "updatedAt": "2026-12-16T00:25:08.809Z",
   "items": [
+    {
+      "title": "A470 : Both directions : Llangurig to Llanidloes : Incident : Fallen tree : Road closed :",
+      "description": "Description: A470 : Both directions : Llangurig to Llanidloes : Incident : Fallen tree : Road closed :, Start time: 15/12/2026 23:39 , Expected end time: 16/12/2026 11:38, Severity: Road closure, Source: Welsh Government, Last updated: 15/12/2026 23:39",
+      "link": "https://traffic.wales/road-traffic-alerts/596680",
+      "date": "Tue, 15 Dec 2026 23:39:32 +0000",
+      "lat": 52.384518,
+      "lon": -3.599964,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A4232 : Southbound : M4 J33 Capel Llanilltern to A48 Interchange : Congestion :",
       "description": "Description: A4232 : Southbound : M4 J33 Capel Llanilltern to A48 Interchange : Congestion :, Start time: 15/12/2026 16:35 , Expected end time: 16/12/2026 0:35, Severity: Moderate, Source: Welsh Government, Last updated: 15/12/2026 16:35",
