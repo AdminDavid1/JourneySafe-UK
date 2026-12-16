@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-16T17:29:00.272Z",
+  "updatedAt": "2026-12-16T18:00:35.401Z",
   "items": [
+    {
+      "title": "M4 : Now clear : Westbound : J35 Pencoed to J36 Sarn",
+      "description": "Description: M4 : Now clear : Westbound : J35 Pencoed to J36 Sarn, Start time: 16/12/2026 17:50 , Expected end time: 16/12/2026 17:47, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 17:50",
+      "link": "https://traffic.wales/road-traffic-alerts/596706",
+      "date": "Wed, 16 Dec 2026 17:50:14 +0000",
+      "lat": 51.531357,
+      "lon": -3.536916,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "A55 : Eastbound : J4 Dalar Hir (RAF Valley) : Incident : offslip : and inside lane : Closed : Accident : Delays possible :",
+      "description": "Description: A55 : Eastbound : J4 Dalar Hir (RAF Valley) : Incident : offslip : and inside lane : Closed : Accident : Delays possible :, Start time: 16/12/2026 17:38 , Expected end time: 16/12/2026 19:00, Severity: Road closure, Source: Welsh Government, Last updated: 16/12/2026 17:38",
+      "link": "https://traffic.wales/road-traffic-alerts/596704",
+      "date": "Wed, 16 Dec 2026 17:38:37 +0000",
+      "lat": 53.275574,
+      "lon": -4.514233,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :",
       "description": "Description: A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :, Start time: 16/12/2026 16:59 , Expected end time: 16/12/2026 21:58, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 16:59",
@@ -11,19 +29,19 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "A470 : Northbound : Coryton to Upper Boat : Congestion : Delays possible :",
-      "description": "Description: A470 : Northbound : Coryton to Upper Boat : Congestion : Delays possible :, Start time: 16/12/2026 16:35 , Expected end time: 16/12/2026 22:35, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 16:35",
+      "title": "A470 : Now clear : Northbound : Coryton to Upper Boat",
+      "description": "Description: A470 : Now clear : Northbound : Coryton to Upper Boat, Start time: 16/12/2026 17:52 , Expected end time: 16/12/2026 17:57, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 17:52",
       "link": "https://traffic.wales/road-traffic-alerts/596702",
-      "date": "Wed, 16 Dec 2026 16:35:25 +0000",
+      "date": "Wed, 16 Dec 2026 17:52:51 +0000",
       "lat": 51.550678,
       "lon": -3.269168,
       "feed": "Incidents and events"
     },
     {
-      "title": "M4 : Eastbound : J32 Coryton : offslip : Congestion : Delays possible :",
-      "description": "Description: M4 : Eastbound : J32 Coryton : offslip : Congestion : Delays possible :, Start time: 16/12/2026 16:33 , Expected end time: 16/12/2026 20:33, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 16:33",
+      "title": "M4 : Now clear : Eastbound : J32 Coryton",
+      "description": "Description: M4 : Now clear : Eastbound : J32 Coryton, Start time: 16/12/2026 17:53 , Expected end time: 16/12/2026 17:55, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 17:53",
       "link": "https://traffic.wales/road-traffic-alerts/596701",
-      "date": "Wed, 16 Dec 2026 16:33:25 +0000",
+      "date": "Wed, 16 Dec 2026 17:53:25 +0000",
       "lat": 51.526028,
       "lon": -3.245489,
       "feed": "Incidents and events"
