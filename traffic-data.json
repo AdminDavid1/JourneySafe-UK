@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-16T12:57:45.607Z",
+  "updatedAt": "2026-12-16T13:45:59.384Z",
   "items": [
-    {
-      "title": "A40 : Now clear : Northbound : Raglan to Gibraltar Tunnels",
-      "description": "Description: A40 : Now clear : Northbound : Raglan to Gibraltar Tunnels, Start time: 16/12/2026 12:48 , Expected end time: 16/12/2026 12:53, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 12:48",
-      "link": "https://traffic.wales/road-traffic-alerts/596696",
-      "date": "Wed, 16 Dec 2026 12:48:53 +0000",
-      "lat": 51.76587,
-      "lon": -2.856199,
-      "feed": "Incidents and events"
-    },
     {
       "title": "A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :",
       "description": "Description: A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 7:20",
