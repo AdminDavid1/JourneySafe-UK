@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:59:54.600Z",
+  "updatedAt": "2026-12-16T10:43:30.449Z",
   "items": [
     {
       "title": "A5 : Both directions : Menai Bridge : Incident : Police incident : Road closed : Local diversions in place",
@@ -8,33 +8,6 @@
       "date": "Wed, 16 Dec 2026 09:20:48 +0000",
       "lat": 53.226154,
       "lon": -4.168646,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Westbound : J24 Coldra to J27 High Cross : Congestion :",
-      "description": "Description: M4 : Westbound : J24 Coldra to J27 High Cross : Congestion :, Start time: 16/12/2026 8:08 , Expected end time: 16/12/2026 16:08, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 8:08",
-      "link": "https://traffic.wales/road-traffic-alerts/596686",
-      "date": "Wed, 16 Dec 2026 08:08:58 +0000",
-      "lat": 51.60408,
-      "lon": -2.982627,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Westbound : J23A Magor to J27 High Cross : Congestion : Delays possible :",
-      "description": "Description: M4 : Westbound : J23A Magor to J27 High Cross : Congestion : Delays possible :, Start time: 16/12/2026 7:51 , Expected end time: 16/12/2026 11:51, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 7:51",
-      "link": "https://traffic.wales/road-traffic-alerts/596685",
-      "date": "Wed, 16 Dec 2026 07:51:13 +0000",
-      "lat": 51.596085,
-      "lon": -2.946101,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :",
-      "description": "Description: A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :, Start time: 16/12/2026 7:05 , Expected end time: 16/12/2026 11:04, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 7:05",
-      "link": "https://traffic.wales/road-traffic-alerts/596682",
-      "date": "Wed, 16 Dec 2026 07:05:06 +0000",
-      "lat": 51.542923,
-      "lon": -3.262203,
       "feed": "Incidents and events"
     },
     {
