@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T12:09:48.205Z",
+  "updatedAt": "2026-12-16T12:57:45.607Z",
   "items": [
     {
-      "title": "A40 : Northbound : Raglan to Gibraltar Tunnels : Congestion :",
-      "description": "Description: A40 : Northbound : Raglan to Gibraltar Tunnels : Congestion :, Start time: 16/12/2026 11:57 , Expected end time: 16/12/2026 23:57, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 11:57",
+      "title": "A40 : Now clear : Northbound : Raglan to Gibraltar Tunnels",
+      "description": "Description: A40 : Now clear : Northbound : Raglan to Gibraltar Tunnels, Start time: 16/12/2026 12:48 , Expected end time: 16/12/2026 12:53, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 12:48",
       "link": "https://traffic.wales/road-traffic-alerts/596696",
-      "date": "Wed, 16 Dec 2026 11:57:54 +0000",
+      "date": "Wed, 16 Dec 2026 12:48:53 +0000",
       "lat": 51.76587,
       "lon": -2.856199,
       "feed": "Incidents and events"
