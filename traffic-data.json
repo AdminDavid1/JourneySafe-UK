@@ -1,22 +1,31 @@
 {
-  "updatedAt": "2026-12-16T18:00:35.401Z",
+  "updatedAt": "2026-12-16T18:38:28.669Z",
   "items": [
     {
-      "title": "M4 : Now clear : Westbound : J35 Pencoed to J36 Sarn",
-      "description": "Description: M4 : Now clear : Westbound : J35 Pencoed to J36 Sarn, Start time: 16/12/2026 17:50 , Expected end time: 16/12/2026 17:47, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 17:50",
-      "link": "https://traffic.wales/road-traffic-alerts/596706",
-      "date": "Wed, 16 Dec 2026 17:50:14 +0000",
-      "lat": 51.531357,
-      "lon": -3.536916,
+      "title": "M4 : Eastbound : J24 Coldra : Congestion : offslip : Delays possible :",
+      "description": "Description: M4 : Eastbound : J24 Coldra : Congestion : offslip : Delays possible :, Start time: 16/12/2026 18:12 , Expected end time: 16/12/2026 20:12, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 18:12",
+      "link": "https://traffic.wales/road-traffic-alerts/596710",
+      "date": "Wed, 16 Dec 2026 18:12:47 +0000",
+      "lat": 51.601486,
+      "lon": -2.920105,
       "feed": "Incidents and events"
     },
     {
-      "title": "A55 : Eastbound : J4 Dalar Hir (RAF Valley) : Incident : offslip : and inside lane : Closed : Accident : Delays possible :",
-      "description": "Description: A55 : Eastbound : J4 Dalar Hir (RAF Valley) : Incident : offslip : and inside lane : Closed : Accident : Delays possible :, Start time: 16/12/2026 17:38 , Expected end time: 16/12/2026 19:00, Severity: Road closure, Source: Welsh Government, Last updated: 16/12/2026 17:38",
-      "link": "https://traffic.wales/road-traffic-alerts/596704",
-      "date": "Wed, 16 Dec 2026 17:38:37 +0000",
-      "lat": 53.275574,
-      "lon": -4.514233,
+      "title": "A4232 : Southbound : M4 J33 Capel Llanilltern to A48 Interchange : Congestion : Delays possible :",
+      "description": "Description: A4232 : Southbound : M4 J33 Capel Llanilltern to A48 Interchange : Congestion : Delays possible :, Start time: 16/12/2026 18:06 , Expected end time: 16/12/2026 20:05, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 18:06",
+      "link": "https://traffic.wales/road-traffic-alerts/596709",
+      "date": "Wed, 16 Dec 2026 18:06:00 +0000",
+      "lat": 51.489201,
+      "lon": -3.28856,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Westbound : J32 Coryton to J33 Capel Llanilltern : Congestion :",
+      "description": "Description: M4 : Westbound : J32 Coryton to J33 Capel Llanilltern : Congestion :, Start time: 16/12/2026 18:04 , Expected end time: 16/12/2026 23:03, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 18:04",
+      "link": "https://traffic.wales/road-traffic-alerts/596708",
+      "date": "Wed, 16 Dec 2026 18:04:06 +0000",
+      "lat": 51.517441,
+      "lon": -3.277246,
       "feed": "Incidents and events"
     },
     {
@@ -26,24 +35,6 @@
       "date": "Wed, 16 Dec 2026 16:59:08 +0000",
       "lat": 51.542923,
       "lon": -3.262203,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Now clear : Northbound : Coryton to Upper Boat",
-      "description": "Description: A470 : Now clear : Northbound : Coryton to Upper Boat, Start time: 16/12/2026 17:52 , Expected end time: 16/12/2026 17:57, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 17:52",
-      "link": "https://traffic.wales/road-traffic-alerts/596702",
-      "date": "Wed, 16 Dec 2026 17:52:51 +0000",
-      "lat": 51.550678,
-      "lon": -3.269168,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Now clear : Eastbound : J32 Coryton",
-      "description": "Description: M4 : Now clear : Eastbound : J32 Coryton, Start time: 16/12/2026 17:53 , Expected end time: 16/12/2026 17:55, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 17:53",
-      "link": "https://traffic.wales/road-traffic-alerts/596701",
-      "date": "Wed, 16 Dec 2026 17:53:25 +0000",
-      "lat": 51.526028,
-      "lon": -3.245489,
       "feed": "Incidents and events"
     },
     {
