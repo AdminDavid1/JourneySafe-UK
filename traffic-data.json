@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-17T07:37:19.042Z",
+  "updatedAt": "2026-12-17T08:27:03.072Z",
   "items": [
+    {
+      "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
+      "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 17/12/2026 8:01 , Expected end time: 18/12/2026 8:20, Severity: Slight, Source: Welsh Government, Last updated: 17/12/2026 8:01",
+      "link": "https://traffic.wales/road-traffic-alerts/596721",
+      "date": "Thu, 17 Dec 2026 08:01:18 +0000",
+      "lat": 53.216312,
+      "lon": -4.186006,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 17/12/2026 7:46 , Expected end time: 17/12/2026 11:46, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 7:46",
+      "link": "https://traffic.wales/road-traffic-alerts/596720",
+      "date": "Thu, 17 Dec 2026 07:46:17 +0000",
+      "lat": 51.489201,
+      "lon": -3.28856,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :",
       "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :, Start time: 17/12/2026 7:30 , Expected end time: 17/12/2026 10:30, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 7:30",
