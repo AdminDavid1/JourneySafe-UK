@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-17T16:12:44.704Z",
+  "updatedAt": "2026-12-17T16:51:55.810Z",
   "items": [
+    {
+      "title": "M4 : Eastbound : J32 Coryton : offslip : Congestion : Delays possible :",
+      "description": "Description: M4 : Eastbound : J32 Coryton : offslip : Congestion : Delays possible :, Start time: 17/12/2026 16:22 , Expected end time: 17/12/2026 19:22, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 16:22",
+      "link": "https://traffic.wales/road-traffic-alerts/596738",
+      "date": "Thu, 17 Dec 2026 16:22:19 +0000",
+      "lat": 51.526028,
+      "lon": -3.245489,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Westbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :",
+      "description": "Description: M4 : Westbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :, Start time: 17/12/2026 16:22 , Expected end time: 17/12/2026 19:22, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 16:22",
+      "link": "https://traffic.wales/road-traffic-alerts/596739",
+      "date": "Thu, 17 Dec 2026 16:22:57 +0000",
+      "lat": 51.506802,
+      "lon": -3.308591,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :",
       "description": "Description: A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :, Start time: 17/12/2026 15:48 , Expected end time: 17/12/2026 18:48, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 15:48",
