@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-17T12:24:11.603Z",
+  "updatedAt": "2026-12-17T13:25:50.314Z",
   "items": [
-    {
-      "title": "A4232 : Now clear : Southbound : M4 J33 Capel Llanilltern to St Fagans",
-      "description": "Description: A4232 : Now clear : Southbound : M4 J33 Capel Llanilltern to St Fagans, Start time: 17/12/2026 12:15 , Expected end time: 17/12/2026 11:13, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 12:15",
-      "link": "https://traffic.wales/road-traffic-alerts/596732",
-      "date": "Thu, 17 Dec 2026 12:15:05 +0000",
-      "lat": 51.495197,
-      "lon": -3.294911,
-      "feed": "Incidents and events"
-    },
     {
       "title": "A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice",
       "description": "Description: A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice, Start time: 17/12/2026 12:04 , Expected end time: 18/12/2026 12:03, Severity: Slight, Source: Welsh Government, Last updated: 17/12/2026 12:04",
@@ -21,9 +12,9 @@
     },
     {
       "title": "A44 : Both directions : Goginan to Ponterwyd : Incident : Accident earlier : Closed : Local diversions in place Delays possible :",
-      "description": "Description: A44 : Both directions : Goginan to Ponterwyd : Incident : Accident earlier : Closed : Local diversions in place Delays possible :, Start time: 17/12/2026 11:16 , Expected end time: 17/12/2026 13:00, Severity: Road closure, Source: Welsh Government, Last updated: 17/12/2026 11:16",
+      "description": "Description: A44 : Both directions : Goginan to Ponterwyd : Incident : Accident earlier : Closed : Local diversions in place Delays possible :, Start time: 17/12/2026 12:30 , Expected end time: 17/12/2026 16:30, Severity: Road closure, Source: Welsh Government, Last updated: 17/12/2026 12:30",
       "link": "https://traffic.wales/road-traffic-alerts/596730",
-      "date": "Thu, 17 Dec 2026 11:16:10 +0000",
+      "date": "Thu, 17 Dec 2026 12:30:11 +0000",
       "lat": 52.413166,
       "lon": -3.88886,
       "feed": "Incidents and events"
