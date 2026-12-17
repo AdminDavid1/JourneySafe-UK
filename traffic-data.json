@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-17T17:55:04.293Z",
+  "updatedAt": "2026-12-17T18:24:11.187Z",
   "items": [
     {
-      "title": "M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :",
-      "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :, Start time: 17/12/2026 17:36 , Expected end time: 17/12/2026 19:06, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 17:36",
+      "title": "A470 : Now clear : Southbound : Taff's Well to Nantgarw",
+      "description": "Description: A470 : Now clear : Southbound : Taff's Well to Nantgarw, Start time: 17/12/2026 18:11 , Expected end time: 17/12/2026 17:59, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 18:11",
+      "link": "https://traffic.wales/road-traffic-alerts/596743",
+      "date": "Thu, 17 Dec 2026 18:11:26 +0000",
+      "lat": 51.549026,
+      "lon": -3.268155,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Now clear : Westbound : J24 Coldra to J26 Malpas",
+      "description": "Description: M4 : Now clear : Westbound : J24 Coldra to J26 Malpas, Start time: 17/12/2026 18:11 , Expected end time: 17/12/2026 18:11, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 18:11",
+      "link": "https://traffic.wales/road-traffic-alerts/596742",
+      "date": "Thu, 17 Dec 2026 18:11:15 +0000",
+      "lat": 51.596832,
+      "lon": -2.964887,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Now clear : Eastbound : J33 Capel Llanilltern",
+      "description": "Description: M4 : Now clear : Eastbound : J33 Capel Llanilltern, Start time: 17/12/2026 18:11 , Expected end time: 17/12/2026 18:11, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 18:11",
       "link": "https://traffic.wales/road-traffic-alerts/596740",
-      "date": "Thu, 17 Dec 2026 17:36:09 +0000",
+      "date": "Thu, 17 Dec 2026 18:11:23 +0000",
       "lat": 51.506802,
       "lon": -3.308591,
       "feed": "Incidents and events"
@@ -20,10 +38,10 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "M4 : Westbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :",
-      "description": "Description: M4 : Westbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :, Start time: 17/12/2026 16:22 , Expected end time: 17/12/2026 19:22, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 16:22",
+      "title": "M4 : Now clear : Westbound : J33 Capel Llanilltern",
+      "description": "Description: M4 : Now clear : Westbound : J33 Capel Llanilltern, Start time: 17/12/2026 18:11 , Expected end time: 17/12/2026 18:11, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 18:11",
       "link": "https://traffic.wales/road-traffic-alerts/596739",
-      "date": "Thu, 17 Dec 2026 16:22:57 +0000",
+      "date": "Thu, 17 Dec 2026 18:11:19 +0000",
       "lat": 51.506802,
       "lon": -3.308591,
       "feed": "Incidents and events"
@@ -38,10 +56,10 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
-      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 17/12/2026 14:46 , Expected end time: 17/12/2026 18:46, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 14:46",
+      "title": "A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern",
+      "description": "Description: A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern, Start time: 17/12/2026 18:11 , Expected end time: 17/12/2026 18:13, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 18:11",
       "link": "https://traffic.wales/road-traffic-alerts/596733",
-      "date": "Thu, 17 Dec 2026 14:46:23 +0000",
+      "date": "Thu, 17 Dec 2026 18:11:40 +0000",
       "lat": 51.489201,
       "lon": -3.28856,
       "feed": "Incidents and events"
