@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T03:50:39.414Z",
-  "osmBase": "2026-12-16T03:48:42Z",
+  "updatedAt": "2026-12-17T03:48:21.291Z",
+  "osmBase": "2026-12-17T03:47:04Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4250,
+  "recordCount": 4252,
   "records": [
     {
       "id": "node/7215343",
@@ -10125,6 +10125,7 @@
         "dual_carriageway": "yes",
         "highway": "tertiary",
         "lanes": "2",
+        "lit": "yes",
         "maxheight": "default",
         "maxspeed": "30 mph",
         "name": "Oakwood Gate",
@@ -10152,6 +10153,7 @@
         "dual_carriageway": "yes",
         "highway": "tertiary",
         "lanes": "2",
+        "lit": "yes",
         "maxheight": "default",
         "maxspeed": "30 mph",
         "name": "Oakwood Gate",
@@ -11312,8 +11314,8 @@
       "id": "way/4542627",
       "osmType": "way",
       "osmId": 4542627,
-      "lat": 53.2914689,
-      "lon": -3.0654595,
+      "lat": 53.2914152,
+      "lon": -3.0653666,
       "name": "Park Street",
       "road": "tertiary",
       "restrictions": {
@@ -27623,6 +27625,7 @@
         "highway": "tertiary",
         "lane_markings": "yes",
         "lanes": "2",
+        "lit": "yes",
         "maxheight": "default",
         "maxspeed": "30 mph",
         "name": "Dewhurst Road",
@@ -43068,6 +43071,7 @@
         "maxheight": "4.4",
         "maxspeed": "30 mph",
         "ref": "A44",
+        "sidewalk:right": "separate",
         "source": "NPE"
       },
       "source": "OpenStreetMap contributors",
@@ -79878,8 +79882,8 @@
       "id": "way/978487776",
       "osmType": "way",
       "osmId": 978487776,
-      "lat": 53.2100189,
-      "lon": -4.4295483,
+      "lat": 53.2100193,
+      "lon": -4.4295479,
       "name": "",
       "road": "unclassified",
       "restrictions": {
@@ -108385,6 +108389,52 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/1594087612"
+    },
+    {
+      "id": "way/1594885813",
+      "osmType": "way",
+      "osmId": 1594885813,
+      "lat": 53.2918767,
+      "lon": -3.0662187,
+      "name": "Park Street",
+      "road": "tertiary",
+      "restrictions": {
+        "hgv": "discouraged"
+      },
+      "tags": {
+        "cycleway:both": "no",
+        "hgv": "discouraged",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Park Street",
+        "surface": "asphalt"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/1594885813"
+    },
+    {
+      "id": "way/1594885816",
+      "osmType": "way",
+      "osmId": 1594885816,
+      "lat": 53.291823,
+      "lon": -3.0661257,
+      "name": "Park Street",
+      "road": "tertiary",
+      "restrictions": {
+        "hgv": "discouraged"
+      },
+      "tags": {
+        "cycleway:both": "no",
+        "hgv": "discouraged",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Park Street",
+        "surface": "asphalt"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/1594885816"
     },
     {
       "id": "relation/272778",
