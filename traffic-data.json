@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T11:16:05.818Z",
+  "updatedAt": "2026-12-17T11:52:35.305Z",
   "items": [
     {
-      "title": "A4232 : Now clear : Southbound : M4 J33 Capel Llanilltern to St Fagans",
-      "description": "Description: A4232 : Now clear : Southbound : M4 J33 Capel Llanilltern to St Fagans, Start time: 17/12/2026 11:08 , Expected end time: 17/12/2026 11:13, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 11:08",
-      "link": "https://traffic.wales/road-traffic-alerts/596729",
-      "date": "Thu, 17 Dec 2026 11:08:21 +0000",
-      "lat": 51.495197,
-      "lon": -3.294911,
+      "title": "A44 : Both directions : Goginan to Ponterwyd : Incident : Accident earlier : Closed : Local diversions in place Delays possible :",
+      "description": "Description: A44 : Both directions : Goginan to Ponterwyd : Incident : Accident earlier : Closed : Local diversions in place Delays possible :, Start time: 17/12/2026 11:16 , Expected end time: 17/12/2026 13:00, Severity: Road closure, Source: Welsh Government, Last updated: 17/12/2026 11:16",
+      "link": "https://traffic.wales/road-traffic-alerts/596730",
+      "date": "Thu, 17 Dec 2026 11:16:10 +0000",
+      "lat": 52.413166,
+      "lon": -3.88886,
       "feed": "Incidents and events"
     },
     {
