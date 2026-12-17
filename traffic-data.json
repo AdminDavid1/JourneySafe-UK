@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-17T06:31:05.645Z",
+  "updatedAt": "2026-12-17T07:37:19.042Z",
   "items": [
+    {
+      "title": "M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :",
+      "description": "Description: M4 : Eastbound : J33 Capel Llanilltern : Congestion : offslip : Delays possible :, Start time: 17/12/2026 7:30 , Expected end time: 17/12/2026 10:30, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 7:30",
+      "link": "https://traffic.wales/road-traffic-alerts/596719",
+      "date": "Thu, 17 Dec 2026 07:30:55 +0000",
+      "lat": 51.506802,
+      "lon": -3.308591,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "A465 : Westbound : Neath to Llandarcy : Congestion : Delays possible :",
+      "description": "Description: A465 : Westbound : Neath to Llandarcy : Congestion : Delays possible :, Start time: 17/12/2026 7:23 , Expected end time: 17/12/2026 11:23, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 7:23",
+      "link": "https://traffic.wales/road-traffic-alerts/596718",
+      "date": "Thu, 17 Dec 2026 07:23:54 +0000",
+      "lat": 51.656296,
+      "lon": -3.835226,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :",
+      "description": "Description: A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :, Start time: 17/12/2026 7:05 , Expected end time: 17/12/2026 9:05, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 7:05",
+      "link": "https://traffic.wales/road-traffic-alerts/596717",
+      "date": "Thu, 17 Dec 2026 07:05:23 +0000",
+      "lat": 51.542923,
+      "lon": -3.262203,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :",
       "description": "Description: A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 7:20",
