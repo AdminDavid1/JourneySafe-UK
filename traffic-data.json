@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T14:15:45.618Z",
+  "updatedAt": "2026-12-17T14:58:44.429Z",
   "items": [
+    {
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 17/12/2026 14:46 , Expected end time: 17/12/2026 18:46, Severity: Moderate, Source: Welsh Government, Last updated: 17/12/2026 14:46",
+      "link": "https://traffic.wales/road-traffic-alerts/596733",
+      "date": "Thu, 17 Dec 2026 14:46:23 +0000",
+      "lat": 51.489201,
+      "lon": -3.28856,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice",
       "description": "Description: A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice, Start time: 17/12/2026 12:04 , Expected end time: 18/12/2026 12:03, Severity: Slight, Source: Welsh Government, Last updated: 17/12/2026 12:04",
@@ -8,15 +17,6 @@
       "date": "Thu, 17 Dec 2026 12:04:00 +0000",
       "lat": 53.216312,
       "lon": -4.186006,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A44 : Now clear : Both directions : Goginan to Ponterwyd",
-      "description": "Description: A44 : Now clear : Both directions : Goginan to Ponterwyd, Start time: 17/12/2026 14:10 , Expected end time: 17/12/2026 14:15, Severity: Road closure, Source: Welsh Government, Last updated: 17/12/2026 14:10",
-      "link": "https://traffic.wales/road-traffic-alerts/596730",
-      "date": "Thu, 17 Dec 2026 14:10:29 +0000",
-      "lat": 52.413166,
-      "lon": -3.88886,
       "feed": "Incidents and events"
     },
     {
