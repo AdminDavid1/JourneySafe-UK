@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:27:15.942Z",
+  "updatedAt": "2026-12-18T06:05:07.812Z",
   "items": [
     {
       "title": "M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions : Speed restrictions",
@@ -20,42 +20,6 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :",
-      "description": "Description: A40 : Both directions : Raglan to Wye Bridge Traffic Lights : Carriageway maintenance : Road closed : Diversions in place : 17/12/26-18/12/26 2000-0600 :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 17/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596610",
-      "date": "Thu, 17 Dec 2026 20:00:00 +0000",
-      "lat": 51.765869,
-      "lon": -2.856199,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "M4 : Eastbound : J38 Margam : Cyclic maintenance : Entry slip road closed : Diversions in place : 13/12/26-18/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J38 Margam : Cyclic maintenance : Entry slip road closed : Diversions in place : 13/12/26-18/12/26 2000-0600 :, Start time: 13/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596594",
-      "date": "Sun, 13 Dec 2026 20:00:00 +0000",
-      "lat": 51.562492,
-      "lon": -3.740239,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :, Start time: 16/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 16/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596595",
-      "date": "Wed, 16 Dec 2026 20:00:00 +0000",
-      "lat": 51.532505,
-      "lon": -3.72583,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :",
-      "description": "Description: A40 : Both directions : Gibraltar Tunnels : 17/12/26-18/12/26 2000-0600 : Carriageway maintenance : Closed : Diversions in place :, Start time: 17/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 17/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596564",
-      "date": "Thu, 17 Dec 2026 20:00:00 +0000",
-      "lat": 51.803188,
-      "lon": -2.718194,
-      "feed": "Roadworks"
-    },
-    {
       "title": "A494 : Both directions : Hengwm : 16/12/26-18/12/26 0700-1800 : Resurfacing work : Temporary traffic lights : 10mph convoy :",
       "description": "Description: A494 : Both directions : Hengwm : 16/12/26-18/12/26 0700-1800 : Resurfacing work : Temporary traffic lights : 10mph convoy :, Start time: 16/12/2026 7:00 , End Date: 18/12/2026 18:00, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 7:00",
       "link": "https://traffic.wales/road-traffic-alerts/596531",
@@ -65,30 +29,12 @@
       "feed": "Roadworks"
     },
     {
-      "title": "A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :",
-      "description": "Description: A55 : Westbound : J23 Llanddulas to J22 Old Colwyn : 14/12/26-18/12/26 2000-0600 : Resurfacing work : Road closed : Diversions in place :, Start time: 14/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 14/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596476",
-      "date": "Mon, 14 Dec 2026 20:00:00 +0000",
-      "lat": 53.292828,
-      "lon": -3.674691,
-      "feed": "Roadworks"
-    },
-    {
       "title": "M4 : Both directions : J32 Coryton : Resurfacing work : roundabout Closed : Diversions in place : 02/12/26-19/12/26 2000-0600 :",
       "description": "Description: M4 : Both directions : J32 Coryton : Resurfacing work : roundabout Closed : Diversions in place : 02/12/26-19/12/26 2000-0600 :, Start time: 02/12/2026 20:00 , End Date: 19/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 08/12/2026 9:34",
       "link": "https://traffic.wales/road-traffic-alerts/596298",
       "date": "Tue, 08 Dec 2026 09:34:58 +0000",
       "lat": 51.526028,
       "lon": -3.245489,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A483 : Both directions : Newtown to Welshpool : Road closed : Carriageway maintenance : Monday to Friday working : 19/11/26-18/12/26 2000-0600 : Diversions in place :",
-      "description": "Description: A483 : Both directions : Newtown to Welshpool : Road closed : Carriageway maintenance : Monday to Friday working : 19/11/26-18/12/26 2000-0600 : Diversions in place :, Start time: 19/11/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 19/11/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/595835",
-      "date": "Thu, 19 Nov 2026 20:00:00 +0000",
-      "lat": 52.572842,
-      "lon": -3.207707,
       "feed": "Roadworks"
     },
     {
