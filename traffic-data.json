@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T06:57:13.408Z",
+  "updatedAt": "2026-12-18T07:51:46.856Z",
   "items": [
+    {
+      "title": "A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :",
+      "description": "Description: A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :, Start time: 18/12/2026 7:25 , Expected end time: 18/12/2026 10:25, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 7:25",
+      "link": "https://traffic.wales/road-traffic-alerts/596747",
+      "date": "Fri, 18 Dec 2026 07:25:29 +0000",
+      "lat": 51.542923,
+      "lon": -3.262203,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
       "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 17/12/2026 8:01 , Expected end time: 18/12/2026 8:20, Severity: Slight, Source: Welsh Government, Last updated: 17/12/2026 8:01",
@@ -26,15 +35,6 @@
       "date": "Tue, 08 Dec 2026 09:34:58 +0000",
       "lat": 51.526028,
       "lon": -3.245489,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A40 : Southbound : Gibraltar Tunnels : Road closed : Contraflow via Northbound : Slow moving vehicles 28/10/26-18/12/26 2000-0700 :",
-      "description": "Description: A40 : Southbound : Gibraltar Tunnels : Road closed : Contraflow via Northbound : Slow moving vehicles 28/10/26-18/12/26 2000-0700 :, Start time: 28/10/2026 20:00 , End Date: 18/12/2026 7:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/10/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/595239",
-      "date": "Wed, 28 Oct 2026 20:00:00 +0000",
-      "lat": 51.803188,
-      "lon": -2.718194,
       "feed": "Roadworks"
     },
     {
