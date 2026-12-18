@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T03:48:21.291Z",
-  "osmBase": "2026-12-17T03:47:04Z",
+  "updatedAt": "2026-12-18T03:52:58.697Z",
+  "osmBase": "2026-12-18T03:51:04Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -26070,12 +26070,12 @@
       "lat": 51.3714195,
       "lon": -2.8778982,
       "name": "Wick Road",
-      "road": "unclassified",
+      "road": "tertiary",
       "restrictions": {
         "maxweight": "7.5"
       },
       "tags": {
-        "highway": "unclassified",
+        "highway": "tertiary",
         "maxspeed": "30 mph",
         "maxweight": "7.5",
         "name": "Wick Road",
@@ -91547,6 +91547,7 @@
         "lcn": "yes",
         "maxheight": "default",
         "maxspeed": "20 mph",
+        "maxspeed:type": "GB-WLS:nsl_restricted",
         "name": "Victoria Road",
         "ref": "A5154",
         "sidewalk": "both",
@@ -98848,12 +98849,12 @@
       "lat": 51.3709141,
       "lon": -2.8762957,
       "name": "Wick Road",
-      "road": "unclassified",
+      "road": "tertiary",
       "restrictions": {
         "maxweight": "7.5"
       },
       "tags": {
-        "highway": "unclassified",
+        "highway": "tertiary",
         "maxspeed": "30 mph",
         "maxweight": "7.5",
         "name": "Wick Road",
@@ -98870,13 +98871,13 @@
       "lat": 51.3709919,
       "lon": -2.8769558,
       "name": "Wick Road",
-      "road": "unclassified",
+      "road": "tertiary",
       "restrictions": {
         "maxweight": "7.5"
       },
       "tags": {
         "bridge": "yes",
-        "highway": "unclassified",
+        "highway": "tertiary",
         "layer": "1",
         "maxspeed": "30 mph",
         "maxweight": "7.5",
