@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T15:32:19.892Z",
+  "updatedAt": "2026-12-18T16:10:42.475Z",
   "items": [
+    {
+      "title": "A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :",
+      "description": "Description: A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :, Start time: 18/12/2026 16:00 , Expected end time: 18/12/2026 19:00, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 16:00",
+      "link": "https://traffic.wales/road-traffic-alerts/596755",
+      "date": "Fri, 18 Dec 2026 16:00:10 +0000",
+      "lat": 51.542923,
+      "lon": -3.262203,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
       "description": "Description: A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 18/12/2026 14:43 , Expected end time: 18/12/2026 16:43, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 14:43",
