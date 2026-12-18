@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T22:48:25.950Z",
+  "updatedAt": "2026-12-18T23:14:08.323Z",
   "items": [
+    {
+      "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
+      "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 18/12/2026 23:05 , Expected end time: 19/12/2026 12:25, Severity: Slight, Source: Welsh Government, Last updated: 18/12/2026 23:05",
+      "link": "https://traffic.wales/road-traffic-alerts/596762",
+      "date": "Fri, 18 Dec 2026 23:05:12 +0000",
+      "lat": 53.216312,
+      "lon": -4.186006,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M4 : Westbound : J46 Llangyfelach to J47 Penllergaer : Incident : Delays",
       "description": "Description: M4 : Westbound : J46 Llangyfelach to J47 Penllergaer : Incident : Delays, Start time: 18/12/2026 22:19 , Expected end time: 19/12/2026 2:18, Severity: Severe, Source: Welsh Government, Last updated: 18/12/2026 22:19",
