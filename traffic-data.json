@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:51:46.856Z",
+  "updatedAt": "2026-12-18T08:33:58.256Z",
   "items": [
     {
       "title": "A470 : Southbound : Nantgarw to Coryton : Congestion : Delays possible :",
@@ -8,15 +8,6 @@
       "date": "Fri, 18 Dec 2026 07:25:29 +0000",
       "lat": 51.542923,
       "lon": -3.262203,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
-      "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 17/12/2026 8:01 , Expected end time: 18/12/2026 8:20, Severity: Slight, Source: Welsh Government, Last updated: 17/12/2026 8:01",
-      "link": "https://traffic.wales/road-traffic-alerts/596721",
-      "date": "Thu, 17 Dec 2026 08:01:18 +0000",
-      "lat": 53.216312,
-      "lon": -4.186006,
       "feed": "Incidents and events"
     },
     {
