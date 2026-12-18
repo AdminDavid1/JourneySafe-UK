@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T12:33:18.814Z",
+  "updatedAt": "2026-12-18T13:30:02.327Z",
   "items": [
+    {
+      "title": "A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 18/12/2026 12:40 , Expected end time: 18/12/2026 14:40, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 12:40",
+      "link": "https://traffic.wales/road-traffic-alerts/596749",
+      "date": "Fri, 18 Dec 2026 12:40:26 +0000",
+      "lat": 51.495197,
+      "lon": -3.294911,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A494 : Both directions : Hengwm : 16/12/26-18/12/26 0700-1800 : Resurfacing work : Temporary traffic lights : 10mph convoy :",
       "description": "Description: A494 : Both directions : Hengwm : 16/12/26-18/12/26 0700-1800 : Resurfacing work : Temporary traffic lights : 10mph convoy :, Start time: 16/12/2026 7:00 , End Date: 18/12/2026 18:00, Severity: Moderate, Source: Welsh Government, Last updated: 16/12/2026 7:00",
