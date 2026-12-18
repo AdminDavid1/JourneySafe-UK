@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:41:34.234Z",
+  "updatedAt": "2026-12-18T03:23:32.178Z",
   "items": [
     {
       "title": "M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions : Speed restrictions",
@@ -26,15 +26,6 @@
       "date": "Thu, 17 Dec 2026 20:00:00 +0000",
       "lat": 51.765869,
       "lon": -2.856199,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A470 : Northbound : Upper Boat : Cyclic maintenance : Entry slip road closed : Diversions in place : 15/12/26-18/12/26 1930-0300 :",
-      "description": "Description: A470 : Northbound : Upper Boat : Cyclic maintenance : Entry slip road closed : Diversions in place : 15/12/26-18/12/26 1930-0300 :, Start time: 15/12/2026 19:30 , End Date: 18/12/2026 3:00, Severity: Road closure, Source: Welsh Government, Last updated: 15/12/2026 19:30",
-      "link": "https://traffic.wales/road-traffic-alerts/596607",
-      "date": "Tue, 15 Dec 2026 19:30:00 +0000",
-      "lat": 51.575249,
-      "lon": -3.28792,
       "feed": "Roadworks"
     },
     {
