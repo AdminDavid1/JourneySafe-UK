@@ -1,51 +1,6 @@
 {
-  "updatedAt": "2026-12-18T18:18:06.129Z",
+  "updatedAt": "2026-12-18T19:45:05.795Z",
   "items": [
-    {
-      "title": "A4232 : Now clear : Northbound : St Fagans to M4 J33 Capel Llanilltern",
-      "description": "Description: A4232 : Now clear : Northbound : St Fagans to M4 J33 Capel Llanilltern, Start time: 18/12/2026 18:11 , Expected end time: 18/12/2026 18:10, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 18:11",
-      "link": "https://traffic.wales/road-traffic-alerts/596758",
-      "date": "Fri, 18 Dec 2026 18:11:55 +0000",
-      "lat": 51.495197,
-      "lon": -3.294911,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Now clear : Westbound : J33 Capel Llanilltern",
-      "description": "Description: M4 : Now clear : Westbound : J33 Capel Llanilltern, Start time: 18/12/2026 18:11 , Expected end time: 18/12/2026 18:16, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 18:11",
-      "link": "https://traffic.wales/road-traffic-alerts/596756",
-      "date": "Fri, 18 Dec 2026 18:11:42 +0000",
-      "lat": 51.506802,
-      "lon": -3.308591,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Now clear : Eastbound : J33 Capel Llanilltern",
-      "description": "Description: M4 : Now clear : Eastbound : J33 Capel Llanilltern, Start time: 18/12/2026 18:11 , Expected end time: 18/12/2026 18:10, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 18:11",
-      "link": "https://traffic.wales/road-traffic-alerts/596757",
-      "date": "Fri, 18 Dec 2026 18:11:49 +0000",
-      "lat": 51.506802,
-      "lon": -3.308591,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Now clear : Northbound : Coryton to Nantgarw",
-      "description": "Description: A470 : Now clear : Northbound : Coryton to Nantgarw, Start time: 18/12/2026 18:11 , Expected end time: 18/12/2026 18:10, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 18:11",
-      "link": "https://traffic.wales/road-traffic-alerts/596755",
-      "date": "Fri, 18 Dec 2026 18:11:59 +0000",
-      "lat": 51.542923,
-      "lon": -3.262203,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Now clear : Westbound : J23A Magor to J26 Malpas",
-      "description": "Description: M4 : Now clear : Westbound : J23A Magor to J26 Malpas, Start time: 18/12/2026 18:13 , Expected end time: 18/12/2026 18:18, Severity: Moderate, Source: Welsh Government, Last updated: 18/12/2026 18:13",
-      "link": "https://traffic.wales/road-traffic-alerts/596750",
-      "date": "Fri, 18 Dec 2026 18:13:20 +0000",
-      "lat": 51.601833,
-      "lon": -2.92702,
-      "feed": "Incidents and events"
-    },
     {
       "title": "M4 : Both directions : J32 Coryton : Resurfacing work : roundabout Closed : Diversions in place : 02/12/26-19/12/26 2000-0600 :",
       "description": "Description: M4 : Both directions : J32 Coryton : Resurfacing work : roundabout Closed : Diversions in place : 02/12/26-19/12/26 2000-0600 :, Start time: 02/12/2026 20:00 , End Date: 19/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 08/12/2026 9:34",
