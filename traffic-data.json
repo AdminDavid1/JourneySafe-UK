@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T00:15:52.260Z",
+  "updatedAt": "2026-12-18T01:15:35.377Z",
   "items": [
     {
-      "title": "A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice",
-      "description": "Description: A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice, Start time: 17/12/2026 12:04 , Expected end time: 18/12/2026 12:03, Severity: Slight, Source: Welsh Government, Last updated: 17/12/2026 12:04",
-      "link": "https://traffic.wales/road-traffic-alerts/596731",
-      "date": "Thu, 17 Dec 2026 12:04:00 +0000",
-      "lat": 53.216312,
-      "lon": -4.186006,
+      "title": "M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions : Speed restrictions",
+      "description": "Description: M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions : Speed restrictions, Start time: 18/12/2026 0:35 , Expected end time: 18/12/2026 8:34, Severity: Slight, Source: Welsh Government, Last updated: 18/12/2026 0:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596746",
+      "date": "Fri, 18 Dec 2026 00:35:06 +0000",
+      "lat": 51.516037,
+      "lon": -3.6883,
       "feed": "Incidents and events"
     },
     {
