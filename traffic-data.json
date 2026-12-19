@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T00:09:50.513Z",
+  "updatedAt": "2026-12-19T00:59:16.394Z",
   "items": [
     {
-      "title": "M4 : Both directions : J41 Pentyla to J42 Earlswood : Speed restrictions : Due to high winds",
-      "description": "Description: M4 : Both directions : J41 Pentyla to J42 Earlswood : Speed restrictions : Due to high winds, Start time: 18/12/2026 23:51 , Expected end time: 19/12/2026 0:50, Severity: Slight, Source: Welsh Government, Last updated: 18/12/2026 23:51",
-      "link": "https://traffic.wales/road-traffic-alerts/596765",
-      "date": "Fri, 18 Dec 2026 23:51:11 +0000",
-      "lat": 51.619225,
-      "lon": -3.815614,
+      "title": "M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions :",
+      "description": "Description: M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions :, Start time: 19/12/2026 0:54 , Expected end time: 19/12/2026 4:54, Severity: Slight, Source: Welsh Government, Last updated: 19/12/2026 0:54",
+      "link": "https://traffic.wales/road-traffic-alerts/596766",
+      "date": "Sat, 19 Dec 2026 00:54:39 +0000",
+      "lat": 51.516037,
+      "lon": -3.6883,
       "feed": "Incidents and events"
     },
     {
@@ -17,15 +17,6 @@
       "date": "Fri, 18 Dec 2026 23:05:12 +0000",
       "lat": 53.216312,
       "lon": -4.186006,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "M4 : Westbound : J46 Llangyfelach to J47 Penllergaer : Incident : Delays",
-      "description": "Description: M4 : Westbound : J46 Llangyfelach to J47 Penllergaer : Incident : Delays, Start time: 18/12/2026 22:19 , Expected end time: 19/12/2026 2:18, Severity: Severe, Source: Welsh Government, Last updated: 18/12/2026 22:19",
-      "link": "https://traffic.wales/road-traffic-alerts/596761",
-      "date": "Fri, 18 Dec 2026 22:19:03 +0000",
-      "lat": 51.67503,
-      "lon": -3.979578,
       "feed": "Incidents and events"
     },
     {
