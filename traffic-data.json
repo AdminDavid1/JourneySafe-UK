@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:05:02.821Z",
+  "updatedAt": "2026-12-19T03:40:56.169Z",
   "items": [
     {
       "title": "A470 : Northbound : Coryton to Abercynon : Poor driving conditions :",
@@ -11,10 +11,10 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions :",
-      "description": "Description: M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Poor driving conditions :, Start time: 19/12/2026 0:54 , Expected end time: 19/12/2026 4:54, Severity: Slight, Source: Welsh Government, Last updated: 19/12/2026 0:54",
+      "title": "M4 : Now clear : Both directions : J30 Cardiff Gate to J49 Pont Abraham",
+      "description": "Description: M4 : Now clear : Both directions : J30 Cardiff Gate to J49 Pont Abraham, Start time: 19/12/2026 3:35 , Expected end time: 19/12/2026 3:40, Severity: Slight, Source: Welsh Government, Last updated: 19/12/2026 3:35",
       "link": "https://traffic.wales/road-traffic-alerts/596766",
-      "date": "Sat, 19 Dec 2026 00:54:39 +0000",
+      "date": "Sat, 19 Dec 2026 03:35:21 +0000",
       "lat": 51.516037,
       "lon": -3.6883,
       "feed": "Incidents and events"
