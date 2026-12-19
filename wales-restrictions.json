@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T03:52:58.697Z",
-  "osmBase": "2026-12-18T03:51:04Z",
+  "updatedAt": "2026-12-19T03:48:15.549Z",
+  "osmBase": "2026-12-19T03:46:06Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8983,9 +8983,11 @@
         "maxheight": "2"
       },
       "tags": {
+        "check_date:surface": "2026-12-19",
         "highway": "service",
         "lit": "yes",
-        "maxheight": "2"
+        "maxheight": "2",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -17416,7 +17418,8 @@
         "name": "Hebron Road",
         "oneway": "yes",
         "postal_code": "BS3",
-        "sidewalk": "both"
+        "sidewalk": "both",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -26070,12 +26073,12 @@
       "lat": 51.3714195,
       "lon": -2.8778982,
       "name": "Wick Road",
-      "road": "tertiary",
+      "road": "unclassified",
       "restrictions": {
         "maxweight": "7.5"
       },
       "tags": {
-        "highway": "tertiary",
+        "highway": "unclassified",
         "maxspeed": "30 mph",
         "maxweight": "7.5",
         "name": "Wick Road",
@@ -48026,7 +48029,8 @@
         "name": "Sion Road",
         "postal_code": "BS3",
         "sidewalk": "both",
-        "source": "Bing"
+        "source": "Bing",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -48050,8 +48054,10 @@
         "name": "Victor Road",
         "oneway": "yes",
         "postal_code": "BS3",
+        "sidewalk:both": "yes",
         "source": "Bing",
-        "source:name": "OS_OpenData_Locator"
+        "source:name": "OS_OpenData_Locator",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -97613,7 +97619,8 @@
         "bus": "yes",
         "hgv": "yes",
         "highway": "service",
-        "motor_vehicle": "no"
+        "motor_vehicle": "no",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -98849,12 +98856,12 @@
       "lat": 51.3709141,
       "lon": -2.8762957,
       "name": "Wick Road",
-      "road": "tertiary",
+      "road": "unclassified",
       "restrictions": {
         "maxweight": "7.5"
       },
       "tags": {
-        "highway": "tertiary",
+        "highway": "unclassified",
         "maxspeed": "30 mph",
         "maxweight": "7.5",
         "name": "Wick Road",
@@ -98871,13 +98878,13 @@
       "lat": 51.3709919,
       "lon": -2.8769558,
       "name": "Wick Road",
-      "road": "tertiary",
+      "road": "unclassified",
       "restrictions": {
         "maxweight": "7.5"
       },
       "tags": {
         "bridge": "yes",
-        "highway": "tertiary",
+        "highway": "unclassified",
         "layer": "1",
         "maxspeed": "30 mph",
         "maxweight": "7.5",
@@ -104974,6 +104981,8 @@
         "maxheight:signed": "no",
         "maxspeed": "40 mph",
         "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "yes",
         "surface": "asphalt",
         "turn:lanes": "left|through|through"
       },
