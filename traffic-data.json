@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T12:54:25.345Z",
+  "updatedAt": "2026-12-20T13:35:43.729Z",
   "items": [
+    {
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 20/12/2026 13:28 , Expected end time: 20/12/2026 15:28, Severity: Moderate, Source: Welsh Government, Last updated: 20/12/2026 13:28",
+      "link": "https://traffic.wales/road-traffic-alerts/596780",
+      "date": "Sun, 20 Dec 2026 13:28:29 +0000",
+      "lat": 51.489201,
+      "lon": -3.28856,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :",
       "description": "Description: M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :, Start time: 20/10/2026 20:00 , End Date: 31/03/2027 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 20/10/2026 20:00",
