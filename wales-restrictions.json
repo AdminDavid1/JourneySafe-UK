@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T03:48:15.549Z",
-  "osmBase": "2026-12-19T03:46:06Z",
+  "updatedAt": "2026-12-20T03:47:22.094Z",
+  "osmBase": "2026-12-20T03:45:51Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -95552,6 +95552,7 @@
       },
       "tags": {
         "bicycle": "yes",
+        "cycleway:both": "no",
         "foot": "yes",
         "hgv": "discouraged",
         "highway": "secondary",
