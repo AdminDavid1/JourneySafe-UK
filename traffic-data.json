@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T10:18:28.189Z",
+  "updatedAt": "2026-12-20T10:50:02.814Z",
   "items": [
+    {
+      "title": "M4 : Now clear : Eastbound : J33 Capel Llanilltern",
+      "description": "Description: M4 : Now clear : Eastbound : J33 Capel Llanilltern, Start time: 20/12/2026 10:35 , Expected end time: 20/12/2026 9:31, Severity: Moderate, Source: Welsh Government, Last updated: 20/12/2026 10:35",
+      "link": "https://traffic.wales/road-traffic-alerts/596779",
+      "date": "Sun, 20 Dec 2026 10:35:06 +0000",
+      "lat": 51.506802,
+      "lon": -3.308591,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :",
       "description": "Description: M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :, Start time: 20/10/2026 20:00 , End Date: 31/03/2027 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 20/10/2026 20:00",
