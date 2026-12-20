@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T18:01:43.704Z",
+  "updatedAt": "2026-12-20T18:44:19.622Z",
   "items": [
+    {
+      "title": "A55 : Westbound : J3 Pen Caledog (Valley) to J1 Kingsland (Holyhead) : Congestion : Delays Heavy traffic :",
+      "description": "Description: A55 : Westbound : J3 Pen Caledog (Valley) to J1 Kingsland (Holyhead) : Congestion : Delays Heavy traffic :, Start time: 20/12/2026 18:30 , Expected end time: 20/12/2026 22:29, Severity: Severe, Source: Welsh Government, Last updated: 20/12/2026 18:30",
+      "link": "https://traffic.wales/road-traffic-alerts/596784",
+      "date": "Sun, 20 Dec 2026 18:30:38 +0000",
+      "lat": 53.292126,
+      "lon": -4.590847,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :",
       "description": "Description: M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :, Start time: 20/10/2026 20:00 , End Date: 31/03/2027 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 20/10/2026 20:00",
