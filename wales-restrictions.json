@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T03:47:22.094Z",
-  "osmBase": "2026-12-20T03:45:51Z",
+  "updatedAt": "2026-12-21T03:59:41.120Z",
+  "osmBase": "2026-12-21T03:57:40Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -12414,7 +12414,7 @@
         "lanes": "1",
         "lit": "yes",
         "maxheight": "default",
-        "maxspeed": "30 mph",
+        "maxspeed:advisory": "30 mph",
         "maxspeed:type": "GB:nsl_dual",
         "motorroad": "yes",
         "name": "North Wales Expressway",
@@ -106114,7 +106114,6 @@
         "lanes": "2",
         "lit": "yes",
         "maxheight": "default",
-        "maxspeed": "70 mph",
         "maxspeed:type": "GB:nsl_dual",
         "motorroad": "yes",
         "name": "North Wales Expressway",
@@ -106950,7 +106949,8 @@
         "maxspeed:type": "GB:nsl_dual",
         "oneway": "yes",
         "operator": "Welsh Government",
-        "parking:lane:both": "no_stopping",
+        "parking:both": "no",
+        "parking:both:restriction": "no_stopping",
         "ref": "A494",
         "sidewalk:left": "yes",
         "surface": "asphalt"
