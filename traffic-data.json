@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-21T09:40:20.300Z",
+  "updatedAt": "2026-12-21T10:29:22.533Z",
   "items": [
+    {
+      "title": "M4 : Eastbound : J32 Coryton to J30 Cardiff Gate : Incident : Accident : Delays possible :",
+      "description": "Description: M4 : Eastbound : J32 Coryton to J30 Cardiff Gate : Incident : Accident : Delays possible :, Start time: 21/12/2026 10:08 , Expected end time: 21/12/2026 12:07, Severity: Severe, Source: Welsh Government, Last updated: 21/12/2026 10:08",
+      "link": "https://traffic.wales/road-traffic-alerts/596787",
+      "date": "Mon, 21 Dec 2026 10:08:03 +0000",
+      "lat": 51.546021,
+      "lon": -3.191528,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M4 : Both directions : J40 Taibach to J49 Pont Abraham : Poor driving conditions :",
       "description": "Description: M4 : Both directions : J40 Taibach to J49 Pont Abraham : Poor driving conditions :, Start time: 21/12/2026 9:15 , Expected end time: 21/12/2026 21:15, Severity: Slight, Source: Welsh Government, Last updated: 21/12/2026 9:15",
