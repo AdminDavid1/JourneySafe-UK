@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-21T08:47:33.506Z",
+  "updatedAt": "2026-12-21T09:40:20.300Z",
   "items": [
+    {
+      "title": "M4 : Both directions : J40 Taibach to J49 Pont Abraham : Poor driving conditions :",
+      "description": "Description: M4 : Both directions : J40 Taibach to J49 Pont Abraham : Poor driving conditions :, Start time: 21/12/2026 9:15 , Expected end time: 21/12/2026 21:15, Severity: Slight, Source: Welsh Government, Last updated: 21/12/2026 9:15",
+      "link": "https://traffic.wales/road-traffic-alerts/596786",
+      "date": "Mon, 21 Dec 2026 09:15:38 +0000",
+      "lat": 51.679573,
+      "lon": -3.923326,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :",
       "description": "Description: M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :, Start time: 20/10/2026 20:00 , End Date: 31/03/2027 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 20/10/2026 20:00",
