@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T03:59:41.120Z",
-  "osmBase": "2026-12-21T03:57:40Z",
+  "updatedAt": "2026-12-22T03:57:21.412Z",
+  "osmBase": "2026-12-22T03:55:29Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -49100,7 +49100,9 @@
         "bridge": "yes",
         "highway": "service",
         "layer": "1",
-        "maxweight": "7.5"
+        "lit": "yes",
+        "maxweight": "7.5",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -68442,7 +68444,8 @@
         "maxspeed": "20 mph",
         "maxweight": "5",
         "name": "Llantarnam Road",
-        "name:cy": "Heol Llantarnam"
+        "name:cy": "Heol Llantarnam",
+        "sidewalk:both": "separate"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -73769,8 +73772,8 @@
       "id": "way/808935235",
       "osmType": "way",
       "osmId": 808935235,
-      "lat": 51.6211958,
-      "lon": -3.919599,
+      "lat": 51.6212389,
+      "lon": -3.9199858,
       "name": "Fabian Way",
       "road": "trunk",
       "restrictions": {
@@ -85521,11 +85524,13 @@
         "hgv": "no"
       },
       "tags": {
+        "check_date:surface": "2026-12-21",
         "hgv": "no",
         "highway": "unclassified",
         "maxspeed": "20 mph",
         "name": "Smithy Lane",
-        "source:name": "OS OpenData StreetView"
+        "source:name": "OS OpenData StreetView",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
