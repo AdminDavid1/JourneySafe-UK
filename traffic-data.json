@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-22T17:29:16.214Z",
+  "updatedAt": "2026-12-22T18:08:25.223Z",
   "items": [
-    {
-      "title": "A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :",
-      "description": "Description: A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :, Start time: 22/12/2026 16:34 , Expected end time: 22/12/2026 19:34, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 16:34",
-      "link": "https://traffic.wales/road-traffic-alerts/596813",
-      "date": "Tue, 22 Dec 2026 16:34:35 +0000",
-      "lat": 51.542923,
-      "lon": -3.262203,
-      "feed": "Incidents and events"
-    },
     {
       "title": "M4 : Westbound : Prince of Wales Bridge to J26 Malpas : Congestion : Delays possible :",
       "description": "Description: M4 : Westbound : Prince of Wales Bridge to J26 Malpas : Congestion : Delays possible :, Start time: 22/12/2026 14:37 , Expected end time: 22/12/2026 20:37, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 14:37",
