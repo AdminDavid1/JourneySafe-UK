@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T16:06:39.800Z",
+  "updatedAt": "2026-12-22T16:52:03.874Z",
   "items": [
     {
-      "title": "A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
-      "description": "Description: A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 22/12/2026 14:38 , Expected end time: 22/12/2026 16:08, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 14:38",
-      "link": "https://traffic.wales/road-traffic-alerts/596812",
-      "date": "Tue, 22 Dec 2026 14:38:30 +0000",
-      "lat": 51.495197,
-      "lon": -3.294911,
+      "title": "A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :",
+      "description": "Description: A470 : Northbound : Coryton to Nantgarw : Congestion : Delays possible :, Start time: 22/12/2026 16:34 , Expected end time: 22/12/2026 19:34, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 16:34",
+      "link": "https://traffic.wales/road-traffic-alerts/596813",
+      "date": "Tue, 22 Dec 2026 16:34:35 +0000",
+      "lat": 51.542923,
+      "lon": -3.262203,
       "feed": "Incidents and events"
     },
     {
@@ -17,15 +17,6 @@
       "date": "Tue, 22 Dec 2026 14:37:18 +0000",
       "lat": 51.591202,
       "lon": -2.852181,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A465 : Eastbound : Rassau to Brynmawr : Incident : Road closed : Due to Accident :",
-      "description": "Description: A465 : Eastbound : Rassau to Brynmawr : Incident : Road closed : Due to Accident :, Start time: 22/12/2026 12:20 , Expected end time: 22/12/2026 16:19, Severity: Road closure, Source: Welsh Government, Last updated: 22/12/2026 12:20",
-      "link": "https://traffic.wales/road-traffic-alerts/596808",
-      "date": "Tue, 22 Dec 2026 12:20:19 +0000",
-      "lat": 51.808147,
-      "lon": -3.208301,
       "feed": "Incidents and events"
     },
     {
