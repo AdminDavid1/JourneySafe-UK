@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-22T10:50:35.010Z",
+  "updatedAt": "2026-12-22T11:26:19.139Z",
   "items": [
+    {
+      "title": "A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 22/12/2026 11:13 , Expected end time: 22/12/2026 14:13, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 11:13",
+      "link": "https://traffic.wales/road-traffic-alerts/596807",
+      "date": "Tue, 22 Dec 2026 11:13:06 +0000",
+      "lat": 51.495197,
+      "lon": -3.294911,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :",
       "description": "Description: M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :, Start time: 20/10/2026 20:00 , End Date: 31/03/2027 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 20/10/2026 20:00",
