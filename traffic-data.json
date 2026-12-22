@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-22T13:48:03.488Z",
+  "updatedAt": "2026-12-22T14:32:19.188Z",
   "items": [
+    {
+      "title": "M4 : Westbound : J23 Rogiet to J24 Coldra : Congestion : Delays possible :",
+      "description": "Description: M4 : Westbound : J23 Rogiet to J24 Coldra : Congestion : Delays possible :, Start time: 22/12/2026 14:08 , Expected end time: 22/12/2026 20:08, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 14:08",
+      "link": "https://traffic.wales/road-traffic-alerts/596811",
+      "date": "Tue, 22 Dec 2026 14:08:59 +0000",
+      "lat": 51.58905,
+      "lon": -2.845974,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A465 : Eastbound : Rassau to Brynmawr : Incident : Road closed : Due to Accident :",
       "description": "Description: A465 : Eastbound : Rassau to Brynmawr : Incident : Road closed : Due to Accident :, Start time: 22/12/2026 12:20 , Expected end time: 22/12/2026 16:19, Severity: Road closure, Source: Welsh Government, Last updated: 22/12/2026 12:20",
@@ -8,15 +17,6 @@
       "date": "Tue, 22 Dec 2026 12:20:19 +0000",
       "lat": 51.808147,
       "lon": -3.208301,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
-      "description": "Description: A4232 : Northbound : St Fagans to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 22/12/2026 11:13 , Expected end time: 22/12/2026 14:13, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 11:13",
-      "link": "https://traffic.wales/road-traffic-alerts/596807",
-      "date": "Tue, 22 Dec 2026 11:13:06 +0000",
-      "lat": 51.495197,
-      "lon": -3.294911,
       "feed": "Incidents and events"
     },
     {
