@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T00:18:47.563Z",
+  "updatedAt": "2026-12-23T01:28:48.097Z",
   "items": [
+    {
+      "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
+      "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 23/12/2026 0:29 , Expected end time: 26/12/2026 3:00, Severity: Slight, Source: Welsh Government, Last updated: 23/12/2026 0:29",
+      "link": "https://traffic.wales/road-traffic-alerts/596820",
+      "date": "Wed, 23 Dec 2026 00:29:35 +0000",
+      "lat": 53.216312,
+      "lon": -4.186006,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :",
       "description": "Description: M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :, Start time: 20/10/2026 20:00 , End Date: 31/03/2027 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 20/10/2026 20:00",
