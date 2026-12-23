@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T03:57:21.412Z",
-  "osmBase": "2026-12-22T03:55:29Z",
+  "updatedAt": "2026-12-23T03:56:37.522Z",
+  "osmBase": "2026-12-23T03:55:36Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -36973,6 +36973,7 @@
       "tags": {
         "alt_name": "Birkenhead Road",
         "bicycle": "yes",
+        "cycleway:left": "separate",
         "cycleway:right": "lane",
         "foot": "yes",
         "highway": "trunk",
@@ -47976,7 +47977,8 @@
         "name": "Agate Street",
         "postal_code": "BS3",
         "sidewalk": "both",
-        "source": "Bing"
+        "source": "Bing",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
