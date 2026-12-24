@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T03:56:37.522Z",
-  "osmBase": "2026-12-23T03:55:36Z",
+  "updatedAt": "2026-12-24T03:56:29.632Z",
+  "osmBase": "2026-12-24T03:55:28Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -10980,8 +10980,10 @@
         "maxwidth": "6'6\""
       },
       "tags": {
+        "check_date:lit": "2026-12-23",
         "cycleway:both": "no",
         "highway": "unclassified",
+        "lit": "yes",
         "maxspeed": "20 mph",
         "maxwidth": "6'6\"",
         "name": "Speke Road",
@@ -11006,8 +11008,10 @@
         "maxwidth": "6'6\""
       },
       "tags": {
+        "check_date:lit": "2026-12-23",
         "cycleway:both": "no",
         "highway": "residential",
+        "lit": "yes",
         "maxspeed": "20 mph",
         "maxwidth": "6'6\"",
         "name": "Meredith Street",
