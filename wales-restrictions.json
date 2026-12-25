@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T03:56:29.632Z",
-  "osmBase": "2026-12-24T03:55:28Z",
+  "updatedAt": "2026-12-25T03:57:32.820Z",
+  "osmBase": "2026-12-25T03:55:28Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4252,
+  "recordCount": 4251,
   "records": [
     {
       "id": "node/7215343",
@@ -22551,7 +22551,7 @@
       "osmType": "way",
       "osmId": 26502873,
       "lat": 53.3173437,
-      "lon": -4.6241346,
+      "lon": -4.6241682,
       "name": "",
       "road": "service",
       "restrictions": {
@@ -49615,34 +49615,6 @@
       "osmUrl": "https://www.openstreetmap.org/way/167863366"
     },
     {
-      "id": "way/168184396",
-      "osmType": "way",
-      "osmId": 168184396,
-      "lat": 53.3173492,
-      "lon": -4.6233701,
-      "name": "",
-      "road": "service",
-      "restrictions": {
-        "hgv": "yes"
-      },
-      "tags": {
-        "hgv": "yes",
-        "highway": "service",
-        "lanes": "2",
-        "lit": "yes",
-        "maxspeed": "10 mph",
-        "motor_vehicle": "yes",
-        "motorcar": "yes",
-        "motorcycle": "yes",
-        "noname": "yes",
-        "source": "Bing",
-        "surface": "asphalt"
-      },
-      "source": "OpenStreetMap contributors",
-      "verification": "crowdsourced_unverified",
-      "osmUrl": "https://www.openstreetmap.org/way/168184396"
-    },
-    {
       "id": "way/169225898",
       "osmType": "way",
       "osmId": 169225898,
@@ -67203,8 +67175,8 @@
       "id": "way/588222397",
       "osmType": "way",
       "osmId": 588222397,
-      "lat": 53.3174189,
-      "lon": -4.6229381,
+      "lat": 53.3173676,
+      "lon": -4.6232958,
       "name": "",
       "road": "service",
       "restrictions": {
@@ -105059,8 +105031,8 @@
       "id": "way/1488980475",
       "osmType": "way",
       "osmId": 1488980475,
-      "lat": 53.3172766,
-      "lon": -4.6248177,
+      "lat": 53.3172742,
+      "lon": -4.6248512,
       "name": "",
       "road": "service",
       "restrictions": {
