@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-26T11:16:46.160Z",
+  "updatedAt": "2026-12-26T11:46:41.140Z",
   "items": [
+    {
+      "title": "A55 : Eastbound : J27 St Asaph to J28 Waen/Rhuallt : Incident : Vehicle fire : Closed : Delays possible : Local diversions in place",
+      "description": "Description: A55 : Eastbound : J27 St Asaph to J28 Waen/Rhuallt : Incident : Vehicle fire : Closed : Delays possible : Local diversions in place, Start time: 26/12/2026 11:43 , Expected end time: 26/12/2026 13:30, Severity: Road closure, Source: Welsh Government, Last updated: 26/12/2026 11:43",
+      "link": "https://traffic.wales/road-traffic-alerts/596838",
+      "date": "Sat, 26 Dec 2026 11:43:43 +0000",
+      "lat": 53.262852,
+      "lon": -3.432477,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice",
       "description": "Description: A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice, Start time: 26/12/2026 7:32 , Expected end time: 26/12/2026 12:00, Severity: Slight, Source: Welsh Government, Last updated: 26/12/2026 7:32",
