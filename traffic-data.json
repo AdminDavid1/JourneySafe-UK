@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-27T10:44:37.645Z",
+  "updatedAt": "2026-12-27T11:20:35.815Z",
   "items": [
+    {
+      "title": "M4 : Eastbound : J28 Tredegar Park to J26 Malpas : Congestion : Delays possible :",
+      "description": "Description: M4 : Eastbound : J28 Tredegar Park to J26 Malpas : Congestion : Delays possible :, Start time: 27/12/2026 10:57 , Expected end time: 27/12/2026 14:57, Severity: Slight, Source: Welsh Government, Last updated: 27/12/2026 10:57",
+      "link": "https://traffic.wales/road-traffic-alerts/596845",
+      "date": "Sun, 27 Dec 2026 10:57:33 +0000",
+      "lat": 51.585602,
+      "lon": -3.034185,
+      "feed": "Incidents and events"
+    },
     {
       "title": "M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :",
       "description": "Description: M48 : Both directions : Dewstoe overbridge to Crick overbridge : 20/10/26-31/03/27 2000-0600 : Improvement work : Lane closed :, Start time: 20/10/2026 20:00 , End Date: 31/03/2027 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 20/10/2026 20:00",
