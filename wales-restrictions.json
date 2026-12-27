@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T03:51:49.373Z",
-  "osmBase": "2026-12-26T03:49:34Z",
+  "updatedAt": "2026-12-27T03:54:53.913Z",
+  "osmBase": "2026-12-27T03:53:36Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4251,
+  "recordCount": 4252,
   "records": [
     {
       "id": "node/7215343",
@@ -73260,6 +73260,7 @@
         "maxheight": "default"
       },
       "tags": {
+        "check_date:sidewalk": "2026-12-26",
         "highway": "primary",
         "lanes": "2",
         "lit": "yes",
@@ -73267,6 +73268,7 @@
         "maxspeed": "30 mph",
         "name": "Southworth Road",
         "ref": "A572",
+        "sidewalk:both": "yes",
         "source": "Bing",
         "surface": "asphalt"
       },
@@ -97442,6 +97444,29 @@
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
       "osmUrl": "https://www.openstreetmap.org/way/1278622416"
+    },
+    {
+      "id": "way/1279041773",
+      "osmType": "way",
+      "osmId": 1279041773,
+      "lat": 51.6204827,
+      "lon": -2.5177404,
+      "name": "",
+      "road": "service",
+      "restrictions": {
+        "maxheight": "2"
+      },
+      "tags": {
+        "check_date:surface": "2026-12-26",
+        "highway": "service",
+        "maxheight": "2",
+        "maxheight:signed": "no",
+        "surface": "asphalt",
+        "tunnel": "building_passage"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/1279041773"
     },
     {
       "id": "way/1284719329",
