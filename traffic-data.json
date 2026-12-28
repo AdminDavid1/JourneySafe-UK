@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-28T16:12:40.012Z",
+  "updatedAt": "2026-12-28T16:59:00.493Z",
   "items": [
+    {
+      "title": "M4 : Now clear : Eastbound : J28 Tredegar Park to J26 Malpas",
+      "description": "Description: M4 : Now clear : Eastbound : J28 Tredegar Park to J26 Malpas, Start time: 28/12/2026 16:50 , Expected end time: 28/12/2026 15:47, Severity: Slight, Source: Welsh Government, Last updated: 28/12/2026 16:50",
+      "link": "https://traffic.wales/road-traffic-alerts/596850",
+      "date": "Mon, 28 Dec 2026 16:50:05 +0000",
+      "lat": 51.585602,
+      "lon": -3.034185,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A48 : Northbound : Llanddarog to Nantycaws : Incident : Vehicle fire : Delays",
       "description": "Description: A48 : Northbound : Llanddarog to Nantycaws : Incident : Vehicle fire : Delays, Start time: 28/12/2026 15:53 , Expected end time: 28/12/2026 17:23, Severity: Severe, Source: Welsh Government, Last updated: 28/12/2026 15:53",
