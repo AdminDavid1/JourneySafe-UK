@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-29T18:03:03.055Z",
+  "updatedAt": "2026-12-29T18:50:07.371Z",
   "items": [
+    {
+      "title": "A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice",
+      "description": "Description: A55 : Britannia Bridge : High winds : Advisory restrictions in place to motorcycles and caravans on bridge : Until further notice, Start time: 29/12/2026 18:22 , Expected end time: 29/12/2026 22:22, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 18:22",
+      "link": "https://traffic.wales/road-traffic-alerts/596862",
+      "date": "Tue, 29 Dec 2026 18:22:47 +0000",
+      "lat": 53.216312,
+      "lon": -4.186006,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
       "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 29/12/2026 16:29 , Expected end time: 29/12/2026 21:29, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 16:29",
