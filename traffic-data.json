@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-29T21:35:15.704Z",
+  "updatedAt": "2026-12-29T22:11:58.747Z",
   "items": [
+    {
+      "title": "M4 : Both directions : J22 Pilning/Second Severn Crossing to J30 Cardiff Gate : Poor driving conditions : Speed restrictions",
+      "description": "Description: M4 : Both directions : J22 Pilning/Second Severn Crossing to J30 Cardiff Gate : Poor driving conditions : Speed restrictions, Start time: 29/12/2026 22:09 , Expected end time: 29/12/2026 22:30, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 22:09",
+      "link": "https://traffic.wales/road-traffic-alerts/596866",
+      "date": "Tue, 29 Dec 2026 22:09:52 +0000",
+      "lat": 51.602318,
+      "lon": -2.898819,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Speed restrictions Due to Poor driving conditions :",
+      "description": "Description: M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Speed restrictions Due to Poor driving conditions :, Start time: 29/12/2026 22:04 , Expected end time: 30/12/2026 2:04, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 22:04",
+      "link": "https://traffic.wales/road-traffic-alerts/596864",
+      "date": "Tue, 29 Dec 2026 22:04:31 +0000",
+      "lat": 51.516037,
+      "lon": -3.6883,
+      "feed": "Incidents and events"
+    },
+    {
+      "title": "A470 : Both directions : Coryton to Cefn coed : Poor driving conditions :",
+      "description": "Description: A470 : Both directions : Coryton to Cefn coed : Poor driving conditions :, Start time: 29/12/2026 22:04 , Expected end time: 30/12/2026 2:04, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 22:04",
+      "link": "https://traffic.wales/road-traffic-alerts/596865",
+      "date": "Tue, 29 Dec 2026 22:04:46 +0000",
+      "lat": 51.63596,
+      "lon": -3.326261,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A483 : Both directions : Welshpool to Arddleen : Incident : Accident : Closed : Until further notice",
       "description": "Description: A483 : Both directions : Welshpool to Arddleen : Incident : Accident : Closed : Until further notice, Start time: 29/12/2026 18:51 , Expected end time: 30/12/2026 1:00, Severity: Road closure, Source: Welsh Government, Last updated: 29/12/2026 18:51",
