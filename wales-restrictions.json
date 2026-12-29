@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T04:00:39.382Z",
-  "osmBase": "2026-12-28T03:59:47Z",
+  "updatedAt": "2026-12-29T05:05:34.144Z",
+  "osmBase": "2026-12-29T05:03:27Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -8,7 +8,7 @@
     "north": 53.5,
     "east": -2.5
   },
-  "recordCount": 4252,
+  "recordCount": 4253,
   "records": [
     {
       "id": "node/7215343",
@@ -13382,6 +13382,37 @@
       "osmUrl": "https://www.openstreetmap.org/way/8384712"
     },
     {
+      "id": "way/8485489",
+      "osmType": "way",
+      "osmId": 8485489,
+      "lat": 51.5955857,
+      "lon": -3.6429658,
+      "name": "Mill Street",
+      "road": "secondary",
+      "restrictions": {
+        "maxheight": "3.5"
+      },
+      "tags": {
+        "access": "yes",
+        "bicycle": "yes",
+        "cycleway": "no",
+        "foot": "yes",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxheight": "3.5",
+        "maxspeed": "20 mph",
+        "motor_vehicle": "yes",
+        "name": "Mill Street",
+        "oneway": "no",
+        "ref": "B4282",
+        "sidewalk": "both",
+        "surface": "asphalt"
+      },
+      "source": "OpenStreetMap contributors",
+      "verification": "crowdsourced_unverified",
+      "osmUrl": "https://www.openstreetmap.org/way/8485489"
+    },
+    {
       "id": "way/8598502",
       "osmType": "way",
       "osmId": 8598502,
@@ -21147,7 +21178,7 @@
       "osmId": 24999335,
       "lat": 51.7970008,
       "lon": -3.7051443,
-      "name": "",
+      "name": "Lower Brooklands Terrace",
       "road": "unclassified",
       "restrictions": {
         "maxweight": "2"
@@ -21163,6 +21194,7 @@
         "maxspeed": "30 mph",
         "maxweight": "2",
         "motor_vehicle": "yes",
+        "name": "Lower Brooklands Terrace",
         "oneway": "no",
         "sidewalk": "both",
         "surface": "asphalt"
@@ -52553,6 +52585,7 @@
         "maxheight": "14'6\""
       },
       "tags": {
+        "check_date:surface": "2026-12-28",
         "foot": "yes",
         "highway": "trunk",
         "lane_markings": "yes",
@@ -52561,7 +52594,8 @@
         "maxspeed": "30 mph",
         "name": "Ledbury Road",
         "ref": "A438",
-        "sidewalk": "both"
+        "sidewalk": "both",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -53055,8 +53089,10 @@
         "maxheight": "2.25"
       },
       "tags": {
+        "check_date:surface": "2026-12-28",
         "highway": "service",
-        "maxheight": "2.25"
+        "maxheight": "2.25",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -106891,6 +106927,7 @@
       },
       "tags": {
         "bicycle": "yes",
+        "check_date:sidewalk": "2026-12-28",
         "highway": "trunk",
         "lanes": "2",
         "lit": "yes",
@@ -106899,6 +106936,8 @@
         "name": "Ormskirk Road",
         "oneway": "yes",
         "ref": "A59",
+        "sidewalk:left": "yes",
+        "sidewalk:right": "no",
         "source:name": "OS_OpenData_Locator"
       },
       "source": "OpenStreetMap contributors",
