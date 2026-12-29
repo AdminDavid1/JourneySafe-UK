@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-29T23:14:35.317Z",
+  "updatedAt": "2026-12-29T23:46:14.781Z",
   "items": [
+    {
+      "title": "M4 : Now clear : Both directions : J22 Pilning/Second Severn Crossing to J30 Cardiff Gate",
+      "description": "Description: M4 : Now clear : Both directions : J22 Pilning/Second Severn Crossing to J30 Cardiff Gate, Start time: 29/12/2026 23:38 , Expected end time: 29/12/2026 23:43, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 23:38",
+      "link": "https://traffic.wales/road-traffic-alerts/596870",
+      "date": "Tue, 29 Dec 2026 23:38:52 +0000",
+      "lat": 51.602318,
+      "lon": -2.898819,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A470 : Both directions : Builth Wells to Llyswen : Incident : Accident : Closed : Until further notice",
       "description": "Description: A470 : Both directions : Builth Wells to Llyswen : Incident : Accident : Closed : Until further notice, Start time: 29/12/2026 22:38 , Expected end time: 30/12/2026 5:00, Severity: Road closure, Source: Welsh Government, Last updated: 29/12/2026 22:38",
@@ -11,19 +20,19 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Speed restrictions Due to Poor driving conditions :",
-      "description": "Description: M4 : Both directions : J30 Cardiff Gate to J49 Pont Abraham : Speed restrictions Due to Poor driving conditions :, Start time: 29/12/2026 22:04 , Expected end time: 30/12/2026 2:04, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 22:04",
+      "title": "M4 : Now clear : Both directions : J30 Cardiff Gate to J49 Pont Abraham",
+      "description": "Description: M4 : Now clear : Both directions : J30 Cardiff Gate to J49 Pont Abraham, Start time: 29/12/2026 23:38 , Expected end time: 29/12/2026 23:43, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 23:38",
       "link": "https://traffic.wales/road-traffic-alerts/596864",
-      "date": "Tue, 29 Dec 2026 22:04:31 +0000",
+      "date": "Tue, 29 Dec 2026 23:38:48 +0000",
       "lat": 51.516037,
       "lon": -3.6883,
       "feed": "Incidents and events"
     },
     {
-      "title": "A470 : Both directions : Coryton to Cefn coed : Poor driving conditions :",
-      "description": "Description: A470 : Both directions : Coryton to Cefn coed : Poor driving conditions :, Start time: 29/12/2026 22:04 , Expected end time: 30/12/2026 2:04, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 22:04",
+      "title": "A470 : Now clear : Both directions : Coryton to Cefn coed",
+      "description": "Description: A470 : Now clear : Both directions : Coryton to Cefn coed, Start time: 29/12/2026 23:38 , Expected end time: 29/12/2026 23:43, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 23:38",
       "link": "https://traffic.wales/road-traffic-alerts/596865",
-      "date": "Tue, 29 Dec 2026 22:04:46 +0000",
+      "date": "Tue, 29 Dec 2026 23:38:45 +0000",
       "lat": 51.63596,
       "lon": -3.326261,
       "feed": "Incidents and events"
