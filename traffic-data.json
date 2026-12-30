@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:36:36.454Z",
+  "updatedAt": "2026-12-30T20:19:28.732Z",
   "items": [
     {
       "title": "M4 : Both directions : J30 Cardiff Gate to J38 Margam : Poor driving conditions : Speed restriction :",
@@ -30,9 +30,9 @@
     },
     {
       "title": "A494 : Westbound : Deeside Industrial Park to Queensferry : Road closed : 30/12/26-31/12/26 2000-0600 : Diversions in place : Emergency work :",
-      "description": "Description: A494 : Westbound : Deeside Industrial Park to Queensferry : Road closed : 30/12/26-31/12/26 2000-0600 : Diversions in place : Emergency work :, Start time: 30/12/2026 20:00 , End Date: 31/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 29/12/2026 15:40",
+      "description": "Description: A494 : Westbound : Deeside Industrial Park to Queensferry : Road closed : 30/12/26-31/12/26 2000-0600 : Diversions in place : Emergency work :, Start time: 30/12/2026 20:00 , End Date: 31/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 30/12/2026 20:00",
       "link": "https://traffic.wales/road-traffic-alerts/596858",
-      "date": "Tue, 29 Dec 2026 15:40:05 +0000",
+      "date": "Wed, 30 Dec 2026 20:00:00 +0000",
       "lat": 53.213898,
       "lon": -3.004181,
       "feed": "Roadworks"
