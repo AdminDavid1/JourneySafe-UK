@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T05:05:34.144Z",
-  "osmBase": "2026-12-29T05:03:27Z",
+  "updatedAt": "2026-12-30T03:58:21.343Z",
+  "osmBase": "2026-12-30T03:56:50Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -101816,8 +101816,8 @@
         "maxheight": "4.67"
       },
       "tags": {
-        "fixme": "Survey maxheight",
         "highway": "unclassified",
+        "layer": "1",
         "maxheight": "4.67",
         "name": "Nantyffin Road South",
         "sidewalk:left": "no",
