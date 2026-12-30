@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T23:46:14.781Z",
+  "updatedAt": "2026-12-30T00:17:37.581Z",
   "items": [
     {
-      "title": "M4 : Now clear : Both directions : J22 Pilning/Second Severn Crossing to J30 Cardiff Gate",
-      "description": "Description: M4 : Now clear : Both directions : J22 Pilning/Second Severn Crossing to J30 Cardiff Gate, Start time: 29/12/2026 23:38 , Expected end time: 29/12/2026 23:43, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 23:38",
-      "link": "https://traffic.wales/road-traffic-alerts/596870",
-      "date": "Tue, 29 Dec 2026 23:38:52 +0000",
-      "lat": 51.602318,
-      "lon": -2.898819,
+      "title": "A55 : Now open : Westbound : J12 Tal-y-bont to J11 Llandygai",
+      "description": "Description: A55 : Now open : Westbound : J12 Tal-y-bont to J11 Llandygai, Start time: 30/12/2026 0:05 , Expected end time: 29/12/2026 23:01, Severity: Road closure, Source: Welsh Government, Last updated: 30/12/2026 0:05",
+      "link": "https://traffic.wales/road-traffic-alerts/596873",
+      "date": "Wed, 30 Dec 2026 00:05:05 +0000",
+      "lat": 53.212582,
+      "lon": -4.083803,
       "feed": "Incidents and events"
     },
     {
@@ -20,24 +20,6 @@
       "feed": "Incidents and events"
     },
     {
-      "title": "M4 : Now clear : Both directions : J30 Cardiff Gate to J49 Pont Abraham",
-      "description": "Description: M4 : Now clear : Both directions : J30 Cardiff Gate to J49 Pont Abraham, Start time: 29/12/2026 23:38 , Expected end time: 29/12/2026 23:43, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 23:38",
-      "link": "https://traffic.wales/road-traffic-alerts/596864",
-      "date": "Tue, 29 Dec 2026 23:38:48 +0000",
-      "lat": 51.516037,
-      "lon": -3.6883,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A470 : Now clear : Both directions : Coryton to Cefn coed",
-      "description": "Description: A470 : Now clear : Both directions : Coryton to Cefn coed, Start time: 29/12/2026 23:38 , Expected end time: 29/12/2026 23:43, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 23:38",
-      "link": "https://traffic.wales/road-traffic-alerts/596865",
-      "date": "Tue, 29 Dec 2026 23:38:45 +0000",
-      "lat": 51.63596,
-      "lon": -3.326261,
-      "feed": "Incidents and events"
-    },
-    {
       "title": "A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice",
       "description": "Description: A55 : Both directions : Britannia Bridge : Speed limit 30 mph : Due to high winds : Until further notice, Start time: 29/12/2026 20:52 , Expected end time: 30/12/2026 12:52, Severity: Slight, Source: Welsh Government, Last updated: 29/12/2026 20:52",
       "link": "https://traffic.wales/road-traffic-alerts/596859",
@@ -45,6 +27,24 @@
       "lat": 53.216312,
       "lon": -4.186006,
       "feed": "Incidents and events"
+    },
+    {
+      "title": "A40 : Both directions : Gibraltar Tunnels : 05/01/27-06/01/27 2000-0600 : Road closed : Diversions in place :",
+      "description": "Description: A40 : Both directions : Gibraltar Tunnels : 05/01/27-06/01/27 2000-0600 : Road closed : Diversions in place :, Start time: 05/01/2027 20:00 , End Date: 06/01/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/12/2026 7:49",
+      "link": "https://traffic.wales/road-traffic-alerts/596871",
+      "date": "Mon, 28 Dec 2026 07:49:50 +0000",
+      "lat": 51.803188,
+      "lon": -2.718194,
+      "feed": "Roadworks"
+    },
+    {
+      "title": "A40 : Northbound : Gibraltar Tunnels : Road closed : Contraflow via Southbound tunnel : 05/01/27-24/02/27 1900-0600 :",
+      "description": "Description: A40 : Northbound : Gibraltar Tunnels : Road closed : Contraflow via Southbound tunnel : 05/01/27-24/02/27 1900-0600 :, Start time: 05/01/2027 19:00 , End Date: 24/02/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/12/2026 7:53",
+      "link": "https://traffic.wales/road-traffic-alerts/596872",
+      "date": "Mon, 28 Dec 2026 07:53:12 +0000",
+      "lat": 51.803188,
+      "lon": -2.718194,
+      "feed": "Roadworks"
     },
     {
       "title": "A494 : Westbound : Deeside Industrial Park to Queensferry : Road closed : 30/12/26-31/12/26 2000-0600 : Diversions in place : Emergency work :",
