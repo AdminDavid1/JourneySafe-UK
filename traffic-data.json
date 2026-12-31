@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-30T23:54:01.855Z",
+  "updatedAt": "2026-12-31T00:23:46.863Z",
   "items": [
+    {
+      "title": "M48 : Westbound : J23 Rogiet : Onslip closed : 06/01/27-14/01/27 2000-0600 : Diversions in place : Carriageway maintenance :",
+      "description": "Description: M48 : Westbound : J23 Rogiet : Onslip closed : 06/01/27-14/01/27 2000-0600 : Diversions in place : Carriageway maintenance :, Start time: 06/01/2027 20:00 , End Date: 14/01/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 21/12/2026 19:22",
+      "link": "https://traffic.wales/road-traffic-alerts/596891",
+      "date": "Mon, 21 Dec 2026 19:22:49 +0000",
+      "lat": 51.587189,
+      "lon": -2.814737,
+      "feed": "Roadworks"
+    },
     {
       "title": "A40 : Both directions : Gibraltar Tunnels : 05/01/27-06/01/27 2000-0600 : Road closed : Diversions in place :",
       "description": "Description: A40 : Both directions : Gibraltar Tunnels : 05/01/27-06/01/27 2000-0600 : Road closed : Diversions in place :, Start time: 05/01/2027 20:00 , End Date: 06/01/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/12/2026 7:49",
