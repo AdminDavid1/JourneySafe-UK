@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:33:30.903Z",
+  "updatedAt": "2026-12-31T06:25:09.115Z",
   "items": [
     {
       "title": "M48 : Westbound : J23 Rogiet : Onslip closed : 06/01/27-14/01/27 2000-0600 : Diversions in place : Carriageway maintenance :",
@@ -26,15 +26,6 @@
       "date": "Mon, 28 Dec 2026 07:53:12 +0000",
       "lat": 51.803188,
       "lon": -2.718194,
-      "feed": "Roadworks"
-    },
-    {
-      "title": "A494 : Westbound : Deeside Industrial Park to Queensferry : Road closed : 30/12/26-31/12/26 2000-0600 : Diversions in place : Emergency work :",
-      "description": "Description: A494 : Westbound : Deeside Industrial Park to Queensferry : Road closed : 30/12/26-31/12/26 2000-0600 : Diversions in place : Emergency work :, Start time: 30/12/2026 20:00 , End Date: 31/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 30/12/2026 20:00",
-      "link": "https://traffic.wales/road-traffic-alerts/596858",
-      "date": "Wed, 30 Dec 2026 20:00:00 +0000",
-      "lat": 53.213898,
-      "lon": -3.004181,
       "feed": "Roadworks"
     },
     {
