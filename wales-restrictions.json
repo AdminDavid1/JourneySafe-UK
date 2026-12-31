@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T03:58:21.343Z",
-  "osmBase": "2026-12-30T03:56:50Z",
+  "updatedAt": "2026-12-31T03:58:31.386Z",
+  "osmBase": "2026-12-31T03:56:58Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -7463,6 +7463,7 @@
       },
       "tags": {
         "bicycle": "yes",
+        "bicycle:backward": "designated",
         "bus:backward": "designated",
         "cycleway": "yes",
         "cycleway:right": "share_busway",
@@ -7475,13 +7476,11 @@
         "maxspeed": "30 mph",
         "name": "Love Street",
         "note": "One-Way (Northbound) for all vehicles. One-Way (Southbound) for Bus & Cycles Only.",
-        "oneway": "yes",
-        "oneway:bicycle": "no",
-        "oneway:psv": "no",
         "operator": "Cheshire West and Chester Council",
         "operator:wikidata": "Q16829360",
         "ref": "A5268",
-        "surface": "asphalt"
+        "surface": "asphalt",
+        "vehicle:backward": "no"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -69946,12 +69945,19 @@
       },
       "tags": {
         "abutters": "residential",
+        "check_date:cycleway": "2026-12-30",
+        "check_date:sidewalk": "2026-12-30",
+        "check_date:surface": "2026-12-30",
+        "cycleway:both": "no",
         "highway": "secondary",
         "lanes": "2",
         "maxspeed": "30 mph",
         "maxweight": "18",
         "name": "Gloucester Road",
-        "ref": "B4061"
+        "ref": "B4061",
+        "sidewalk:left": "yes",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
