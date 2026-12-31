@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-31T20:43:47.006Z",
+  "updatedAt": "2026-12-31T21:18:22.309Z",
   "items": [
+    {
+      "title": "A55 : Westbound : J32 Dolphin (Holywell) to J31 Caerwys : Incident : Accident : Road closed :",
+      "description": "Description: A55 : Westbound : J32 Dolphin (Holywell) to J31 Caerwys : Incident : Accident : Road closed :, Start time: 31/12/2026 20:43 , Expected end time: 31/12/2026 22:43, Severity: Road closure, Source: Welsh Government, Last updated: 31/12/2026 20:43",
+      "link": "https://traffic.wales/road-traffic-alerts/596897",
+      "date": "Thu, 31 Dec 2026 20:43:24 +0000",
+      "lat": 53.269268,
+      "lon": -3.250333,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A55 : Westbound : J8 Ael y Bowl : 06/01/27-08/01/27 2000-0600 : Onslip closed : Maintenance work : Closed : Diversions in place :",
       "description": "Description: A55 : Westbound : J8 Ael y Bowl : 06/01/27-08/01/27 2000-0600 : Onslip closed : Maintenance work : Closed : Diversions in place :, Start time: 06/01/2027 20:00 , End Date: 08/01/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 31/12/2026 13:03",
