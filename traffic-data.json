@@ -1,11 +1,20 @@
 {
-  "updatedAt": "2027-01-01T12:42:46.960Z",
+  "updatedAt": "2027-01-01T13:41:04.637Z",
   "items": [
     {
+      "title": "A40 : Both directions : Nantgaredig to Llandeilo : Incident :",
+      "description": "Description: A40 : Both directions : Nantgaredig to Llandeilo : Incident :, Start time: 01/01/2027 13:20 , Expected end time: 01/01/2027 21:18, Severity: Road closure, Source: Welsh Government, Last updated: 01/01/2027 13:20",
+      "link": "https://traffic.wales/road-traffic-alerts/596901",
+      "date": "Fri, 01 Jan 2027 13:20:41 +0000",
+      "lat": 51.878479,
+      "lon": -4.089682,
+      "feed": "Incidents and events"
+    },
+    {
       "title": "A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :",
-      "description": "Description: A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :, Start time: 01/01/2027 7:53 , Expected end time: 01/01/2027 13:51, Severity: Moderate, Source: Welsh Government, Last updated: 01/01/2027 7:53",
+      "description": "Description: A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :, Start time: 01/01/2027 13:01 , Expected end time: 02/01/2027 1:01, Severity: Moderate, Source: Welsh Government, Last updated: 01/01/2027 13:01",
       "link": "https://traffic.wales/road-traffic-alerts/596899",
-      "date": "Fri, 01 Jan 2027 07:53:52 +0000",
+      "date": "Fri, 01 Jan 2027 13:01:21 +0000",
       "lat": 51.779266,
       "lon": -3.289215,
       "feed": "Incidents and events"
