@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2027-01-01T19:12:24.973Z",
+  "updatedAt": "2027-01-01T19:50:35.288Z",
   "items": [
-    {
-      "title": "A40 : Now clear : Both directions : Nantgaredig to Llandeilo",
-      "description": "Description: A40 : Now clear : Both directions : Nantgaredig to Llandeilo, Start time: 01/01/2027 19:06 , Expected end time: 01/01/2027 18:59, Severity: Road closure, Source: Welsh Government, Last updated: 01/01/2027 19:06",
-      "link": "https://traffic.wales/road-traffic-alerts/596904",
-      "date": "Fri, 01 Jan 2027 19:06:17 +0000",
-      "lat": 51.878479,
-      "lon": -4.089682,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A55 : Both directions : J35A Warren/Broughton to J36A Broughton : Incident : Accident : Road closed : Delays possible :",
-      "description": "Description: A55 : Both directions : J35A Warren/Broughton to J36A Broughton : Incident : Accident : Road closed : Delays possible :, Start time: 01/01/2027 17:19 , Expected end time: 01/01/2027 19:35, Severity: Severe, Source: Welsh Government, Last updated: 01/01/2027 17:19",
-      "link": "https://traffic.wales/road-traffic-alerts/596903",
-      "date": "Fri, 01 Jan 2027 17:19:18 +0000",
-      "lat": 53.161251,
-      "lon": -2.986811,
-      "feed": "Incidents and events"
-    },
     {
       "title": "A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :",
       "description": "Description: A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :, Start time: 01/01/2027 13:01 , Expected end time: 02/01/2027 1:01, Severity: Moderate, Source: Welsh Government, Last updated: 01/01/2027 13:01",
