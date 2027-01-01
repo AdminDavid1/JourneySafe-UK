@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2027-01-01T17:21:34.707Z",
+  "updatedAt": "2027-01-01T17:53:19.128Z",
   "items": [
+    {
+      "title": "A55 : Both directions : J35A Warren/Broughton to J36A Broughton : Incident : Accident : Road closed : Delays possible :",
+      "description": "Description: A55 : Both directions : J35A Warren/Broughton to J36A Broughton : Incident : Accident : Road closed : Delays possible :, Start time: 01/01/2027 17:19 , Expected end time: 01/01/2027 19:35, Severity: Severe, Source: Welsh Government, Last updated: 01/01/2027 17:19",
+      "link": "https://traffic.wales/road-traffic-alerts/596903",
+      "date": "Fri, 01 Jan 2027 17:19:18 +0000",
+      "lat": 53.161251,
+      "lon": -2.986811,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A40 : Both directions : Nantgaredig to Llandeilo : Incident :",
       "description": "Description: A40 : Both directions : Nantgaredig to Llandeilo : Incident :, Start time: 01/01/2027 13:20 , Expected end time: 01/01/2027 21:18, Severity: Road closure, Source: Welsh Government, Last updated: 01/01/2027 13:20",
