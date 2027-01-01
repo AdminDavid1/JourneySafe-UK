@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2027-01-01T20:22:52.626Z",
+  "updatedAt": "2027-01-01T20:58:59.976Z",
   "items": [
+    {
+      "title": "A55 : Westbound : J32 Dolphin (Holywell) to J31 Caerwys : Incident : Accident : Road closed :",
+      "description": "Description: A55 : Westbound : J32 Dolphin (Holywell) to J31 Caerwys : Incident : Accident : Road closed :, Start time: 01/01/2027 20:49 , Expected end time: 02/01/2027 0:49, Severity: Road closure, Source: Welsh Government, Last updated: 01/01/2027 20:49",
+      "link": "https://traffic.wales/road-traffic-alerts/596906",
+      "date": "Fri, 01 Jan 2027 20:49:37 +0000",
+      "lat": 53.269268,
+      "lon": -3.250333,
+      "feed": "Incidents and events"
+    },
     {
       "title": "A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :",
       "description": "Description: A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :, Start time: 01/01/2027 13:01 , Expected end time: 02/01/2027 1:01, Severity: Moderate, Source: Welsh Government, Last updated: 01/01/2027 13:01",
