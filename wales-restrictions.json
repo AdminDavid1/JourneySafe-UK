@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T03:58:31.386Z",
-  "osmBase": "2026-12-31T03:56:58Z",
+  "updatedAt": "2027-01-01T03:58:38.641Z",
+  "osmBase": "2027-01-01T03:56:50Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -14043,6 +14043,7 @@
         "highway": "residential",
         "lanes": "2",
         "layer": "1",
+        "maxspeed": "20 mph",
         "maxweight:signed": "no",
         "name": "Bridge Road",
         "oneway": "no",
@@ -21177,7 +21178,7 @@
       "osmId": 24999335,
       "lat": 51.7970008,
       "lon": -3.7051443,
-      "name": "Lower Brooklands Terrace",
+      "name": "Lower Brooklands",
       "road": "unclassified",
       "restrictions": {
         "maxweight": "2"
@@ -21193,7 +21194,7 @@
         "maxspeed": "30 mph",
         "maxweight": "2",
         "motor_vehicle": "yes",
-        "name": "Lower Brooklands Terrace",
+        "name": "Lower Brooklands",
         "oneway": "no",
         "sidewalk": "both",
         "surface": "asphalt"
