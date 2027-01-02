@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2027-01-02T00:54:02.536Z",
+  "updatedAt": "2027-01-02T01:44:02.270Z",
   "items": [
-    {
-      "title": "A55 : Westbound : J24 Faenol to J23 Llanddulas : Incident : Accident : Road closed :",
-      "description": "Description: A55 : Westbound : J24 Faenol to J23 Llanddulas : Incident : Accident : Road closed :, Start time: 01/01/2027 23:21 , Expected end time: 02/01/2027 3:21, Severity: Road closure, Source: Welsh Government, Last updated: 01/01/2027 23:21",
-      "link": "https://traffic.wales/road-traffic-alerts/596907",
-      "date": "Fri, 01 Jan 2027 23:21:26 +0000",
-      "lat": 53.289745,
-      "lon": -3.604224,
-      "feed": "Incidents and events"
-    },
-    {
-      "title": "A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :",
-      "description": "Description: A465 : Both directions : Gilwern to Hirwaun : Snow : Adverse weather conditions :, Start time: 01/01/2027 13:01 , Expected end time: 02/01/2027 1:01, Severity: Moderate, Source: Welsh Government, Last updated: 01/01/2027 13:01",
-      "link": "https://traffic.wales/road-traffic-alerts/596899",
-      "date": "Fri, 01 Jan 2027 13:01:21 +0000",
-      "lat": 51.779266,
-      "lon": -3.289215,
-      "feed": "Incidents and events"
-    },
     {
       "title": "A55 : Eastbound : J8 Ael y Bowl : 08/01/27-12/01/27 2000-0600 : Offslip closed : Maintenance work : Diversions in place :",
       "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 08/01/27-12/01/27 2000-0600 : Offslip closed : Maintenance work : Diversions in place :, Start time: 08/01/2027 20:00 , End Date: 12/01/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 31/12/2026 12:41",
