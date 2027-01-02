@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T03:58:38.641Z",
-  "osmBase": "2027-01-01T03:56:50Z",
+  "updatedAt": "2027-01-02T03:52:40.581Z",
+  "osmBase": "2027-01-02T03:50:51Z",
   "coverage": "Wales search bounding box; border fringe may include neighbouring areas",
   "bbox": {
     "south": 51.3,
@@ -48246,7 +48246,7 @@
       "osmId": 154879585,
       "lat": 51.7184505,
       "lon": -4.2126934,
-      "name": "Rehoboth Road",
+      "name": "Heol Rehoboth",
       "road": "unclassified",
       "restrictions": {
         "hgv": "no"
@@ -48254,8 +48254,9 @@
       "tags": {
         "hgv": "no",
         "highway": "unclassified",
-        "name": "Rehoboth Road",
-        "name:cy": "Heol Rehoboth"
+        "name": "Heol Rehoboth",
+        "name:cy": "Heol Rehoboth",
+        "name:en": "Rehoboth Road"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -61323,7 +61324,7 @@
       "osmId": 421076949,
       "lat": 51.7257213,
       "lon": -4.1900984,
-      "name": "Rehoboth Road",
+      "name": "Heol Rehoboth",
       "road": "unclassified",
       "restrictions": {
         "hgv": "no"
@@ -61331,8 +61332,9 @@
       "tags": {
         "hgv": "no",
         "highway": "unclassified",
-        "name": "Rehoboth Road",
-        "name:cy": "Heol Rehoboth"
+        "name": "Heol Rehoboth",
+        "name:cy": "Heol Rehoboth",
+        "name:en": "Rehoboth Road"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -61344,7 +61346,7 @@
       "osmId": 421076950,
       "lat": 51.7237324,
       "lon": -4.1950871,
-      "name": "Rehoboth Road",
+      "name": "Heol Rehoboth",
       "road": "residential",
       "restrictions": {
         "hgv": "no"
@@ -61352,8 +61354,9 @@
       "tags": {
         "hgv": "no",
         "highway": "residential",
-        "name": "Rehoboth Road",
-        "name:cy": "Heol Rehoboth"
+        "name": "Heol Rehoboth",
+        "name:cy": "Heol Rehoboth",
+        "name:en": "Rehoboth Road"
       },
       "source": "OpenStreetMap contributors",
       "verification": "crowdsourced_unverified",
@@ -74442,7 +74445,7 @@
         "highway": "residential",
         "lanes": "2",
         "lit": "yes",
-        "maxspeed": "30 mph",
+        "maxspeed": "20 mph",
         "maxweight": "5",
         "name": "The King's Gap",
         "oneway": "no",
