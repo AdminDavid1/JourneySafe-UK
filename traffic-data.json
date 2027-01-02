@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:33:08.175Z",
+  "updatedAt": "2027-01-02T00:03:29.439Z",
   "items": [
     {
       "title": "A55 : Westbound : J24 Faenol to J23 Llanddulas : Incident : Accident : Road closed :",
@@ -18,6 +18,15 @@
       "lat": 51.779266,
       "lon": -3.289215,
       "feed": "Incidents and events"
+    },
+    {
+      "title": "A55 : Eastbound : J8 Ael y Bowl : 08/01/27-12/01/27 2000-0600 : Offslip closed : Maintenance work : Diversions in place :",
+      "description": "Description: A55 : Eastbound : J8 Ael y Bowl : 08/01/27-12/01/27 2000-0600 : Offslip closed : Maintenance work : Diversions in place :, Start time: 08/01/2027 20:00 , End Date: 12/01/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 31/12/2026 12:41",
+      "link": "https://traffic.wales/road-traffic-alerts/596908",
+      "date": "Thu, 31 Dec 2026 12:41:50 +0000",
+      "lat": 53.224258,
+      "lon": -4.190737,
+      "feed": "Roadworks"
     },
     {
       "title": "A55 : Westbound : J8 Ael y Bowl : 06/01/27-08/01/27 2000-0600 : Onslip closed : Maintenance work : Closed : Diversions in place :",
